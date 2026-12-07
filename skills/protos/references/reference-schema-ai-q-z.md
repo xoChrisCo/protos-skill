@@ -145,7 +145,7 @@ A score per photo from each model version, with the model's confidence where it 
 |---|---|---|---|
 | `version_id` | INTEGER | The model version that produced this row (ai_version.id). | – |
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). | – |
-| `value` | REAL | The score, 0 to 100: step k of a scale of steps is k × 100 ÷ its top; an age is in years. | 0 to 100 |
+| `value` | REAL | The score, 0 to 100: step k of a scale of steps is k × 100 ÷ its top; an age is in years. | 0 to 100; years for an age |
 | `confidence` | REAL | The model's confidence in the score, 0 to 1; NULL where it gives none, never 0. | 0 to 1 |
 
 ## The ai_search table

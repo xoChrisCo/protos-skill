@@ -14,7 +14,8 @@ This page lists every command of the `protos` command-line tool, as the tool's o
 - `-o table` (default, aligned for people), `-o json` (or `--json`), `-o csv`. A table with one column prints one bare value a line, for pipes.
 - `--to PATH` writes the output to a file instead; with no `-o`, a `.json` or `.csv` extension chooses the format.
 - A lone `-` argument is replaced by the lines of standard input: `protos ids | head -20 | protos select -`.
-- Exit status: 0 done, 1 failed (the message says why and what to do), 2 wrong words, 69 the app could not be reached, 77 a macOS permission is missing or the app waits for an answer on screen, 78 something must be set up first (the message gives the commands and the place in the app).
+- Options every command takes: `-o table|json|csv` the output format; --json is -o json; `--to PATH` write the output to a file; `--library PATH` the library to use: a database package or a .photoslibrary; without it, the front window's, else the last one opened; `--color auto|always|never` colour on a terminal (auto), always, or never; NO_COLOR turns it off; `--ascii` [ok]-style tags instead of symbols; `-q, --quiet` errors and the outcome line only; -qq (--silent): nothing but the exit code; `-v, --verbose` a line for each item too; -vv (--debug): internal timings; `--progress auto|always|never` live progress for long runs; --no-progress is never; `-h, --help` help for the command.
+- Exit status: 0 the command worked; 1 it failed, and the message says why and what to do; 2 the tool did not understand the command or its options; 69 the app could not be reached, or this copy of it cannot do what was asked; 77 a permission of macOS's is missing, or the app waits for an answer on screen; 78 something must be set up first, and the message gives the commands and the place in the app; 130 it was interrupted with Control-C.
 - JSON rows are objects keyed by column, in column order; a record (`status`, `jobs show`) is one object.
 
 ## Get started
@@ -165,7 +166,7 @@ Clear the front window's filters and apply these, as one step Edit ▸ Undo take
 - `--at-most Y`: the measure's highest value, as the app shows it: a score from 0 to 100
 - `--clear`: clear the filters and set nothing
 
-Prints a count. Reads only.
+Prints a count. Changes what the front window shows.
 
 ```sh
 protos filter --measure aesthetics --at-least 80 --from-year 2020
@@ -198,7 +199,7 @@ Select these photos in the front window, for the actions that act on the selecti
 - `--all`: every photo shown
 - `--none`: nothing
 
-Prints a count. Reads only.
+Prints a count. Changes what is selected in the front window.
 
 ```sh
 protos ids | head -20 | protos select -
@@ -214,7 +215,7 @@ Show a photo in the front window, selected and scrolled to, or open an album by 
 
 - `--in-photos`: show the photo in Apple Photos too, as File ▸ Show in Apple Photos does
 
-Prints what it showed. Reads only.
+Prints what it showed. Changes what the front window shows.
 
 ```sh
 protos show "Summer 2024"
@@ -228,7 +229,7 @@ protos show "Summer 2024"
 protos sql STATEMENT [--limit N] [--thumbs N]
 ```
 
-Run one read-only SQL statement on the front window's library database, as Data Studio does, and print every row. A statement that writes is refused. On a terminal, when the first column holds photo uuids, each row starts with a small color thumbnail of its photo.
+Run one read-only SQL statement on the front window's library database, as Data Studio does, and print every row. A second statement, a PRAGMA or one that writes is refused. On a terminal, when the first column holds photo uuids, each row starts with a small color thumbnail of its photo.
 
 - `--limit N, -n N`: stop after N rows
 - `--thumbs N`: thumbnails N lines tall in front of the rows, when the first column holds photo uuids; 0 for none. Never in JSON, CSV or a file
@@ -642,7 +643,7 @@ Stage changes to the chosen photos for Apple Photos: title, description, keyword
 - `--row KEY`: Only photos in this sidebar row (`protos rows` lists the keys); commas for all of several.
 - `--all`: Every photo the library shows; edit refuses to run with no selector otherwise.
 
-Prints a line saying how many photos the changes were staged for. Reads only.
+Prints a line saying how many photos the changes were staged for. Changes what Protos stores: it stages changes that only `protos write` sends to Apple Photos.
 
 ```sh
 protos edit --year 2019 --album Trip --add-keyword Norway
@@ -670,7 +671,7 @@ protos changes -o csv
 ### `protos write`
 
 ```sh
-protos write [--only KINDS] [--to-album | --from-album ALBUM] [--dry-run] [--yes]
+protos write [--only KINDS] [--to-album | --from-album ALBUM] [--dry-run] [--yes --expected N]
 ```
 
 Write the staged changes to Apple Photos, as Write Changes does: only to the System Photo Library, with Photos' own prompts for hiding and deleting, which go only when --only names hidden or delete. Protos asks in its own dialog first, naming the count and the library, whoever sent it.
@@ -682,7 +683,7 @@ Write the staged changes to Apple Photos, as Write Changes does: only to the Sys
 - `--to-album`: Collect the rotations, hides and deletes --only names in albums in the Protos folder in Apple Photos instead of changing the photos.
 - `--from-album ALBUM`: Write what one of those albums holds to Apple Photos, and take the photos out of it: "Photos to Rotate Left", "Photos to Hide"…
 
-Prints a line; the run goes on in Background Tasks. Reads only.
+Prints a line; the run goes on in Background Tasks. Changes the Apple Photos library: it writes the staged changes there, once Protos has asked in its own dialog.
 
 ```sh
 protos write --dry-run
@@ -708,7 +709,7 @@ Import photos and videos into Apple Photos: files, or folders and everything und
 - `--yes`: Go straight to Protos's dialog without printing the plan first; it never skips the dialog. Needs --expected.
 - `--expected N`: With --yes: import only if N photos are to be imported (import --dry-run counts them), else nothing.
 
-Prints a line; the run goes on in Background Tasks (with --dry-run, rows). Changes what Protos stores.
+Prints a line; the run goes on in Background Tasks (with --dry-run, rows). Adds files to the Apple Photos library, once Protos has asked in its own dialog.
 
 ```sh
 protos import ~/Pictures/Scans --dry-run
@@ -789,7 +790,7 @@ Export the photos themselves into DIR, as they look now (edits included) as Appl
 - `--retry N`: Try an iCloud download this many times more before skipping it.
 - `--download-missing`: Download from iCloud what is not on this Mac. Always on; accepted for scripts written for osxphotos.
 
-Prints files, and a summary. Reads only.
+Prints files, and a summary. Writes files outside Protos; Apple Photos is never written.
 
 ```sh
 protos export ~/Backup/Photos --folders yyyy/mm --report ~/Backup/export.csv
@@ -822,7 +823,7 @@ Stored embeddings of the chosen photos (by default every photo the library shows
 - `--include-hidden`: Hidden photos too.
 - `--limit N`: At most N photos, the earliest first.
 
-Prints a file. Reads only.
+Prints a file. Writes files outside Protos; Apple Photos is never written.
 
 ```sh
 protos export-data --embeddings sceneprint --to ~/Desktop/scenes.npy
@@ -862,7 +863,7 @@ Bring library A's Protos data into the front window's library, as File ▸ Impor
 - `--kinds K,…`: the kinds of photo data to bring: marks, tags, albums, results, measured
 - `--when-used CHOICE`: when an item's name is already used here: keep-both, replace or skip
 
-Prints a record. Changes what Protos stores.
+Prints a record. Changes what Protos stores: it stages changes that only `protos write` sends to Apple Photos.
 
 ```sh
 protos sync ~/Pictures/Protos/Laptop.protos

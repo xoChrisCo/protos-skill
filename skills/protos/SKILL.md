@@ -166,7 +166,8 @@ They change the person's files, settings or Protos data, or take long:
   `--dry-run` or without `--yes`.
 - `protos MENU ACTION` (any menu item, such as `protos image rating 4`): it
   does what the click does, to the front window's selection.
-- `protos filter` and `protos select` change what the front window shows.
+- `protos filter`, `protos show` and `protos select` change what the front
+  window shows or has selected.
   They are fine to use for a task the person gave you; say that you did, and
   that **Edit ▸ Undo** takes a filter back.
 
@@ -177,7 +178,8 @@ understand the command; 69 the app could not be reached, or this copy cannot
 do it (Protos from the Mac App Store refuses `--library`, `import`, and
 `export` into a folder never chosen in the app); 77 a macOS permission is
 missing or the app waits for an answer on screen; 78 something must be set up
-first, and the message gives the commands. [cli.md](references/cli.md) covers
+first, and the message gives the commands; 130 it was interrupted with
+Control-C. [cli.md](references/cli.md) covers
 each under "Get started".
 
 ## Help pages
@@ -276,9 +278,9 @@ each under "Get started".
 - [Menu Commands and Shortcuts](references/reference-commands.md): Every Protos menu command, its keyboard shortcut and its action id. Large (46 KB): search it.
 - [Settings Options](references/reference-settings.md): Every Protos setting with its key and default value.
 - [AppleScript Commands](references/reference-scripting.md): Every AppleScript command of Protos, with its parameters.
-- [Command-Line Commands](references/reference-cli.md): Every command of the protos command-line tool, how to call it, and the database it reads. Large (48 KB): search it.
+- [Command-Line Commands](references/reference-cli.md): Every command of the protos command-line tool, how to call it, and the database it reads. Large (49 KB): search it.
 - [Menu Actions on the Command Line](references/reference-cli-menu-actions.md): Every Protos menu item as a command of the protos command-line tool. Large (27 KB): search it.
-- [Database Schema](references/reference-schema.md): The tables and columns copied from Apple Photos in Protos's library.db, and the value_code table.
+- [Database Schema](references/reference-schema.md): The tables and columns copied from Apple Photos in Protos's library.db, and the value_code table. Large (27 KB): search it.
 - [Database Schema: the photo table](references/reference-schema-photo.md): The columns of the photo table in Protos's library.db.
 - [Database Schema: the face table](references/reference-schema-face.md): The columns of the face table in Protos's library.db.
 - [Database Schema: ai_a to ai_c](references/reference-schema-ai-a-c.md): The ai_a to ai_c tables and columns of Protos's library.db.

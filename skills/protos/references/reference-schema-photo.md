@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-This page lists the columns of the `photo` table in Protos's database, with each column's type and meaning, and the codes of its coded columns. The table is copied from Apple Photos and rebuilt by every update. The other tables are on the [Database Schema](reference-schema.md) page.
+This page lists the columns of the `photo` table in Protos's database, with each column's type and meaning, and the codes of its coded columns. The table is read from Apple Photos and made again by every update. Where you query it, your corrected dates and place names show in place of Apple Photos' (`ai_date_override`, `ai_place_name`). The other tables are on the [Database Schema](reference-schema.md) page.
 
 ## The photo table
 
@@ -13,80 +13,80 @@ One row per asset in Apple Photos, trashed, hidden and cloud-shared ones include
 | Column | Type | Meaning | Range |
 |---|---|---|---|
 | `uuid` | TEXT | Apple Photos' own identifier for the asset. Every other table points here by photo_uuid. | – |
-| `filename` | BLOB | Apple Photos' own name for the file. | – |
-| `original_filename` | BLOB | The name the file had when it came in, such as IMG_0117.jpg. | – |
+| `filename` | – | Apple Photos' own name for the file. | – |
+| `original_filename` | – | The name the file had when it came in, such as IMG_0117.jpg. | – |
 | `created` | – | When the photo was taken, in UTC (YYYY-MM-DD HH:MM:SS). Local time is created plus tz_offset seconds. | – |
 | `year` | – | The year of created. | – |
-| `added` | BLOB | When it was added to the library, in UTC. | – |
-| `favourite` | BLOB | 1 if you marked it a favorite in Photos. | – |
-| `rating` | BLOB | Apple Photos' own star rating, new in macOS 27. Read-only: Apple Photos' scripting cannot set it. | – |
-| `hidden` | BLOB | 1 if it is in Apple Photos' Hidden album. | – |
-| `trashed` | BLOB | 1 if it is in Recently Deleted. | – |
-| `kind` | BLOB | 0 a photo, 1 a video (ZKIND). | – |
-| `width` | BLOB | Width in pixels, as displayed. | px |
-| `height` | BLOB | Height in pixels, as displayed. | px |
-| `aspect_ratio` | BLOB | Width ÷ height, as displayed: above 1 landscape, below 1 portrait. | – |
-| `latitude` | BLOB | Where it was taken, in degrees; NULL when it has no location. | degrees |
-| `longitude` | BLOB | Where it was taken, in degrees; NULL when it has no location. | degrees |
-| `screenshot` | BLOB | Whether Apple Photos detected a screen in it: a screenshot or a photo of a screen. 1 for both; saved screenshots alone are kind_subtype = 10. | – |
-| `hdr_type` | BLOB | Which kind of HDR the camera recorded (ZHDRTYPE): 0 no HDR; 2 Auto HDR of iPhone 8 and X; 3 HDR mode of iPhone 4 to 7, the normal photo kept too; 4 the normal photo kept beside an HDR shot, not HDR; 5 HDR video, from iPhone 14 on; 10 HDR photo with a gain map, from iPhone 12 on. Decoded from your library; Apple documents none of these codes. Join value_code for the words. | – |
-| `depth_type` | BLOB | 1 on a still is Portrait; 2 on a video is Cinematic. | – |
-| `burst` | BLOB | 1 if it was taken as part of a burst. | – |
-| `burst_uuid` | BLOB | The burst this photo is a frame of; the frames of one burst share it. NULL outside a burst. | – |
-| `burst_pick` | BLOB | Apple Photos' pick for a burst frame, in bits: 2 not picked, 4 default pick, 8 picked by you, 16 the key photo; 0 a lone frame. NULL outside a burst. | – |
-| `duplicate_state` | BLOB | Apple Photos' duplicate visibility state (ZDUPLICATEASSETVISIBILITYSTATE). | – |
-| `view_count` | BLOB | How many times it has been opened in Photos. | – |
-| `share_count` | BLOB | How many times it has been shared. | – |
-| `has_people` | BLOB | 1 if Apple's scene analysis thinks it shows people, at medium confidence or more. | – |
-| `face_count` | BLOB | How many faces Apple's analysis counted. | – |
-| `camera_make` | BLOB | The camera maker, from EXIF. | – |
-| `camera_model` | BLOB | The camera model, from EXIF. | – |
-| `lens` | BLOB | The lens, from EXIF. | – |
-| `iso` | BLOB | ISO, from EXIF. | – |
-| `aperture` | BLOB | The f-number, from EXIF. | – |
-| `shutter` | BLOB | Shutter speed in seconds, from EXIF. | s |
-| `focal` | BLOB | Focal length in millimeters, from EXIF. | mm |
-| `focal_35mm` | BLOB | Focal length as its 35 mm equivalent, from EXIF. | mm |
-| `flash` | BLOB | 1 if the flash fired, from EXIF. | – |
-| `kind_subtype` | BLOB | Photos: 1 panorama, 2 Live Photo, 10 screenshot. Videos: 101 slo-mo, 102 time-lapse, 103 screen recording. | – |
-| `playback_style` | BLOB | 1 still, 2 animated image (GIF), 3 Live Photo, 4 video, 5 looping video. | – |
-| `capture_device` | BLOB | 0 back camera, 1 front camera (a selfie), 2 both at once (Dual Capture). | – |
-| `visibility` | BLOB | 0 in the library; 2 for cloud-shared assets Apple Photos keeps out of every Library view and count. | – |
-| `shared_library` | BLOB | 1 in the Shared Library, 0 in your Personal Library (View ▸ Both, Personal or Shared). | – |
-| `imported_by` | BLOB | How it came into Apple Photos: 1 Camera (back), 2 Camera (front), 3 another app, 4 Apple Photos on iPhone or iPad, 5 Apple Photos on a Mac, 8 an Apple app (screenshots, Messages, Safari, AirDrop), 12 Shared with You; 0 not recorded. | – |
-| `import_app` | BLOB | The bundle id of the app that saved it, such as net.whatsapp.WhatsApp. | – |
-| `syndication_id` | BLOB | The Messages conversation a Shared with You photo was saved from. | – |
-| `share_originator` | BLOB | An opaque iCloud id of who shared it into a shared album. | – |
-| `editor_app` | BLOB | The bundle id of the app that last edited it. | – |
-| `date_source` | BLOB | How Apple Photos found its date: 1 the file's metadata, 3 the file or import time; 0 none. | – |
-| `tz_offset_inferred` | BLOB | Seconds east of UTC that Apple Photos inferred for where it was taken. | – |
-| `exif_timestamp` | BLOB | The date and time in the file's EXIF, as written (local, no zone). | – |
-| `alternate_date` | BLOB | An alternate date Apple Photos kept at import, in UTC. | – |
-| `original_width` | BLOB | The original's width in pixels as stored, not turned for display. | – |
-| `original_height` | BLOB | The original's height in pixels as stored, not turned for display. | – |
-| `trashed_at` | BLOB | When it was moved to Recently Deleted, in UTC. | – |
-| `last_viewed` | BLOB | When it was last opened in Photos, in UTC. | – |
-| `last_shared` | BLOB | When it was last shared, in UTC. | – |
-| `adjusted_at` | BLOB | When it was last edited, in UTC. | – |
-| `adjustments` | BLOB | 0 original, 2 edited by someone (Photos, Markup), 3 adjusted by the Camera as it saved. | – |
-| `import_session` | BLOB | The import session it came in with, when it was imported on this Mac rather than synced. | – |
-| `thumb_index` | BLOB | Apple's frame index into its packed thumbnail files; −1 for no thumbnail. | – |
-| `file_size` | BLOB | The original file's size in bytes; NULL when unknown. | bytes |
-| `cloud_guid` | BLOB | Apple Photos' iCloud identifier for the photo; it stays the same in another library where the uuid does not. | – |
-| `original_hash` | BLOB | Apple Photos' stable hash of the original file; exact copies share it. | – |
-| `tz_offset` | BLOB | Seconds east of UTC where it was taken. | s |
-| `tz_name` | BLOB | The time zone where it was taken, such as Europe/Oslo or GMT+0200. | – |
-| `location_accuracy` | BLOB | Horizontal GPS accuracy in meters, where one was recorded. | m |
-| `white_balance` | BLOB | EXIF white balance: 0 auto, 1 manual. A few carry EXIF light-source codes (2, 3, 9, 10, 11). Never Kelvin. | – |
-| `altitude` | BLOB | Meters above sea level, where recorded. | m |
-| `title` | BLOB | The title in Apple Photos' Info window; mostly the name it was imported with. | – |
-| `caption` | BLOB | The caption typed in Apple Photos' Info window, if any. | – |
-| `duration` | BLOB | A video's length in seconds; NULL for photos and for 0. | s |
-| `file_type` | BLOB | The original file's type as a Uniform Type Identifier, such as public.jpeg, public.heic or com.apple.quicktime-movie. | – |
-| `raw_pair` | BLOB | 1 if a RAW file is kept with this photo (RAW+JPEG or RAW+HEIC), else 0. | – |
-| `raw_original` | BLOB | With a RAW kept beside it: 1 if Apple Photos uses the RAW as the original, 0 the JPEG or HEIC. NULL without a RAW. | – |
-| `original_local` | BLOB | 1 if the original file is on this Mac, 0 if it is only in iCloud (Optimize Mac Storage); NULL when Apple Photos does not say. | – |
-| `original_in_icloud` | BLOB | 1 if the original is stored in iCloud Photos, 0 if Apple Photos says it is not; NULL when Apple Photos does not say, as in a library that never synced. | – |
+| `added` | – | When it was added to the library, in UTC. | – |
+| `favourite` | – | 1 if you marked it a favorite in Photos. | – |
+| `rating` | – | Apple Photos' own star rating, new in macOS 27. Read-only: Apple Photos' scripting cannot set it. | – |
+| `hidden` | – | 1 if it is in Apple Photos' Hidden album. | – |
+| `trashed` | – | 1 if it is in Recently Deleted. | – |
+| `kind` | – | 0 a photo, 1 a video (ZKIND). | – |
+| `width` | – | Width in pixels, as displayed. | px |
+| `height` | – | Height in pixels, as displayed. | px |
+| `aspect_ratio` | – | Width ÷ height, as displayed: above 1 landscape, below 1 portrait. | – |
+| `latitude` | – | Where it was taken, in degrees; NULL when it has no location. | degrees |
+| `longitude` | – | Where it was taken, in degrees; NULL when it has no location. | degrees |
+| `screenshot` | – | Whether Apple Photos detected a screen in it: a screenshot or a photo of a screen. 1 for both; saved screenshots alone are kind_subtype = 10. | – |
+| `hdr_type` | – | Which kind of HDR the camera recorded (ZHDRTYPE): 0 no HDR; 2 Auto HDR of iPhone 8 and X; 3 HDR mode of iPhone 4 to 7, the normal photo kept too; 4 the normal photo kept beside an HDR shot, not HDR; 5 HDR video, from iPhone 14 on; 10 HDR photo with a gain map, from iPhone 12 on. Decoded from your library; Apple documents none of these codes. Join value_code for the words. | – |
+| `depth_type` | – | 1 on a still is Portrait; 2 on a video is Cinematic. | – |
+| `burst` | – | 1 if it was taken as part of a burst. | – |
+| `burst_uuid` | – | The burst this photo is a frame of; the frames of one burst share it. NULL outside a burst. | – |
+| `burst_pick` | – | Apple Photos' pick for a burst frame, in bits: 2 not picked, 4 default pick, 8 picked by you, 16 the key photo; 0 a lone frame. NULL outside a burst. | – |
+| `duplicate_state` | – | Apple Photos' duplicate visibility state (ZDUPLICATEASSETVISIBILITYSTATE). | – |
+| `view_count` | – | How many times it has been opened in Photos. | – |
+| `share_count` | – | How many times it has been shared. | – |
+| `has_people` | – | 1 if Apple's scene analysis thinks it shows people, at medium confidence or more. | – |
+| `face_count` | – | How many faces Apple's analysis counted. | – |
+| `camera_make` | – | The camera maker, from EXIF. | – |
+| `camera_model` | – | The camera model, from EXIF. | – |
+| `lens` | – | The lens, from EXIF. | – |
+| `iso` | – | ISO, from EXIF. | – |
+| `aperture` | – | The f-number, from EXIF. | – |
+| `shutter` | – | Shutter speed in seconds, from EXIF. | s |
+| `focal` | – | Focal length in millimeters, from EXIF. | mm |
+| `focal_35mm` | – | Focal length as its 35 mm equivalent, from EXIF. | mm |
+| `flash` | – | 1 if the flash fired, from EXIF. | – |
+| `kind_subtype` | – | Photos: 1 panorama, 2 Live Photo, 10 screenshot. Videos: 101 slo-mo, 102 time-lapse, 103 screen recording. | – |
+| `playback_style` | – | 1 still, 2 animated image (GIF), 3 Live Photo, 4 video, 5 looping video. | – |
+| `capture_device` | – | 0 back camera, 1 front camera (a selfie), 2 both at once (Dual Capture). | – |
+| `visibility` | – | 0 in the library; 2 for cloud-shared assets Apple Photos keeps out of every Library view and count. | – |
+| `shared_library` | – | 1 in the Shared Library, 0 in your Personal Library (View ▸ Both, Personal or Shared). | – |
+| `imported_by` | – | How it came into Apple Photos: 1 Camera (back), 2 Camera (front), 3 another app, 4 Apple Photos on iPhone or iPad, 5 Apple Photos on a Mac, 8 an Apple app (screenshots, Messages, Safari, AirDrop), 12 Shared with You; 0 not recorded. | – |
+| `import_app` | – | The bundle id of the app that saved it, such as net.whatsapp.WhatsApp. | – |
+| `syndication_id` | – | The Messages conversation a Shared with You photo was saved from. | – |
+| `share_originator` | – | An opaque iCloud id of who shared it into a shared album. | – |
+| `editor_app` | – | The bundle id of the app that last edited it. | – |
+| `date_source` | – | How Apple Photos found its date: 1 the file's metadata, 3 the file or import time; 0 none. | – |
+| `tz_offset_inferred` | – | Seconds east of UTC that Apple Photos inferred for where it was taken. | – |
+| `exif_timestamp` | – | The date and time in the file's EXIF, as written (local, no zone). | – |
+| `alternate_date` | – | An alternate date Apple Photos kept at import, in UTC. | – |
+| `original_width` | – | The original's width in pixels as stored, not turned for display. | – |
+| `original_height` | – | The original's height in pixels as stored, not turned for display. | – |
+| `trashed_at` | – | When it was moved to Recently Deleted, in UTC. | – |
+| `last_viewed` | – | When it was last opened in Photos, in UTC. | – |
+| `last_shared` | – | When it was last shared, in UTC. | – |
+| `adjusted_at` | – | When it was last edited, in UTC. | – |
+| `adjustments` | – | 0 original, 2 edited by someone (Photos, Markup), 3 adjusted by the Camera as it saved. | – |
+| `import_session` | – | The import session it came in with, when it was imported on this Mac rather than synced. | – |
+| `thumb_index` | – | Apple's frame index into its packed thumbnail files; −1 for no thumbnail. | – |
+| `file_size` | – | The original file's size in bytes; NULL when unknown. | bytes |
+| `cloud_guid` | – | Apple Photos' iCloud identifier for the photo; it stays the same in another library where the uuid does not. | – |
+| `original_hash` | – | Apple Photos' stable hash of the original file; exact copies share it. | – |
+| `tz_offset` | – | Seconds east of UTC where it was taken. | s |
+| `tz_name` | – | The time zone where it was taken, such as Europe/Oslo or GMT+0200. | – |
+| `location_accuracy` | – | Horizontal GPS accuracy in meters, where one was recorded. | m |
+| `white_balance` | – | EXIF white balance: 0 auto, 1 manual. A few carry EXIF light-source codes (2, 3, 9, 10, 11). Never Kelvin. | – |
+| `altitude` | – | Meters above sea level, where recorded. | m |
+| `title` | – | The title in Apple Photos' Info window; mostly the name it was imported with. | – |
+| `caption` | – | The caption typed in Apple Photos' Info window, if any. | – |
+| `duration` | – | A video's length in seconds; NULL for photos and for 0. | s |
+| `file_type` | – | The original file's type as a Uniform Type Identifier, such as public.jpeg, public.heic or com.apple.quicktime-movie. | – |
+| `raw_pair` | – | 1 if a RAW file is kept with this photo (RAW+JPEG or RAW+HEIC), else 0. | – |
+| `raw_original` | – | With a RAW kept beside it: 1 if Apple Photos uses the RAW as the original, 0 the JPEG or HEIC. NULL without a RAW. | – |
+| `original_local` | – | 1 if the original file is on this Mac, 0 if it is only in iCloud (Optimize Mac Storage); NULL when Apple Photos does not say. | – |
+| `original_in_icloud` | – | 1 if the original is stored in iCloud Photos, 0 if Apple Photos says it is not; NULL when Apple Photos does not say, as in a library that never synced. | – |
 | `aesthetics` | REAL | Apple's score: how pleasing Apple's model finds the photo overall. Scores run from 0 to 100. Many photos share exactly 50, which makes the one tall bar. | – |
 | `curation` | REAL | Apple's score: apple's curation score. Apple doesn't document it; by its name, how likely Apple Photos is to feature the photo. Scores run from 0 to 100. Photos that share exactly 0 or 50 make the two tall bars. | – |
 | `iconic` | REAL | Apple's score: how much it looks like the defining shot of a moment. Graded photos run from 0 to 100. A score of exactly −1 or −2 sits below that range. | – |
