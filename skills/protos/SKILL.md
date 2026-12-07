@@ -19,8 +19,8 @@ anything you remember about the app.
 ## Facts to rely on
 
 - Protos reads your Apple Photos library and keeps its own copy. It changes nothing in Apple Photos until you choose File ▸ Write Changes to Apple Photos… and write the changes you staged.
-- Write back covers star ratings, favorites, hiding, keywords, Assign Tags as keywords (opt-in), titles and captions, dates and locations, albums, rotations and deletes. Only the System Photo Library can be written. Hides and deletes ask again in Apple Photos.
-- Photos are not uploaded. There is no account and no telemetry. Protos uses the network for model downloads, map tiles and similar lookups.
+- Write back covers star ratings, favorites, hiding, keywords, Assign Tags as keywords (opt-in), titles and captions, dates and locations, albums, rotations and deletes. A delete moves the photo to Recently Deleted in Apple Photos, where it can be recovered. Only the System Photo Library can be written. Hides and deletes ask again in Apple Photos.
+- Photos are not uploaded; the one exception is a model server on another computer, which you have to allow. There is no account and no telemetry. Protos uses the network for model downloads, map tiles and similar lookups.
 - A model server (Ollama, LM Studio or another) runs on this Mac. A server on another computer works only after you turn on "Allow a server on another computer" in Settings ▸ Integrations.
 - SQL belongs to Data Studio. Models, recipes and enrichments belong to AI Studio. Settings holds defaults and limits, not actions.
 
@@ -33,8 +33,8 @@ anything you remember about the app.
 2. Use the labels in bold exactly as the page writes them, because the person
    has to find them on screen. A path such as **File ▸ Update from Apple
    Photos** is a menu path.
-3. Say what the page says and stop there. If no page covers the question, say
-   so rather than guessing how the app behaves.
+3. Answer from the pages. If none covers the question, say so rather than
+   guessing how the app behaves.
 
 Each page starts with the version it applies to. If the help and the app
 disagree, the app is right: ask which version the person has (**Protos ▸
@@ -65,9 +65,9 @@ When a brief is not enough, the Reference pages say more:
   [g to p](references/reference-schema-ai-g-p.md) and
   [q to z](references/reference-schema-ai-q-z.md).
 - The command brief leaves out most options of the long commands (`export`,
-  `query`, `edit`, `write`). Search
-  [reference-cli.md](references/reference-cli.md) for the command to get
-  each option and worked examples.
+  `query`, `edit`). Search [reference-cli.md](references/reference-cli.md)
+  for the command to get each option and worked examples, or run `protos help
+  COMMAND`.
 
 The briefs were written to be pasted into a chat, so each ends by telling you
 to ask what the person wants. When they have already said, go ahead.
@@ -77,26 +77,89 @@ SQL, as the app shows them.
 
 ## Running commands on the person's Mac
 
-When you have a shell on the person's Mac and `protos` is on the PATH
-(`command -v protos`), you can run it instead of describing clicks. It works
-on the front library window of the running app and starts the app when it is
-not running.
+When you have a shell on the person's Mac (Claude Code, or any agent with a
+terminal there), do the work with `protos` instead of describing clicks: look
+things up, change photos, start runs, export. In a chat with no shell on their
+Mac, write the commands for the person to run.
 
-- Reading is safe to do unasked: `protos status`, `count`, `sql`, `query`,
-  `info`, `analytics`, `albums`, `problems`, and the other commands that only
-  print.
-- Only `protos write` and `protos import` change the Apple Photos library.
-  `protos edit` only stages changes; `protos write` sends them. Before either
-  of the two, show what will change (`protos changes`, `protos write
-  --dry-run`) and get the person's go-ahead: a write changes their real
-  library, and Protos cannot reverse a deletion
-  ([write-back.md](references/write-back.md), "Undo a write").
-- Commands that change Protos's own data in bulk (`answer`, `sync --yes`,
-  `tables drop --yes`) also deserve a look first: run them without `--yes`,
-  or with `--dry-run` where the brief lists it, and show the plan.
-- Exit code 69 means the app could not be reached. [cli.md](references/cli.md)
-  says what to do under "When a command stops for setup", and how to install
-  the tool when it is missing.
+1. Check the tool is there: `command -v protos`. If it is missing,
+   [cli.md](references/cli.md) says how to install it ("Install the tool":
+   `brew install xochrisco/protos/protos`).
+2. Run `protos status`. It names the library the commands will work on (the
+   app's front window) and starts the app when it is not running. The first
+   command makes macOS ask whether the terminal may control Protos; the
+   person has to allow it. Until Protos is unlocked (**Protos ▸ Unlock
+   Protos…**), commands work on the free version's sample of 1,000 photos and
+   say so on standard error: a count is then of the sample, so say that.
+3. Write every command as `protos …`, one command per call, with no variable
+   or full path in front of it. The person's permission rules match on how a
+   command starts, so `protos sql …` is asked about once and a wrapped form
+   every time.
+
+`protos help COMMAND` prints one command's options and examples, and is quicker
+than searching the reference.
+
+### What you may run unasked
+
+Commands that only read: `protos status`, `count`, `sql`, `query`, `info`,
+`analytics`, `albums`, `problems`, `changes`, `libraries`, `help`, `version`.
+`protos sql` refuses a statement that writes. Do not add `--to PATH` to any of
+them unless the person asked for a file: it replaces the file at that path
+without asking.
+
+### Changing photos in Apple Photos
+
+Only `protos write` and `protos import` change the Apple Photos library. A
+change to photos takes two steps, and the person stays in charge of the second:
+
+1. Stage it: `protos edit SELECTOR SETTERS`, first with `--dry-run` to see how
+   many photos it touches. Staging changes nothing in Apple Photos, and the
+   opposite edit takes it back (`--clear-favorite` after `--set-favorite`).
+2. Look at what waits: `protos changes --by-state`. Other changes are often
+   waiting already, and `protos write` sends everything that waits. So name
+   the kinds you staged with `--only` (`protos write --only favorite
+   --dry-run`) and check that the dry run's count is the number you staged.
+3. Show the person what will be written, then run `protos write --only KINDS`.
+   Protos always shows its own dialog first, naming the count and the library,
+   and writes only when the person confirms there, so tell them to look at
+   Protos. `--yes` skips the printed plan, never the dialog, and needs
+   `--expected N`.
+
+For `protos import`, the preview is `protos import PATH --dry-run`; it asks in
+the same dialog. A delete moves the photo to Recently Deleted in Apple Photos,
+where the person can recover it; Protos cannot reverse it
+([write-back.md](references/write-back.md), "Undo a write").
+
+### Ask before these
+
+They change the person's files, settings or Protos data, or take long:
+
+- `protos export`: it replaces files it wrote there before, `--prune` removes
+  files, and it downloads originals from iCloud. Run it with `--dry-run`
+  first and show the counts and the size. `protos export-data` writes files
+  too.
+- `protos models download`, `models runtime install`, `jobs start`,
+  `ai-albums train`, `enrich`: large downloads or long runs. `jobs pause`,
+  `jobs resume` and `jobs cancel` act on runs the person may have started.
+- `protos models remove`, `tables drop`, `tables import`, `queries save`,
+  `settings set`, `settings reset`, `sync --yes`, `answer`: they change or
+  remove what Protos stores. `answer` and `sync` print their plan with
+  `--dry-run` or without `--yes`.
+- `protos MENU ACTION` (any menu item, such as `protos image rating 4`): it
+  does what the click does, to the front window's selection.
+- `protos filter` and `protos select` change what the front window shows.
+  They are fine to use for a task the person gave you; say that you did, and
+  that **Edit ▸ Undo** takes a filter back.
+
+### When a command stops
+
+Exit codes: 0 done; 1 failed, and the message says why; 2 the tool did not
+understand the command; 69 the app could not be reached, or this copy cannot
+do it (Protos from the Mac App Store refuses `--library`, `import`, and
+`export` into a folder never chosen in the app); 77 a macOS permission is
+missing or the app waits for an answer on screen; 78 something must be set up
+first, and the message gives the commands. [cli.md](references/cli.md) covers
+each under "Get started".
 
 ## Help pages
 
