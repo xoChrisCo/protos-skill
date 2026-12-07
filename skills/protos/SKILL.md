@@ -1,6 +1,7 @@
 ---
 name: protos
 description: Answers questions about Protos, the Mac app for browsing, cleaning up, analyzing and querying an Apple Photos library, and writes its SQL queries, filter conditions and `protos` command-line scripts. Use it whenever someone mentions Protos or protos.photos, asks how to do something in the app (filters, scores, sorting, duplicates, Data Quality fixes, people and places, AI Studio recipes and models, Data Studio, Analytics, export, Write Changes to Apple Photos), wants a query over their Protos library database, or wants to script the `protos` tool. It carries the app's whole help, its database schema and its command reference, so read it before answering instead of answering from memory.
+license: MIT. The complete terms are in LICENSE.txt.
 allowed-tools: Bash(command -v protos) Bash(protos status *) Bash(protos count *) Bash(protos sql *) Bash(protos query *) Bash(protos info *) Bash(protos about *) Bash(protos changes *) Bash(protos help *) Bash(protos version *)
 ---
 

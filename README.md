@@ -38,3 +38,5 @@ in Claude's settings.
 This repository is written by a script from the help each time the website is
 published, so changes made here are overwritten. To report a mistake, write to
 [support@protos.photos](mailto:support@protos.photos).
+
+The skill is under the MIT licence; see [LICENSE](LICENSE).
