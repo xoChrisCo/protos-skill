@@ -66,4 +66,6 @@ The wand's **⋯** menu has two ways to use another tool:
 - **Copy Instructions for AI** copies a prompt with everything a chatbot such as ChatGPT needs to write the same thing. It sends nothing anywhere; the text stays on your clipboard until you paste it.
 - **Paste Answer from AI** takes the chatbot's reply from the clipboard, checks it and puts it in the field. Nothing applies by itself.
 
+If you use Claude, the Protos skill gives it the whole help, the database schema and the command-line reference. Claude can then answer how-to questions with the app's own labels and write SQL for Data Studio and conditions for the Filter Builder. The skill is free and works only with Claude; ChatGPT and other chatbots keep using **Copy Instructions for AI**. Get it at [protos.photos/ai](https://protos.photos/ai.md#skill).
+
 The same menu has **Undo**, with the button's word, such as **Undo Write SQL**, which puts back what the field held before the helper wrote. It is dimmed when there is nothing to undo. **AI Helper Settings…** in that menu opens **Settings ▸ Models**.
