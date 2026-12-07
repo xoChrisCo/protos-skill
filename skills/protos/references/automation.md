@@ -1,6 +1,6 @@
 # Scripting and Automation
 
-> Control Protos from AppleScript or a shell with the protos command-line tool, and copy instructions for an AI assistant that writes the scripts.
+> Control Protos from AppleScript or a shell with the protos command-line tool, and copy context for an AI assistant that writes the scripts.
 
 Applies to Protos 1.0.
 
@@ -55,11 +55,11 @@ The tool can count, filter, read and select photos, run SQL that only reads, exp
 
 ## Let an AI assistant write the script
 
-**Help ▸ Copy Instructions for AI** copies the command-line tool's reference to the clipboard. Paste it into an AI chat, then describe what you want, such as "list the ten sharpest photos of 2023". The assistant can answer with a shell script that uses `protos`. Read the script before you run it. In Terminal, `protos help --llm` prints a brief of the tool for an AI assistant: its rules, exit codes and commands.
+**Help ▸ Copy Context for AI** copies the command-line tool's reference to the clipboard. Paste it into an AI chat, then describe what you want, such as "list the ten sharpest photos of 2023". The assistant can answer with a shell script that uses `protos`. Read the script before you run it. In Terminal, `protos help --llm` prints a brief of the tool for an AI assistant: its rules, exit codes and commands.
 
 *Picture: Terminal showing the start of protos help --llm: a brief for an AI assistant with the tool's rules, exit codes and the list of its commands.*
 
-The purple wand beside some text fields has its own **Copy Instructions for AI** in its **⋯** menu. It copies a prompt for that field, such as SQL in Data Studio or a filter, and **Paste Answer from AI** puts the reply into the field without running it. See [Data Studio](data-studio.md#write-sql-from-a-description).
+The purple wand beside some text fields has its own **Copy Context for AI** in its **⋯** menu. It copies a prompt for that field, such as SQL in Data Studio or a filter, and **Paste Answer from AI** puts the reply into the field without running it. See [Data Studio](data-studio.md#write-sql-from-a-description).
 
 ## Related pages
 

@@ -1348,4 +1348,4 @@ id=$(protos jobs start default.funny --now)
 protos jobs watch "$id"
 ```
 
-**Instructions for an AI assistant**: [brief-cli.md](brief-cli.md)
+**Context for an AI assistant**: [brief-cli.md](brief-cli.md)

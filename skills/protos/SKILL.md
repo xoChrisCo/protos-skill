@@ -253,7 +253,7 @@ each under "Get started".
 
 ### Automation
 
-- [Scripting and Automation](references/automation.md): Control Protos from AppleScript or a shell with the protos command-line tool, and copy instructions for an AI assistant that writes the scripts.
+- [Scripting and Automation](references/automation.md): Control Protos from AppleScript or a shell with the protos command-line tool, and copy context for an AI assistant that writes the scripts.
 - [Command-Line Tool](references/cli.md): Run Protos from Terminal or a script with the protos command-line tool.
 
 ### Privacy and Support
