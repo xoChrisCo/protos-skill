@@ -1,7 +1,7 @@
 ---
 name: protos
 description: Answers questions about Protos, the Mac app for browsing, cleaning up, analyzing and querying an Apple Photos library, and writes its SQL queries, filter conditions and `protos` command-line scripts. Use it whenever someone mentions Protos or protos.photos, asks how to do something in the app (filters, scores, sorting, duplicates, Data Quality fixes, people and places, AI Studio recipes and models, Data Studio, Analytics, export, Write Changes to Apple Photos), wants a query over their Protos library database, or wants to script the `protos` tool. It carries the app's whole help, its database schema and its command reference, so read it before answering instead of answering from memory.
-allowed-tools: Bash(command -v protos) Bash(protos status *) Bash(protos count *) Bash(protos sql *) Bash(protos query *) Bash(protos info *) Bash(protos about *) Bash(protos changes *)
+allowed-tools: Bash(command -v protos) Bash(protos status *) Bash(protos count *) Bash(protos sql *) Bash(protos query *) Bash(protos info *) Bash(protos about *) Bash(protos changes *) Bash(protos help *) Bash(protos version *)
 ---
 
 # Protos
@@ -120,7 +120,8 @@ to any of them unless the person asked for a file: it replaces the file at that
 path without asking.
 
 In Claude Code this skill pre-approves `protos status`, `count`, `sql`, `query`,
-`info`, `about` and `changes`, so they run without a permission prompt. That
+`info`, `about`, `changes`, `help` and `version`, so they run without a
+permission prompt. That
 makes the rule above yours to keep: nobody is asked before a `--to PATH` on one
 of them. Run one command per call, never chained with another.
 
