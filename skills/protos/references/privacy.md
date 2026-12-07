@@ -1,0 +1,57 @@
+# Privacy and Your Data
+
+> Protos works on its own copy and changes nothing in Apple Photos until you write changes back. What stays on your Mac, and the few things that use the network.
+
+Applies to Protos 1.0.
+
+Protos works on its own copy and changes nothing in Apple Photos until you write changes back with **File ▸ Write Changes to Apple Photos…**. It does not upload your photos. It needs no account and sends no telemetry. This page says where your data lives and lists every case where Protos uses the network. The legal text is on [the privacy page of protos.photos](https://protos.photos/privacy.md).
+
+## What Protos reads and what it changes
+
+Protos copies what Apple Photos knows about each picture into its own database. It reads the library to import that metadata, to show originals and to run models on your photos. It changes nothing in the library, its files or its albums until you write changes back from the File menu. See [Write Changes to Apple Photos](write-back.md).
+
+Everything you do in Protos is saved in Protos first. Ratings and captions wait in **Changes to Write** and reach Apple Photos when you write changes. Tags stay in Protos unless you turn on **Also write Assign Tags as keywords** in **Settings ▸ General**; from then on, each tag you give is also written as a keyword. The answers you give in Data Quality and a mark for deletion stay in Protos's database. The photos stay in Apple Photos. See [The Database](database.md).
+
+The first time Protos needs to read your library, macOS asks whether to allow access. Without that access, Protos has nothing to show.
+
+## What stays on your Mac
+
+Protos keeps these on your Mac, in your Protos database:
+
+- the metadata imported from your library, and everything Protos computes from it
+- your answers, ratings, tags, captions and saved queries
+- your settings, your search history, your query history, and the usage log behind **Analytics ▸ Usage**, which records how you use Protos and is never sent anywhere
+- a Google Maps Timeline export, if you import one
+- the models you download, in the models folder all your databases share
+
+Models run on your Mac, unless you connect a model server yourself. See [What uses the network](#what-uses-the-network).
+
+The Mac App Store checks your purchase. Protos sends nothing of its own to check it. See [Buying Protos](license.md).
+
+Keys that you add, such as a model server's, are kept in your macOS keychain. Protos leaves them out of settings files and exports.
+
+## Locked Rows
+
+**Settings ▸ General ▸ Locked Rows** asks for Touch ID or your password before the Library rows for Identity Documents (ID cards and passports) and Sensitive Photos show their photos.
+
+## What uses the network
+
+Protos uses the network only for the things in the table. **Settings ▸ Integrations** lists the same services and what each one receives.
+
+A model server is the one case where photos leave Protos. Model servers run on your Mac by default, so the photos stay on your Mac. A server on another computer is possible only after you turn on **Allow a server on another computer** in **Settings ▸ Integrations** and confirm. That server then receives the photos you run recipes on, over your network. Settings imported from another Mac never turn it on. If you never connect a server, no service receives a photo.
+
+| Use | Service | When | What it receives |
+|---|---|---|---|
+| Model downloads | Hugging Face and GitHub | Only when you run the task | Which file to fetch |
+| Helper programs for models | GitHub (for uv) and the Python Package Index | Only when you run the task | Which file to fetch |
+| Originals kept in iCloud | Apple, through Apple Photos | When you open a photo whose original is only in iCloud, and Protos asks Apple Photos to download it | Nothing from Protos |
+| Originals for enrichments | Apple, through Apple Photos | When an enrichment needs an original only in iCloud (Photo File Info, Video Media Info), unless you turn its download switch off | Nothing from Protos |
+| Maps and place search | Apple Maps | As you use a map or a place search | The area a map shows, and the text of a place search |
+| Addresses for suggested places | Apple Maps | Only after you turn it on in **Settings ▸ Places** | Each place's coordinates, never photos |
+| A model server | Ollama, LM Studio or another server you connect | When you run a recipe on its models | The photos and metadata of the recipes you run |
+
+## Related pages
+
+- [The Database](database.md) shows what Protos stores.
+- [Settings](settings.md#integrations) lists the services and keys.
+- [Locations](locations.md) describes the place lookups.

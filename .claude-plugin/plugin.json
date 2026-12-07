@@ -1,0 +1,16 @@
+{
+  "name": "protos",
+  "description": "The help for Protos, the Mac app for Apple Photos libraries, as a skill: how-to answers, SQL, filter conditions and protos commands.",
+  "author": {
+    "name": "Protos",
+    "url": "https://protos.photos"
+  },
+  "homepage": "https://protos.photos/ai",
+  "repository": "https://github.com/xochrisco/protos-skill",
+  "keywords": [
+    "apple-photos",
+    "photos",
+    "sqlite",
+    "macos"
+  ]
+}

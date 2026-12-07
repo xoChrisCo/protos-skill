@@ -1,0 +1,76 @@
+# Fine-Tune
+
+> Answer a few questions about your photos so a model fits your library, for Data Quality problems and for Score recipes that read embeddings.
+
+Applies to Protos 1.0.
+
+Fine-Tune fits a model to your photos by asking you a few questions. You answer, and Protos tests the new version on answers it kept aside. Protos keeps the new version only if it does at least as well as the one it replaces. Your answers train your own copy on your Mac; they never change Protos's weights, the trained part that ships with Protos. Afterward, suggestions such as which duplicate to keep or which way a photo is turned fit your taste better.
+
+Fine-Tune works in two places, under two names that do the same thing. On some Data Quality problems, the menu item is **Fine-Tune…**. On a Score recipe that reads embeddings, the button on the recipe's page is **Train**.
+
+## Fine-tune a Data Quality problem
+
+Some Data Quality problems depend on answers only you know, such as which copy you would keep. These problems offer Fine-Tune:
+
+- **Clutter**: its kinds, **Larger Copy** and **Delete Suggestion**, the model behind Low Resolution's **Suggested for Deletion**.
+- **Duplicates**: **Suggested Keeper**.
+- **Wrong Date**: **Photo of a Photo**.
+- **Rotated**: **Text Direction** and **Face Direction**.
+
+Fine-Tune needs at least 12 answers. If one kind of answer has fewer than 10 examples, the screen warns you, for example "Only 6 answers say Graphic: too few to learn graphics well yet". The **Approve** and **Decline** answers you gave on the problem's fixes count too. An answer with a note counts for half, because you were unsure.
+
+To fine-tune one of them:
+
+1. In the Library's Data Quality section, open the problem or one of its fixes.
+2. Choose **Run ▸ Fine-Tune…**, or right-click the problem's row and choose **Fine-Tune…**. For a problem with one model, the item names it, for example **Fine-Tune Suggested Keeper…**. A problem with several models has a **Fine-Tune** submenu with an item for each.
+3. Answer the question on each photo. Review Photos opens on the photos the model is least sure about, and each photo asks one question, such as "Which copy would you keep?" or "Which way is this photo turned?". For a photo that does not fit, use **Not Applicable**.
+4. Answer as many photos as you like. A session asks up to 40 questions, and stops early when more answers would not help. When it stops, a done screen shows the result.
+
+### Read the result
+
+On the done screen, "Fine-Tuned" shows how often the old and the new version agree with your answers, measured on answers kept aside. "Kept the Current Version" means your answers did not improve the model, or there were too few to tell.
+
+### Start from the purple dial
+
+When the model is unsure about many of a problem's photos, a purple dial appears on the problem's row. To start Fine-Tune from there, click the dial. The dial shows on at most two problems at a time. While it shows, the row's menu also has **Don't Suggest Fine-Tuning**.
+
+### Go back to the default version
+
+To go back to the default version, right-click the problem's row and choose **Reset Fine-Tuning**. Your answers are kept. If Protos updates the default version that your version was built on, Protos stops using your version and offers Fine-Tune again.
+
+### When Fine-Tune is dimmed
+
+**Fine-Tune…** is dimmed when the problem is already being fine-tuned, or when no unsure photos are left. The **Run** menu item is also dimmed while Update from Apple Photos runs.
+
+See [Data Quality](data-quality.md) for how the problems and their fixes work.
+
+## Train a Score recipe on your answers
+
+A Score recipe gives each photo a number. Some Score recipes can learn from your answers, so you can teach them where you draw the line. Sensitive Photos is one: it scores how explicit a photo is, in steps from 0 to 8, which [Sensitive Photos](recipe-explicit.md) lists. Training works for recipes that read embeddings (see [Embed and Match](embeddings.md)) and that ship already trained. On such a recipe's page in AI Studio, the main button asks you for answers and then trains.
+
+Before you can train, embed your photos and run the recipe once, because Protos picks the questions from the recipe's scores. To train, you need 48 new answers since the last training, covering at least three steps with 5 photos each. Until then, the bar says what is missing.
+
+1. On the recipe's page, click **Answer 48 Photos…** in the header or in the **Train It on Your Answers** section. A review opens with a round of 48 photos: the photos the model is least sure about and from the steps it gets wrong most, plus a few low scores. The bar reads, for example, "Fine-Tuning “Sensitive Photos”", with the round number and how many you answered.
+2. Answer each photo: approve the score, move the photo to the step it belongs to, or set it to 0.
+3. For 48 more photos, picked from your answers so far, click **Next Round**. When a round ends, its screen offers **Done**, **Next Round** and **Train**.
+4. Click **Train** in the bar. Training runs in Background Tasks.
+
+### Read the training result
+
+Protos keeps the new version only if it does at least as well as Protos's weights on answers it has not seen. The **Train It on Your Answers** section says "Right within ±1 on answers it never saw", with the share before and after, and "Kept" or "Not kept" with the reason.
+
+The recipe's **Fine-Tuning** card shows the result, for example "Version 1 in use · within one step on N % of your held-out answers, up from M % with Protos's weights". A version that did worse says "not used" and which steps need more answers.
+
+### Buttons on the recipe's page
+
+After a recipe has a run, the header shows **Show AI Album**, **Run…** and the answer or train button. Once you have enough new answers, the answer button reads **Answer More Photos…**, and **Train** (**Train Again** after the first training) comes first. The **Train It on Your Answers** section shows your new answers as a ring, and your answers per step, with the steps that have too few answers in orange. It has the same two buttons. They are dimmed with a reason, such as "Embed Photos first" or "Run it once first".
+
+### Switch or delete a version
+
+The **Fine-Tuning** card's table lists each version with its date, its answers and a score on your photos. To put another version in use, click **Use This Version**; Protos then scores the last run's photos again. To delete a version of yours, right-click it.
+
+Training changes only the scoring model. For Sensitive Photos, the child check stays on.
+
+## Where fine-tuned models are stored
+
+Fine-Tune saves each changed model in your Protos database, one set for each library. Protos does not ship, upload or share them. Resetting or deleting a version leaves your answers in place.
