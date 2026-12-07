@@ -386,7 +386,7 @@ These are the commands in the Help menu of the Protos menu bar.
 
 | Command | What it does | Shortcut | Action id |
 |---|---|---|---|
-| Copy Instructions for AI | Copies the command-line tool's full reference, for a chat assistant. | – | `query.copy-help-prompt` |
+| Copy Context for AI | Copies the command-line tool's full reference, for a chat assistant. | – | `query.copy-help-prompt` |
 | About This Row | Shows the description of the selected Library sidebar row, or the profile of the selected column in Data Studio. | – | `help.about-row` |
 | Protos Help | Opens the Protos help website in your browser. | ⌘? | `help.help` |
 | Keyboard Shortcuts | Lists every keyboard shortcut in the app. | – | `help.keyboard-shortcuts` |

@@ -80,7 +80,7 @@ To put back the filters you had, choose **⋯ ▸ Undo Write Filters**.
 
 Protos checks that the filters work before it applies them. If they do not, Protos asks the model again, up to the Retry setting. See [AI Helpers](ai-helpers.md). If every try fails, the bar says so and offers **Try Again**. Read what the model wrote before you rely on it.
 
-**Write Filters** is dimmed when no model is available or you have typed nothing. The model and the Retry setting are under AI Helpers in **Settings ▸ Models**. To use a chatbot of your own instead, choose **⋯ ▸ Copy Instructions for AI**, which copies a prompt, and then **Paste Answer from AI**, which reads the chatbot's reply back as filters.
+**Write Filters** is dimmed when no model is available or you have typed nothing. The model and the Retry setting are under AI Helpers in **Settings ▸ Models**. To use a chatbot of your own instead, choose **⋯ ▸ Copy Context for AI**, which copies a prompt, and then **Paste Answer from AI**, which reads the chatbot's reply back as filters.
 
 Replace Filters does not remove locked filters. To replace them, turn off **View ▸ Lock Filters** first.
 
@@ -129,4 +129,4 @@ Some conditions behave differently:
 
 While a Global Filter is on, a filter mark sits on All Photos in the sidebar and at the end of the Filter Bar. Its tooltip says how many photos are left out. To open the setting, click the mark.
 
-**Instructions for an AI assistant**: [brief-filter.md](brief-filter.md)
+**Context for an AI assistant**: [brief-filter.md](brief-filter.md)

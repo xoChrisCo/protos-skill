@@ -42,7 +42,7 @@ A query you type that still uses an old name fails with an error that says "now 
 
 If the SQL gives an error, the AI Helper tries again, up to the number of times set in [Settings ▸ Models](settings.md#models). To put your earlier text back, choose **Undo Write SQL**.
 
-To ask a chat assistant outside Protos instead, use the wand's **⋯** menu: **Copy Instructions for AI** copies what the assistant needs to know, and **Paste Answer from AI** pastes its SQL back into the editor.
+To ask a chat assistant outside Protos instead, use the wand's **⋯** menu: **Copy Context for AI** copies what the assistant needs to know, and **Paste Answer from AI** pastes its SQL back into the editor.
 
 To build a whole query by clicking instead of typing, choose **Query ▸ Build Query…** (⌥⌘E). It opens the Filter Builder.
 
@@ -101,7 +101,7 @@ To keep the rows of codes that have no entry in `value_code`, use `LEFT JOIN`. T
 
 `certainty` says how sure the words are. It is one of `decoded`, `likely`, `group`, `guess` or `unknown`. `likely` means one outside source agrees. `group` means Protos cannot tell several codes apart. Apple documents none of these codes. Where Protos has not decoded a number, its label reads "code N", with N the number.
 
-**Help ▸ Copy Instructions for AI** and the Write SQL prompt in Data Studio both teach an AI assistant this join.
+**Help ▸ Copy Context for AI** and the Write SQL prompt in Data Studio both teach an AI assistant this join.
 
 ## SQL functions for pictures
 
@@ -187,4 +187,4 @@ To remove a table you made, select it in the **Schema** list and choose **Edit �
 - [Menu Commands and Shortcuts](reference-commands.md) lists every Query command.
 - [Command-Line Commands](reference-cli.md) shows how to run SQL from a shell with `protos sql`.
 
-**Instructions for an AI assistant**: [brief-sql.md](brief-sql.md)
+**Context for an AI assistant**: [brief-sql.md](brief-sql.md)

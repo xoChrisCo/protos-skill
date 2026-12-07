@@ -360,7 +360,7 @@ Every menu item of Protos is a command, named by its menu and its name: `protos 
 
 | command | menu item | value | result | writes |
 |---|---|---|---|---|
-| `protos query copy-help-prompt` | Help ▸ Copy Instructions for AI |  | text |  |
+| `protos query copy-help-prompt` | Help ▸ Copy Context for AI |  | text |  |
 | `protos help about-row` | Help ▸ About This Row |  |  |  |
 | `protos help help` | Help ▸ Protos Help |  |  |  |
 | `protos help keyboard-shortcuts` | Help ▸ Keyboard Shortcuts |  |  |  |
@@ -422,4 +422,4 @@ Every menu item of Protos is a command, named by its menu and its name: `protos 
 | `protos tool both-equal` | Tool ▸ Both Equal |  |  | yes |
 | `protos tool skip-pair` | Tool ▸ Skip Pair |  |  | yes |
 
-**Instructions for an AI assistant**: [brief-cli.md](brief-cli.md)
+**Context for an AI assistant**: [brief-cli.md](brief-cli.md)
