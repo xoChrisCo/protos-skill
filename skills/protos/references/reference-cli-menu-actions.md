@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Every menu item of Protos is a command, named by its menu and its name: `protos MENU NAME`, or its id whole (`protos view.zoom-in`). It does what choosing the menu item does, on the front window's current state: the selection (set it with `select`), the open photo, the tab. It acts only when the item is enabled now; `protos actions --enabled` lists those, with their titles as the menu shows them. An action marked *value* takes one value, one of those `protos choices ID` lists now (a sort, a rating, an album). One whose result is *text* prints the text it copied; one whose result is *photo ids* prints the uuids it selected.
+Every menu item of Protos is a command, named by the two parts of its id: `protos view zoom-in`, or the id whole (`protos view.zoom-in`). The first part is not always the menu the item is in (the Image and Filter menus' items start with `view`), and where a command of the tool's own takes those words first (`edit`, `query`, `help`), only the id whole works: the table gives each one's spelling. It does what choosing the menu item does, on the front window's current state: the selection (set it with `select`), the open photo, the tab. It acts only when the item is enabled now; `protos actions --enabled` lists those, with their titles as the menu shows them. An action marked *value* takes one value, one of those `protos choices ID` lists now (a sort, a rating, an album). One whose result is *text* prints the text it copied; one whose result is *photo ids* prints the uuids it selected.
 
 ## Protos menu
 
@@ -79,44 +79,44 @@ Every menu item of Protos is a command, named by its menu and its name: `protos 
 | `protos view use-automatic-camera-kind` | File ▸ Use Automatic Kind |  |  | yes |
 | `protos file open-recent VALUE` | File ▸ Open Recent | value |  |  |
 | `protos file clear-recent` | File ▸ Clear Menu |  |  |  |
-| `protos query revert-to VALUE` | File ▸ Revert To | value |  | yes |
-| `protos query rename` | File ▸ Rename… |  |  | yes |
-| `protos query duplicate` | File ▸ Duplicate |  |  | yes |
+| `protos query.revert-to VALUE` | File ▸ Revert To | value |  | yes |
+| `protos query.rename` | File ▸ Rename… |  |  | yes |
+| `protos query.duplicate` | File ▸ Duplicate |  |  | yes |
 | `protos file library-info` | File ▸ Library Info |  |  |  |
 
 ## Edit menu
 
 | command | menu item | value | result | writes |
 |---|---|---|---|---|
-| `protos edit deselect-all` | Edit ▸ Deselect All |  |  |  |
-| `protos edit select-group` | Edit ▸ Select Group |  |  |  |
-| `protos edit select-next-group` | Edit ▸ Select Next Group |  |  |  |
-| `protos edit select-previous-group` | Edit ▸ Select Previous Group |  |  |  |
-| `protos edit select-screenshots` | Edit ▸ Select Screenshots |  | photo ids |  |
-| `protos edit copy-pixel-colour` | Edit ▸ Copy Pixel Color |  | text |  |
-| `protos edit copy-filename` | Edit ▸ Copy Filename |  | text |  |
-| `protos edit copy-photo-id` | Edit ▸ Copy Photo ID |  | text |  |
-| `protos edit copy-metadata` | Edit ▸ Copy Metadata as JSON |  | text |  |
-| `protos edit copy-metadata-options` | Edit ▸ Copy Metadata with Options… |  |  |  |
-| `protos edit copy-with-headers` | Edit ▸ Copy with Headers |  | text |  |
-| `protos edit copy-as-csv` | Edit ▸ CSV |  | text |  |
-| `protos edit copy-as-json` | Edit ▸ JSON |  | text |  |
-| `protos edit copy-as-sql` | Edit ▸ SQL |  | text |  |
-| `protos edit set-empty-text` | Edit ▸ Set to Empty Text |  |  | yes |
-| `protos edit fill-down` | Edit ▸ Fill Down |  |  | yes |
-| `protos edit fill-right` | Edit ▸ Fill Right |  |  | yes |
-| `protos edit select-row` | Edit ▸ Select Row |  |  |  |
-| `protos edit select-column` | Edit ▸ Select Column |  |  |  |
-| `protos edit find` | Edit ▸ Find… |  |  |  |
-| `protos edit advanced-search` | Edit ▸ Advanced Search… |  |  |  |
-| `protos edit find-next` | Edit ▸ Find Next |  |  |  |
-| `protos edit find-previous` | Edit ▸ Find Previous |  |  |  |
-| `protos edit use-selection-for-find` | Edit ▸ Use Selection for Find |  |  |  |
-| `protos edit clear-search-history` | Edit ▸ Clear Search History… |  |  | yes |
-| `protos edit clear-console` | Edit ▸ Clear Console |  |  |  |
+| `protos edit.deselect-all` | Edit ▸ Deselect All |  |  |  |
+| `protos edit.select-group` | Edit ▸ Select Group |  |  |  |
+| `protos edit.select-next-group` | Edit ▸ Select Next Group |  |  |  |
+| `protos edit.select-previous-group` | Edit ▸ Select Previous Group |  |  |  |
+| `protos edit.select-screenshots` | Edit ▸ Select Screenshots |  | photo ids |  |
+| `protos edit.copy-pixel-colour` | Edit ▸ Copy Pixel Color |  | text |  |
+| `protos edit.copy-filename` | Edit ▸ Copy Filename |  | text |  |
+| `protos edit.copy-photo-id` | Edit ▸ Copy Photo ID |  | text |  |
+| `protos edit.copy-metadata` | Edit ▸ Copy Metadata as JSON |  | text |  |
+| `protos edit.copy-metadata-options` | Edit ▸ Copy Metadata with Options… |  |  |  |
+| `protos edit.copy-with-headers` | Edit ▸ Copy with Headers |  | text |  |
+| `protos edit.copy-as-csv` | Edit ▸ CSV |  | text |  |
+| `protos edit.copy-as-json` | Edit ▸ JSON |  | text |  |
+| `protos edit.copy-as-sql` | Edit ▸ SQL |  | text |  |
+| `protos edit.set-empty-text` | Edit ▸ Set to Empty Text |  |  | yes |
+| `protos edit.fill-down` | Edit ▸ Fill Down |  |  | yes |
+| `protos edit.fill-right` | Edit ▸ Fill Right |  |  | yes |
+| `protos edit.select-row` | Edit ▸ Select Row |  |  |  |
+| `protos edit.select-column` | Edit ▸ Select Column |  |  |  |
+| `protos edit.find` | Edit ▸ Find… |  |  |  |
+| `protos edit.advanced-search` | Edit ▸ Advanced Search… |  |  |  |
+| `protos edit.find-next` | Edit ▸ Find Next |  |  |  |
+| `protos edit.find-previous` | Edit ▸ Find Previous |  |  |  |
+| `protos edit.use-selection-for-find` | Edit ▸ Use Selection for Find |  |  |  |
+| `protos edit.clear-search-history` | Edit ▸ Clear Search History… |  |  | yes |
+| `protos edit.clear-console` | Edit ▸ Clear Console |  |  |  |
 | `protos image copy-text` | Edit ▸ Copy Text |  | text |  |
-| `protos query delete-table` | Edit ▸ Delete Table… |  |  | yes |
-| `protos query delete` | Edit ▸ Delete… |  |  | yes |
+| `protos query.delete-table` | Edit ▸ Delete Table… |  |  | yes |
+| `protos query.delete` | Edit ▸ Delete… |  |  | yes |
 
 ## View menu
 
@@ -299,22 +299,22 @@ Every menu item of Protos is a command, named by its menu and its name: `protos 
 
 | command | menu item | value | result | writes |
 |---|---|---|---|---|
-| `protos query run` | Query ▸ Run |  | job | yes |
-| `protos query stop` | Query ▸ Stop |  |  |  |
-| `protos query ask` | Query ▸ Write SQL from a Description… |  |  |  |
-| `protos query build` | Query ▸ Build Query… |  |  |  |
-| `protos query toggle-comment` | Query ▸ Toggle Comment |  |  |  |
-| `protos query show-in-library` | Query ▸ Show in Library |  |  |  |
-| `protos query add-to-analytics` | Query ▸ Add to Analytics… |  |  | yes |
-| `protos query library-sidebar` | Query ▸ Add to Library Sidebar |  |  | yes |
-| `protos query database` | Query ▸ Show Database |  |  |  |
-| `protos query history` | Query ▸ Show History |  |  |  |
-| `protos query show-columns` | Query ▸ Show Columns |  |  |  |
-| `protos query show-rows` | Query ▸ Show Rows |  |  |  |
-| `protos query open-rows-as-query` | Query ▸ Open as Query |  |  |  |
-| `protos query edit-results` | Query ▸ Edit Results |  |  |  |
-| `protos query reset-to-default` | Query ▸ Reset to Default |  |  | yes |
-| `protos query keep-my-edit` | Query ▸ Keep My Edit |  |  | yes |
+| `protos query.run` | Query ▸ Run |  | job | yes |
+| `protos query.stop` | Query ▸ Stop |  |  |  |
+| `protos query.ask` | Query ▸ Write SQL from a Description… |  |  |  |
+| `protos query.build` | Query ▸ Build Query… |  |  |  |
+| `protos query.toggle-comment` | Query ▸ Toggle Comment |  |  |  |
+| `protos query.show-in-library` | Query ▸ Show in Library |  |  |  |
+| `protos query.add-to-analytics` | Query ▸ Add to Analytics… |  |  | yes |
+| `protos query.library-sidebar` | Query ▸ Add to Library Sidebar |  |  | yes |
+| `protos query.database` | Query ▸ Show Database |  |  |  |
+| `protos query.history` | Query ▸ Show History |  |  |  |
+| `protos query.show-columns` | Query ▸ Show Columns |  |  |  |
+| `protos query.show-rows` | Query ▸ Show Rows |  |  |  |
+| `protos query.open-rows-as-query` | Query ▸ Open as Query |  |  |  |
+| `protos query.edit-results` | Query ▸ Edit Results |  |  |  |
+| `protos query.reset-to-default` | Query ▸ Reset to Default |  |  | yes |
+| `protos query.keep-my-edit` | Query ▸ Keep My Edit |  |  | yes |
 
 ## Run menu
 
@@ -360,15 +360,15 @@ Every menu item of Protos is a command, named by its menu and its name: `protos 
 
 | command | menu item | value | result | writes |
 |---|---|---|---|---|
-| `protos query copy-help-prompt` | Help ▸ Copy Context for AI |  | text |  |
-| `protos help about-row` | Help ▸ About This Row |  |  |  |
-| `protos help help` | Help ▸ Protos Help |  |  |  |
-| `protos help keyboard-shortcuts` | Help ▸ Keyboard Shortcuts |  |  |  |
-| `protos help feature-tour` | Help ▸ Feature Tour |  |  |  |
-| `protos help privacy` | Help ▸ About Protos & Privacy |  |  |  |
-| `protos help cli` | Help ▸ Command-Line Tool |  |  |  |
-| `protos help contact-support` | Help ▸ Contact Support… |  |  |  |
-| `protos help diagnostic-report` | Help ▸ Create Diagnostic Report… |  |  |  |
+| `protos query.copy-help-prompt` | Help ▸ Copy Context for AI |  | text |  |
+| `protos help.about-row` | Help ▸ About This Row |  |  |  |
+| `protos help.help` | Help ▸ Protos Help |  |  |  |
+| `protos help.keyboard-shortcuts` | Help ▸ Keyboard Shortcuts |  |  |  |
+| `protos help.feature-tour` | Help ▸ Feature Tour |  |  |  |
+| `protos help.privacy` | Help ▸ About Protos & Privacy |  |  |  |
+| `protos help.cli` | Help ▸ Command-Line Tool |  |  |  |
+| `protos help.contact-support` | Help ▸ Contact Support… |  |  |  |
+| `protos help.diagnostic-report` | Help ▸ Create Diagnostic Report… |  |  |  |
 
 ## Tool menu
 

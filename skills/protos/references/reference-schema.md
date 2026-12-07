@@ -6,7 +6,7 @@ Applies to Protos 1.0.
 
 This page lists the tables and columns of Protos's database, with each column's type and meaning. The database is a SQLite file named library.db, and you can query it in Data Studio.
 
-The tables named `ai_*` hold what Protos computes and what you add. The other tables, listed on this page, are copied from Apple Photos and rebuilt by every update. Protos changes the Apple Photos library only when you write changes back with File ▸ Write Changes to Apple Photos….
+The tables named `ai_*` hold what Protos computes and what you add, and every update carries them across. Most other tables, listed on this page, are read from Apple Photos and made again by every update; `meta` and `measure_stats` are Protos's own notes on that read, made with it, and `score` and `embedding` stay empty. The views and `value_code` are made each time the database is opened, from the tables and your answers, and are never stored. A few tables are in the file and can be queried but are not listed, and may change: the `ai_eval*` tables of internal evaluation runs, the weather and ground-height caches (`ai_weather`, `ai_weather_day`, `ai_weather_look`, `ai_ground_elevation`, and the `photo_environment` and `photo_ground` views over them), the `scope` view (the rows of `photo` in the library, for Analytics), and in a library from before place regions, `ai_place_group` and `ai_place_group_member`, which nothing reads now. Protos changes the Apple Photos library only when you write changes back with File ▸ Write Changes to Apple Photos….
 
 ## Where the photo and face tables are listed
 
@@ -25,6 +25,37 @@ The `ai_*` tables are split over 4 pages by the letter after `ai_`.
 ## Apple's coded columns and the value_code table
 
 Some columns copied from Apple Photos hold a number that stands for a word: `face.pose`, `face.eyes_state`, `photo.hdr_type` and others. The `value_code` table below holds the words, and each coded column's codes are listed under its table. [Database](database.md#show-words-for-apples-code-numbers) shows how to join it.
+
+## The activity_group table
+
+Every activity the Activities recipe knows, with its group. A temporary view.
+
+| Column | Meaning |
+|---|---|
+| `tag` | An activity. |
+| `grp` | Its group: Sport, Social, Travel or Everyday. |
+
+## The activity_photo table
+
+The activities each photo shows: yours from Assign Tags first, else the Activities recipe's latest answer. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
+| `tags` | – | The activities, joined by "; "; empty for Not Applicable. |
+| `source` | – | you for yours, model for the recipe's. |
+
+## The activity_tag table
+
+activity_photo with one row per activity, its group and its place in the photo's list. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
+| `tag` | – | One activity. |
+| `grp` | – | Its group: Sport, Social, Travel or Everyday. |
+| `rank` | – | Its place in the photo's list, from 1. |
+| `source` | – | you for yours, model for the recipe's. |
 
 ## The album table
 
@@ -101,6 +132,15 @@ Faces you told Apple Photos are not a given person.
 | `face_id` | INTEGER | The face (face.id). |
 | `person_id` | INTEGER | The person it is not (person.id). |
 
+## The face_who table
+
+Your Name Faces answers that name someone: the face and the person. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `face_id` | INTEGER | The face (face.id). |
+| `person_uuid` | – | Who it is (person.uuid or ai_person.uuid). |
+
 ## The faceprint_vector table
 
 Apple's face print for each face, decoded: a 128-number vector, for telling people apart. Faces Apple saw only from behind have none.
@@ -130,6 +170,14 @@ Apple's areas of interest placed on the map from the photos tagged with them: on
 | `city` | TEXT | The city most of its photos are in. |
 | `source` | TEXT | Where it comes from: apple, Apple's reverse geocode. |
 
+## The me_person table
+
+The person who is you: the one chosen in Settings ▸ People, else the one Apple Photos marks as you. A temporary view.
+
+| Column | Meaning |
+|---|---|
+| `person_uuid` | Your person (person.uuid or ai_person.uuid). |
+
 ## The measure_stats table
 
 How each of Apple's measures is spread over the library, worked out when Protos reads the library, so the sidebar can draw each histogram at once.
@@ -152,6 +200,43 @@ Facts about this database: when Protos read the library, which one, on which mac
 |---|---|---|
 | `key` | TEXT | The fact's name, such as built_at, schema_version, source_library, source_library_id (Apple Photos' own id for the library, which a copy keeps) or count_photos. |
 | `value` | TEXT | The fact, as text. |
+
+## The people_all table
+
+Every person: Apple Photos' people, then the ones you made in Name Faces. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `id` | INTEGER | The person's number; face.person_id points here. |
+| `uuid` | TEXT | Apple Photos' own identifier for the person. |
+| `name` | TEXT | The full name, where you gave one. |
+| `display_name` | TEXT | The name Apple Photos shows. |
+| `type` | INTEGER | Whether this person is a favorite or hidden in People (ZTYPE): -1 hidden; 0 neither; 1 favorite. Decoded from your library; Apple documents none of these codes. Join value_code for the words. |
+| `face_count` | INTEGER | How many faces Apple Photos gives this person. |
+| `detection_type` | INTEGER | What Apple Photos found here: a person, a dog or a cat (ZDETECTIONTYPE): 1 a person; 3 a dog; 4 a cat. Decoded from your library; Apple documents none of these codes. Join value_code for the words. |
+
+## The people_own table
+
+The people you made in Name Faces. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `uuid` | TEXT | The person's id (ai_person.uuid). |
+| `name` | TEXT | The name you gave. |
+
+## The people_photos table
+
+Apple Photos' people, as person lists them. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `id` | INTEGER | The person's number; face.person_id points here. |
+| `uuid` | TEXT | Apple Photos' own identifier for the person. |
+| `name` | TEXT | The full name, where you gave one. |
+| `display_name` | TEXT | The name Apple Photos shows. |
+| `type` | INTEGER | Whether this person is a favorite or hidden in People (ZTYPE): -1 hidden; 0 neither; 1 favorite. Decoded from your library; Apple documents none of these codes. Join value_code for the words. |
+| `face_count` | INTEGER | How many faces Apple Photos gives this person. |
+| `detection_type` | INTEGER | What Apple Photos found here: a person, a dog or a cat (ZDETECTIONTYPE): 1 a person; 3 a dog; 4 a cat. Decoded from your library; Apple documents none of these codes. Join value_code for the words. |
 
 ## The person table
 
@@ -258,7 +343,7 @@ Who is in each photo: one row per photo per person, every visible human face cou
 
 ## The photo_score table
 
-Each AI Studio sidebar run's score by the name the Filter Builder gives it, 0 to 100, with its step, years or unit beside it. A temporary view.
+Each AI Studio sidebar run's score by the name the Filter Builder gives it, 0 to 100, with its step, years or unit beside it: a column or a few per run, so its columns differ from library to library. A temporary view.
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -271,7 +356,7 @@ Each photo's shape from width ÷ height, Panorama (2.00 and up) to Vertical Pano
 | Column | Type | Meaning |
 |---|---|---|
 | `uuid` | TEXT | The photo (photo.uuid). |
-| `aspect_ratio` | BLOB | Width ÷ height, as in photo. |
+| `aspect_ratio` | – | Width ÷ height, as in photo. |
 | `shape` | – | Its shape from width ÷ height: Panorama, Landscape, Square, Portrait or Vertical Panorama. |
 
 ## The photo_text table
@@ -315,6 +400,70 @@ Which photos are in each of Apple Photos' trips, trashed and hidden ones too, as
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
 | `extended` | INTEGER | 1 when the photo is in Apple's shorter pick of the trip's photos. |
 
+## The photo_view table
+
+One row per photo with friendly columns: the view the command-line tool's --where, --directory-sql, --filename-sql and --keyword-sql options read. Lists are one text, joined by commas. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `uuid` | TEXT | The photo's id in Photos. |
+| `original_name` | – | The file's name when imported, with its extension (IMG_1234.HEIC). |
+| `original_stem` | – | original_name without its extension (IMG_1234). |
+| `created` | – | When it was taken, local time: 2024-03-14 15:42:07. |
+| `created_utc` | – | When it was taken, UTC. |
+| `tz_offset` | – | Its time zone's offset from UTC, in seconds. |
+| `year` | – | Year taken, four digits: 2024. |
+| `month` | – | Month taken, two digits: 03. |
+| `month_name` | – | Month taken, in words: March. |
+| `day` | – | Day of the month taken, two digits: 14. |
+| `date` | – | The day taken: 2024-03-14. |
+| `time` | – | The time taken: 15.42.07 (dots, safe in a file name). |
+| `added` | – | When it was added to Photos, UTC. |
+| `kind` | – | photo or video. |
+| `title` | – | Its title in Photos. |
+| `description` | – | Its caption in Photos. |
+| `keywords` | – | Its keywords in Photos. |
+| `persons` | – | Named people on it, largest face first. |
+| `albums` | – | The Photos albums it is in. |
+| `album` | TEXT | The first of albums, by name; empty when in none. |
+| `own_albums` | – | Your albums in Protos that hold it. |
+| `ai_albums` | – | The AI Albums it is in, as stored. |
+| `labels` | – | Apple's scene labels for it (beach, dog, sunset). |
+| `rating` | – | Your rating in Protos: 1 to 5 stars, 0 none, -1 marked for deletion. |
+| `favorite` | – | 1 when a favorite in Photos. |
+| `hidden` | – | 1 when hidden in Photos. |
+| `place_country` | TEXT | Country, from Photos' place. |
+| `place_state` | TEXT | State or region. |
+| `place_city` | TEXT | City or town. |
+| `place` | TEXT | The most precise place name Photos has. |
+| `latitude` | – | Latitude, or NULL. |
+| `longitude` | – | Longitude, or NULL. |
+| `camera` | – | Camera make and model. |
+| `lens` | – | Lens model. |
+| `width` | – | Width in pixels. |
+| `height` | – | Height in pixels. |
+| `file_size` | – | The original's size in bytes. |
+| `duration` | – | A video's length in seconds. |
+| `edited` | – | 1 when edited in Photos. |
+| `edited_at` | – | When it was last edited in Photos, UTC, or NULL. |
+| `aesthetics` | REAL | Apple's aesthetic score, 0 to 1. |
+| `curation` | REAL | Apple's curation score, 0 to 1. |
+| `iconic` | REAL | Apple's iconic score, 0 to 1. |
+| `in_library` | – | 1 for a photo the library shows: not trashed, hidden or only in an iCloud link. |
+| `live` | – | 1 for a Live Photo. |
+| `portrait` | – | 1 for a Portrait-mode photo. |
+| `panorama` | – | 1 for a panorama. |
+| `screenshot` | – | 1 for a screenshot. |
+| `screen_recording` | – | 1 for a screen recording. |
+| `slow_mo` | – | 1 for a slow-motion video. |
+| `time_lapse` | – | 1 for a time-lapse video. |
+| `selfie` | – | 1 for a photo from the front camera. |
+| `hdr` | – | 1 when the camera recorded HDR. |
+| `burst` | – | 1 for a photo in a burst. |
+| `raw` | – | 1 for a RAW+JPEG pair. |
+| `local` | – | 1 when the original is on this Mac, 0 when only in iCloud. |
+| `file_type` | – | The original's file type (public.heic, com.sony.arw-raw-image). |
+
 ## The place table
 
 Apple's offline place hierarchy for each photo, smallest area first: street, area of interest, city, municipality, region, country.
@@ -326,6 +475,22 @@ Apple's offline place hierarchy for each photo, smallest area first: street, are
 | `name` | TEXT | The place's name. |
 | `place_type` | INTEGER | Apple's place type code. Known: 7 sea, ocean or fjord; 8 area of interest; 9 lake; 11 island; 12 street; 14 postcode. Others are stored raw. |
 | `area` | REAL | The place's area, as Apple gives it. |
+
+## The recipe_answer table
+
+Each recipe's latest answer per photo or face and field, from ordinary runs only. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `recipe` | TEXT | The recipe's key (ai_model.key). |
+| `recipe_name` | TEXT | The recipe's name as shown. |
+| `item_kind` | – | photo or face. |
+| `item_id` | TEXT | The photo's uuid, or the face's id as text. |
+| `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
+| `field` | – | A Describe recipe's field; empty for a score or a class. |
+| `value` | – | The answer: a score (0 to 100), a class or a text. |
+| `confidence` | – | How sure the run was, 0 to 1; NULL where it gives none. |
+| `version_id` | – | The run that gave it (ai_version.id). |
 
 ## The sceneprint table
 

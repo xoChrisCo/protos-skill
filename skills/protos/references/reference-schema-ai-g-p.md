@@ -224,8 +224,8 @@ Each location history import (File ▸ Import…): the file, its format, the tim
 | `file_name` | TEXT | The file's name. | – |
 | `formats` | TEXT | What it held: timeline, records or semantic, comma-separated. | – |
 | `file_bytes` | INTEGER | The file's size, in bytes. | bytes |
-| `first_t` | INTEGER | The first instant it covered, in Unix seconds (UTC). | – |
-| `last_t` | INTEGER | The last instant it covered, in Unix seconds (UTC). | – |
+| `first_t` | INTEGER | The first instant it covered, in Unix seconds (UTC). | Unix s |
+| `last_t` | INTEGER | The last instant it covered, in Unix seconds (UTC). | Unix s |
 | `points_added` | INTEGER | How many points it added. | – |
 | `visits_added` | INTEGER | How many visits it added. | – |
 | `skipped` | INTEGER | How many points and visits an earlier import already held. | – |
@@ -244,8 +244,8 @@ Each photo without GPS matched to where your phone was when it was taken: the pl
 | `probability` | REAL | How likely the match is right, 0 to 1. | 0 to 1 |
 | `gap_seconds` | INTEGER | Seconds between the points either side of the photo; for near, to the one point. | s |
 | `side` | TEXT | For near: before or after the photo. | – |
-| `from_t` | INTEGER | For a visit: when the stay began, in Unix seconds. | – |
-| `to_t` | INTEGER | For a visit: when it ended, in Unix seconds. | – |
+| `from_t` | INTEGER | For a visit: when the stay began, in Unix seconds. | Unix s |
+| `to_t` | INTEGER | For a visit: when it ended, in Unix seconds. | Unix s |
 | `place_name` | TEXT | The place's name, when the file gives one. | – |
 | `updated_at` | TEXT | When the row last changed, as UTC text. | – |
 
@@ -253,31 +253,31 @@ Each photo without GPS matched to where your phone was when it was taken: the pl
 
 Where your phone was, from an imported Google Maps Timeline or Takeout file: one row per instant and place, in E7 degrees (divide by 10,000,000).
 
-| Column | Type | Meaning |
-|---|---|---|
-| `t` | INTEGER | When, in Unix seconds (UTC). |
-| `lat_e7` | INTEGER | Latitude × 10,000,000. |
-| `lon_e7` | INTEGER | Longitude × 10,000,000. |
-| `accuracy_m` | INTEGER | How far off the phone said it could be, in meters. |
-| `kind` | TEXT | raw (a reading), path (a point on a route) or activity (the start or end of a move). |
-| `device` | TEXT | The phone it came from, when the file says. |
-| `import_id` | INTEGER | The import that first brought it (ai_location_history_import). |
+| Column | Type | Meaning | Range |
+|---|---|---|---|
+| `t` | INTEGER | When, in Unix seconds (UTC). | Unix s |
+| `lat_e7` | INTEGER | Latitude × 10,000,000. | – |
+| `lon_e7` | INTEGER | Longitude × 10,000,000. | – |
+| `accuracy_m` | INTEGER | How far off the phone said it could be, in meters. | – |
+| `kind` | TEXT | raw (a reading), path (a point on a route) or activity (the start or end of a move). | – |
+| `device` | TEXT | The phone it came from, when the file says. | – |
+| `import_id` | INTEGER | The import that first brought it (ai_location_history_import). | – |
 
 ## The ai_location_history_visit table
 
 Stays at a place from an imported Google Maps Timeline or Takeout file: when it began and ended, and the place, in E7 degrees.
 
-| Column | Type | Meaning |
-|---|---|---|
-| `start_t` | INTEGER | When the stay began, in Unix seconds (UTC). |
-| `end_t` | INTEGER | When it ended. |
-| `lat_e7` | INTEGER | Latitude × 10,000,000. |
-| `lon_e7` | INTEGER | Longitude × 10,000,000. |
-| `place_id` | TEXT | Google's id for the place. |
-| `place_name` | TEXT | The place's name, when the file gives one. |
-| `semantic_type` | TEXT | Google's kind of place: HOME, WORK and so on. |
-| `probability` | REAL | How sure Google was of the place, 0 to 1. |
-| `import_id` | INTEGER | The import that first brought it (ai_location_history_import). |
+| Column | Type | Meaning | Range |
+|---|---|---|---|
+| `start_t` | INTEGER | When the stay began, in Unix seconds (UTC). | Unix s |
+| `end_t` | INTEGER | When it ended. | Unix s |
+| `lat_e7` | INTEGER | Latitude × 10,000,000. | – |
+| `lon_e7` | INTEGER | Longitude × 10,000,000. | – |
+| `place_id` | TEXT | Google's id for the place. | – |
+| `place_name` | TEXT | The place's name, when the file gives one. | – |
+| `semantic_type` | TEXT | Google's kind of place: HOME, WORK and so on. | – |
+| `probability` | REAL | How sure Google was of the place, 0 to 1. | – |
+| `import_id` | INTEGER | The import that first brought it (ai_location_history_import). | – |
 
 ## The ai_mark_score table
 
@@ -293,7 +293,7 @@ What AI Image's model gave a photo whose file's AI mark now scores it 9, kept to
 
 ## The ai_measure table
 
-Scores the Library uses like Apple's measures: each AI Album's active run as m<model id>, each run in the sidebar's AI Albums section as s<slot>. Made from ai_score.
+Scores the Library uses like Apple's measures, a column added for each: each AI Album's active run as m<model id>, each run in the sidebar's AI Albums section as s<slot> (s1, s2 and on, as slots are used), so its columns differ from library to library. Made from ai_score.
 
 | Column | Type | Meaning |
 |---|---|---|

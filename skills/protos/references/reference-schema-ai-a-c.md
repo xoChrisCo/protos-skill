@@ -47,7 +47,7 @@ The albums, Smart Albums and folders in Protos: those from Apple Photos, the one
 | `rules` | TEXT | A Smart Album of Apple Photos: its rules, as Protos read them. |
 | `gone_at` | TEXT | When it was deleted in Apple Photos while it still held changes here; it never syncs again. |
 | `rename_asked` | INTEGER | 1 when it was renamed both here and in Apple Photos before renames were written to Apple Photos; such a rename waits as changed in Apple Photos. |
-| `created_at` | TEXT | When the row was created, as UTC text. |
+| `created_at` | TEXT | When it was made, as UTC text such as 2026-11-01T08:27:21Z; older rows read 2026-06-03 22:37:47, in local time for an album made here, so compare it through datetime(), never as text. |
 | `model_id` | INTEGER | An AI Album's model (ai_model.id). |
 | `source_id` | INTEGER | The album an AI Album was trained from (ai_album.id). |
 | `include` | TEXT | An AI Album's Include level: very_likely, likely or possible. |
@@ -80,7 +80,7 @@ The photos in each album made here, one row each.
 |---|---|---|
 | `album_id` | INTEGER | The album (ai_album.id). |
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
-| `added_at` | TEXT | When it was added, as UTC text. |
+| `added_at` | TEXT | When it was added, as UTC text such as 2026-11-01T08:27:21Z; in an album of Apple Photos, the album's own creation date, which older rows write 2026-06-03 22:37:47, so compare it through datetime(), never as text. |
 
 ## The ai_analytics_subpage table
 
@@ -118,7 +118,7 @@ Every answer you gave a suggestion or a Tool: what was suggested, how sure it wa
 | `exclude` | TEXT | Photos the answer is never carried to: the one you were on and the next. |
 | `answered_at` | TEXT | When, as UTC text. |
 | `superseded_by` | INTEGER | The later answer for the same photo that replaced this one. |
-| `undone_at` | TEXT | When it was undone, as UTC text. |
+| `undone_at` | TEXT | When it was undone, as UTC text with or without milliseconds (2026-11-16T21:58:27.145Z), so compare it through datetime(). |
 | `source` | TEXT | Who gave it: empty for you, photos for an edit found in Photos. |
 | `surface` | TEXT | Where it was given: best_guess, fix, tool, review, viewer or photos. |
 | `gesture` | TEXT | How: key_y, key_n, digit, return, space, drop, approve_skipped, menu or click. |

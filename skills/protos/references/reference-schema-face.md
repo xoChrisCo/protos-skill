@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-This page lists the columns of the `face` table in Protos's database, with each column's type and meaning, and the codes of its coded columns. The table is copied from Apple Photos and rebuilt by every update. The other tables are on the [Database Schema](reference-schema.md) page.
+This page lists the columns of the `face` table in Protos's database, with each column's type and meaning, and the codes of its coded columns. The table is read from Apple Photos and made again by every update. The other tables are on the [Database Schema](reference-schema.md) page.
 
 ## The face table
 
@@ -15,14 +15,14 @@ Every face Apple Photos found, tiny background faces and pets (detection_type) i
 | `id` | INTEGER | The face's number. | – |
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). | – |
 | `person_id` | INTEGER | The person the face belongs to (person.id); NULL when none. | – |
-| `quality` | REAL | Apple's face quality (ZQUALITY). | – |
-| `quality_measure` | REAL | Apple's face quality measure (ZQUALITYMEASURE). | – |
+| `quality` | REAL | Apple's face quality (ZQUALITY): −1 where Apple has not measured it, else 0 to about 0.9. | −1 (not measured), else 0 to about 0.9 |
+| `quality_measure` | REAL | Apple's face quality measure (ZQUALITYMEASURE): a whole number, 0 to about 750. | 0 to about 750 |
 | `size` | REAL | The face's size (ZSIZE), 0 to 1. | 0 to 1 |
 | `center_x` | REAL | The face's center across the image (ZCENTERX), about 0 to 1. | about 0 to 1 |
 | `center_y` | REAL | The face's center in the other direction (ZCENTERY), about 0 to 1. | about 0 to 1 |
 | `roll` | REAL | The head's tilt (ZROLL), in radians, −π to π. | radians |
 | `yaw` | REAL | The head's turn (ZPOSEYAW). | – |
-| `blur` | REAL | Apple's blur score for the face. | – |
+| `blur` | REAL | Apple's blur score for the face, 0 to 1. | 0 to 1 |
 | `eyes_state` | REAL | Whether Apple Photos saw this face's eyes open or shut (ZEYESSTATE): 0 not analyzed; 1 eyes shut; 2 eyes open. Decoded from your library; Apple documents none of these codes. Join value_code for the words. | – |
 | `left_eye_closed` | REAL | 1 if the left eye is shut. | – |
 | `right_eye_closed` | REAL | 1 if the right eye is shut. | – |
