@@ -7,6 +7,7 @@
   },
   "homepage": "https://protos.photos/ai",
   "repository": "https://github.com/xochrisco/protos-skill",
+  "license": "MIT",
   "keywords": [
     "apple-photos",
     "photos",
