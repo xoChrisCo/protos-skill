@@ -1,0 +1,16 @@
+{
+  "name": "protos",
+  "owner": {
+    "name": "Protos",
+    "url": "https://protos.photos"
+  },
+  "description": "The Protos skill for Claude, written from the help at https://protos.photos/help/.",
+  "plugins": [
+    {
+      "name": "protos",
+      "source": "./",
+      "description": "The help for Protos, the Mac app for Apple Photos libraries, as a skill: how-to answers, SQL, filter conditions and protos commands.",
+      "homepage": "https://protos.photos/ai"
+    }
+  ]
+}

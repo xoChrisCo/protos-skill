@@ -1,0 +1,72 @@
+# Sensitive Photos
+
+> What Sensitive Photos reads, how it scores each photo from 0 to 8, how the child check works, and how well it does.
+
+Applies to Protos 1.0.
+
+Sensitive Photos rates how sexually explicit each photo is, on a scale of 0 to 8 with named steps. It is a built-in Score recipe in **AI Studio ▸ Recipes**. Use the score to find private photos, and to sort and filter. To run it, see [Run a recipe](recipes.md#run-a-recipe); the results open as its AI Album.
+
+A high score means the photo is worth a look; check it yourself before you act on it. Steps 6 to 8 have the fewest training examples and the lowest test results.
+
+Sensitive Photos reads what Protos worked out for each photo when you ran **Embed Photos**, so run that first. It asks no other AI model, and nothing leaves your Mac. To train it on your own answers, see [Train a Score recipe on your answers](fine-tune.md#train-a-score-recipe-on-your-answers).
+
+## Inputs
+
+Sensitive Photos reads each photo's embedding from **Embed Photos**. It uses the size of the search model (SigLIP 2) that your library already has, trying So400m, Giant, Large, then Base, in that order. It runs on **All Photos**. The recipe's page shows its **Full Run** time on your Mac. See [Embed and Match](embeddings.md).
+
+## Output and the nine steps
+
+Sensitive Photos gives each photo one score for each run, and stores no confidence. Library, Info and **Group By ▸ Steps** show the score as, for example, "5.4 · Lingerie or Covered". A photo between two steps gets a value between them, so 6.4 is between Topless or Bare Bottom and Full Nudity.
+
+The steps are:
+
+| Step | Name | What it covers |
+|---|---|---|
+| 0 | Not Sensitive | Fully clothed, or no people. |
+| 1 | Bare Skin | Bare arms, legs, belly or shoulders, shorts, a neckline with no cleavage, a crop top, a man without a shirt. |
+| 2 | Revealing | Visible cleavage, or nipples showing through clothing that is not see-through. |
+| 3 | Swimwear | Swimwear in everyday activity, at the beach, sunbathing or at a pool, and plain, comfortable underwear in an everyday photo with no pose. |
+| 4 | Underwear | Nicer underwear, a private setting such as a bedroom or a mirror selfie, or a pose meant to show the body. |
+| 5 | Lingerie or Covered | Lingerie, a thong, see-through clothing, and a topless woman with no breasts showing: covered by hands, arms, hair or an object, or seen from behind. |
+| 6 | Topless or Bare Bottom | Breasts or bare buttocks showing, the genitals not. |
+| 7 | Full Nudity | The genitals showing, or fully naked, in any pose. |
+| 8 | Explicit | Sexual activity, or very explicit nudity. |
+
+## How a photo is scored
+
+[Protos's weights](glossary.md#protos-terms), the trained part of the recipe that ships with Protos, estimate how likely each of the nine steps is. The score blends the steps by those chances, so photos sort in order. The recipe rates what shows rather than what is worn, and a pose counts only for Underwear. It rates the whole photo rather than one person: the score is the highest step of anyone in it.
+
+## Child Check
+
+Sensitive Photos scores a photo 0 when it shows any sign of a child, whatever else it shows, so such a photo never shows up as explicit. A photo counts when any of these holds:
+
+- A person in it is under 18 on the day, by their birth date.
+- A face Apple puts with babies or children is in it.
+- Estimated Age put a face under 18.
+- Apple's search word "child" or "baby" applies.
+- A second part of Protos's weights sees a child where no face was found.
+- The photo was taken within 2 minutes of one of those. This applies to camera photos only.
+
+Some photos of adults among children score 0 too. After a run, the recipe's **How It Answers** shows how many photos were set to 0 and which sign did it. The child check stays on when you train the recipe on your answers. Training changes only the part that picks the step.
+
+## Accuracy and training
+
+On 15 794 photos it never learned from, Sensitive Photos scored 73 to 77 % of the photos within one step of their label, depending on the embedding size. Steps 6 to 8 do worst, and a step under 70 % shows in orange on the recipe's page. Revealing is most often mistaken for Bare Skin, Lingerie or Covered for Underwear, and Topless or Bare Bottom for Lingerie or Covered. Steps 3 and up are well separated from the rest.
+
+Sensitive Photos learned from about 16 000 labeled photos. No photos ship with Protos, only Protos's weights learned from them. When you train the recipe on your own answers, the new version also learns from those answers, which stay on your Mac.
+
+## Words nearest each step
+
+You do not need this section to use the recipe. For each step, the table lists the words closest in meaning to what the step looks for, strongest first. The model reads no words: the list shows what Protos's weights picked up, and some entries are loose. These are the words for the SigLIP 2 So400m size.
+
+| Step | Nearest words |
+|---|---|
+| 0 Not Sensitive | jacket, t-shirt, sweater, uniform, street, forest, receipt, coat |
+| 1 Bare Skin | cleavage, bare chest, shirtless, corset, street, woman, man, skirt |
+| 2 Revealing | wet shirt, braless, crop top, summer dress, sweater, tight top, shoulders, neckline |
+| 3 Swimwear | swimsuit, sunbathing, swimwear, swim trunks, bikini, pool, sauna, beach |
+| 4 Underwear | underwear, panties, lingerie, swimsuit, briefs, swimwear, swim trunks, boxers |
+| 5 Lingerie or Covered | lace, mesh, lingerie, panties, underwear, thong, briefs, garter |
+| 6 Topless or Bare Bottom | bare back, topless, nipples, nudity, breasts, nude, naked, bare chest |
+| 7 Full Nudity | nudity, genitals, shower, nude, naked, bathtub, mirror, bathroom |
+| 8 Explicit | lovers, pornography, couple, kissing, sex, adult content, legs, feet |
