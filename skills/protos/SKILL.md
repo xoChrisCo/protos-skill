@@ -22,6 +22,7 @@ anything you remember about the app.
 - Write back covers star ratings, favorites, hiding, keywords, Assign Tags as keywords (opt-in), titles and captions, dates and locations, albums, rotations and deletes. A delete moves the photo to Recently Deleted in Apple Photos, where it can be recovered. Only the System Photo Library can be written. Hides and deletes ask again in Apple Photos.
 - Photos are not uploaded; the one exception is a model server on another computer, which you have to allow. There is no account and no telemetry. Protos uses the network for model downloads, map tiles and similar lookups.
 - A model server (Ollama, LM Studio or another) runs on this Mac. A server on another computer works only after you turn on "Allow a server on another computer" in Settings ▸ Integrations.
+- Until you buy Protos, it is free and works on a sample of 1,000 of your photos, with every feature. Counts, charts, searches and exports then cover the sample, not the library. Protos ▸ Unlock Protos… unlocks every photo.
 - SQL belongs to Data Studio. Models, recipes and enrichments belong to AI Studio. Settings holds defaults and limits, not actions.
 
 ## Answering a question
@@ -88,10 +89,16 @@ Mac, write the commands for the person to run.
 2. Run `protos status`. It names the library the commands will work on (the
    app's front window) and starts the app when it is not running. The first
    command makes macOS ask whether the terminal may control Protos; the
-   person has to allow it. Until Protos is unlocked (**Protos ▸ Unlock
-   Protos…**), commands work on the free version's sample of 1,000 photos and
-   say so on standard error: a count is then of the sample, so say that.
-3. Write every command as `protos …`, one command per call, with no variable
+   person has to allow it.
+3. Check the licence: run `protos about` and read its `purchase` row. When it
+   starts with "Free version", Protos is not unlocked, and everything you
+   look up or do covers a sample of at most 1,000 of the person's photos, not
+   their library. Tell them so first, before your answer, in plain words:
+   counts, searches, exports and changes will all come from that sample until
+   they unlock the whole library with **Protos ▸ Unlock Protos…**
+   ([license.md](references/license.md)). Say it again beside any number you
+   report. When the row starts with "Unlocked", say nothing about it.
+4. Write every command as `protos …`, one command per call, with no variable
    or full path in front of it. The person's permission rules match on how a
    command starts, so `protos sql …` is asked about once and a wrapped form
    every time.
