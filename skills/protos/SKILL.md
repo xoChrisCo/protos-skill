@@ -73,8 +73,12 @@ When a brief is not enough, the Reference pages say more:
 The briefs were written to be pasted into a chat, so each ends by telling you
 to ask what the person wants. When they have already said, go ahead.
 
-Queries are read-only (`SELECT`, or `WITH … SELECT`). Scores read 0 to 100 in
-SQL, as the app shows them.
+Queries are read-only (`SELECT`, or `WITH … SELECT`), one statement at a time.
+A score reads in SQL as the app shows it, most of them 0 to 100; the SQL
+brief's opening says which columns run on another scale, which times are not
+UTC text, and what a Global Filter or the free version does to a count. With a
+shell, check a column you are unsure of before you rely on it (`protos sql
+"SELECT min(x), max(x) FROM t"`).
 
 ## Running commands on the person's Mac
 
