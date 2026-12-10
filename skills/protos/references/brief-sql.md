@@ -808,7 +808,7 @@ Each photo’s fingerprints, from Settings ▸ Duplicates: a 256-bit PDQ hash of
 Columns: photo_uuid, reader_version, variants, quality, pdq, pdq_variants, at
 
 ## ai_gem (table)
-Each photo’s Forgotten Gems state: proposed, added to favorites, or ignored and never proposed again; no row means never proposed.
+Your answers in Forgotten Gems: added to favorites, or ignored and never listed again; no row means no answer.
 Columns: photo_uuid, state, updated_at
 
 ## ai_idle_run (table)

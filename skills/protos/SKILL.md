@@ -170,6 +170,8 @@ They change the person's files, settings or Protos data, or take long:
   window shows or has selected.
   They are fine to use for a task the person gave you; say that you did, and
   that **Edit ▸ Undo** takes a filter back.
+- `protos docs` opens the help website in the person's browser; give the
+  address of a help page instead unless they asked to open it.
 
 ### When a command stops
 
@@ -273,7 +275,7 @@ each under "Get started".
 
 ### Reference
 
-- [Features](references/features.md): Every help page, by part of the app, with what each one covers.
+- [Features](references/features.md): Every Protos feature, by part of the app: browsing and search, Apple Photos' quality scores, data quality fixes, local AI, analytics, SQL and the command line. Large (118 KB): search it.
 - [Glossary](references/glossary.md): The meaning of Protos's terms and of Apple's quality scores.
 - [Menu Commands and Shortcuts](references/reference-commands.md): Every Protos menu command, its keyboard shortcut and its action id. Large (46 KB): search it.
 - [Settings Options](references/reference-settings.md): Every Protos setting with its key and default value.

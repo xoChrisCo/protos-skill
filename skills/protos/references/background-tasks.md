@@ -69,9 +69,9 @@ How many tasks run at once, how often a failed answer is tried again and whether
 
 ## Restart a run that failed because the model changed
 
-A recipe run keeps its place when a model's runtime is reinstalled, repaired or updated while the run is paused, stopped or failed. When you resume it, the run carries on if the model is the same and no package that can change an answer has changed. Its report then has a **Runtime** line that says the run went on after an update.
+A recipe run keeps its place when a model is checked again or the app is updated while the run is paused, stopped or failed. When you resume it, the run carries on if the model is the same and what answers has not changed. Its report then has a **Model Check** line that says the run went on after a new check or an update.
 
-The run stops instead when the model changed, or when such a package changed. It shows as failed, with an error such as "The model changed since this run started." Its detail offers **Start New Run…** in place of **Retry**, because retrying would fail the same way.
+The run stops instead when the model changed, or when what answers changed. It shows as failed, with an error such as "The model changed since this run started." Its detail offers **Start New Run…** in place of **Retry**, because retrying would fail the same way.
 
 1. Select the failed run in the Finished list.
 2. Click **Start New Run…**. The old run ends and keeps the answers it already made, and the Run dialog opens for the same recipe or model.

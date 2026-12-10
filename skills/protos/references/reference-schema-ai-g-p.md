@@ -8,12 +8,12 @@ This page lists the Protos database's `ai_*` tables whose names start with `ai_g
 
 ## The ai_gem table
 
-Each photo's Forgotten Gems state: proposed, added to favorites, or ignored and never proposed again; no row means never proposed.
+Your answers in Forgotten Gems: added to favorites, or ignored and never listed again; no row means no answer.
 
 | Column | Type | Meaning |
 |---|---|---|
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
-| `state` | TEXT | proposed (Forgotten Gems proposed it), gem (you made it a favorite) or ignored (never proposed again). |
+| `state` | TEXT | gem (you made it a favorite in Forgotten Gems) or ignored (never listed there again). |
 | `updated_at` | TEXT | When the row last changed, as UTC text. |
 
 ## The ai_idle_run table
