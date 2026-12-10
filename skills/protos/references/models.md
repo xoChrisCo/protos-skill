@@ -49,13 +49,13 @@ To open a model's page, click the model in the sidebar, or double-click its row.
 
 1. Open the model's page: double-click its row in **AI Studio ▸ Models**.
 2. Click **Download** on the card. The card shows the download's progress.
-3. When the download ends, the card reads **Downloaded**. If the model needs a runtime, the card shows **Install Runtime**; click it.
+3. When the download ends, the card reads **Downloaded** and Protos checks the model on its own. The check shows as **Checking <Model>…**.
 
 While the model downloads, **Pause** keeps what has arrived, and **Resume** carries on. The round **Stop** button asks first, because it deletes the part that arrived.
 
 A download never leaves less than 2 GB free. If queued downloads need more room than is free, the **Storage** section of **This Mac** says how much more. If a model needs more memory than your Mac lets a model use, Protos asks first: the alert is titled "Does Not Fit This Mac" and offers **Download Anyway**.
 
-Some models need a runtime, a helper program. Protos installs the runtime inside its own Models folder, apart from anything else on your Mac. Protos never touches the system's Python or Homebrew's.
+The program that runs the models is part of Protos itself, so a model needs only its download. The check after the download confirms that the model loads and answers on this Mac. If it fails, the message reads "<Model> didn't pass its check on this Mac". Choose **Check Again** in the card's **⋯** menu, or **Try Again** where the message appears.
 
 ## The main button on a model's card
 
@@ -66,6 +66,8 @@ The main button on a downloaded model's card depends on the model:
 
 Recipes pick a model in their Run dialog. See [Recipes](recipes.md).
 
+In the Run dialog, a model you have not downloaded shows "Needs <Model>, a one-time ~N GB download" and the default button reads **Download and Run**. The **Options** disclosure holds the model choice and the other settings.
+
 ## Load, verify or delete a model
 
 A downloaded model's card has a **⋯** menu with these items:
@@ -74,7 +76,7 @@ A downloaded model's card has a **⋯** menu with these items:
 |---|---|
 | **Show in Finder** | Shows the model's files. |
 | **Load**, **Unload** | Keeps the model in memory, or frees it. **Unload All** on the **This Mac** page does this for every model at once. |
-| **Reinstall Runtime** | Installs the model's runtime again. |
+| **Check Again** | Checks that the model loads and answers on this Mac. Dimmed while a check is running or a task uses the model. |
 | **Verify Files** | Checks that the files are complete. |
 | **Download Again…** | Downloads the model again. |
 | **Delete…** | Frees the disk. You can download the model again later. |

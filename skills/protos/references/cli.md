@@ -244,7 +244,7 @@ Every menu item of Protos is also a command (`protos MENU ACTION`). Each of the 
 | `protos models download` | AI Studio ▸ Models: a model's Download button |
 | `protos models status` | Window ▸ Background Tasks |
 | `protos models remove` | AI Studio ▸ Models: a model's Remove button |
-| `protos models runtime install` | AI Studio ▸ Models: a model's Install Runtime button |
+| `protos models runtime install` | AI Studio ▸ Models: a model's Try Again button, after a check that failed or was canceled |
 | `protos models runtime status` | Window ▸ Background Tasks |
 | `protos ai-albums` | The Library sidebar, AI Albums |
 | `protos ai-albums train` | File ▸ Train AI Album Again |

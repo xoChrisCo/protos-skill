@@ -140,13 +140,13 @@ Defaults: [Settings Options](reference-settings.md#options-in-analytics).
 
 The Models pane sets where model files are kept, how recipes reach outside models and which model the AI Helpers use. To download models and see what your Mac can run, go to **AI Studio ▸ Models**; see [Models](models.md).
 
-*Picture: The Models pane of Settings below the models folder: Backups, the Python and uv that run the models, and the AI Helpers that write SQL, filters and recipes from your words.* Models sets where model weights live, how outside models run and which model the AI Helpers use.
+*Picture: The Models pane of Settings below the models folder: Backups, and the AI Helpers that write SQL, filters and recipes from your words.* Models sets where model weights live, how outside models run and which model the AI Helpers use.
 
 | Setting | What it does |
 |---|---|
-| **Weights** | Shows the models folder, with **Show in Finder**, and the helper programs (Python and uv) that Protos installed for models. |
+| **Weights** | Shows the models folder, with **Show in Finder**, and whether it is in your backups. |
 | **AI Helpers** | Sets the model that writes SQL queries, filters and Global Filter conditions from a description, and how often a failed answer is tried again. See [AI Helpers](ai-helpers.md). |
-| **Downloaded Models** | Lists every model with files on disk: its name, kind, status, runtime, load policy and size. To verify a model's files, download it again or delete it, select the model. |
+| **Downloaded Models** | Lists every model with files on disk: its name, kind, status, load policy and size. The status reads **Checking…** while Protos checks a model on this Mac, **Check Failed** if it did not pass, and **Not Checked** before the check has run. To check a model again, verify its files, download it again or delete it, select the model; **Check Again** is in the same menu. |
 
 Defaults: [Settings Options](reference-settings.md#options-in-models).
 
@@ -202,11 +202,11 @@ Defaults: [Settings Options](reference-settings.md#options-in-background-tasks).
 
 The Integrations pane lists the outside services Protos reaches and the keys they need. Keys stay in your keychain, and out of exports and settings files. No service receives photos except a model server you connect. See [Privacy and Your Data](privacy.md).
 
-*Picture: The Integrations pane of Settings: Services (Apple Maps, Hugging Face, GitHub, Python Package Index) with what each is sent, and a Model Server block with Status and Address* Integrations lists the outside services Protos uses, what each receives, and connects a model server.
+*Picture: The Integrations pane of Settings: Services (Apple Maps, Hugging Face, GitHub) with what each is sent, and a Model Server block with Status and Address* Integrations lists the outside services Protos uses, what each receives, and connects a model server.
 
 | Row | What it does |
 |---|---|
-| **Services** | Apple Maps, Hugging Face, GitHub, the Python Package Index and a Model Server, each with what it is for and what it receives. Protos uses them only when you run a task, look at a map or ask for a download. |
+| **Services** | Apple Maps, Hugging Face, GitHub and a Model Server, each with what it is for and what it receives. Protos uses them only when you run a task, look at a map or ask for a download. |
 | **Model Server** | Connects Ollama, LM Studio or another model server, so recipes can run on models you already have. To connect, type its address and click **Connect**. To forget it, click **Disconnect**. A server on another computer needs **Allow a server on another computer**. See [Use a model you already have in Ollama or LM Studio](models.md#use-a-model-you-already-have-in-ollama-or-lm-studio) and [What a model server receives](models.md#what-a-model-server-receives). |
 | **Location History** | Shows the Google Maps Timeline export you imported, with its span and points. **Remove Location History…** deletes the points from your Mac. See [Import your Google location history](places.md#import-your-google-location-history). |
 

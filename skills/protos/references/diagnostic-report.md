@@ -25,7 +25,7 @@ The window lists nine parts:
 - **Settings**: your settings. A setting that holds your own text shows only its length.
 - **Problems**: failed model jobs, runs and writes to Apple Photos, and tasks that failed since the app started, each with its error.
 - **Crashes and Hangs**: the crash and hang reports macOS made for the app.
-- **Models**: the model runtimes, and the log of the last install of each.
+- **Models**: where each model's check on this Mac stands, and the log of the last check of each.
 - **Changes to Write**: how many changes wait to be written to Apple Photos, by kind. See [Write Changes to Apple Photos](write-back.md).
 - **Log**: the app's own log of the last seven days.
 

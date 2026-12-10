@@ -43,7 +43,6 @@ A model server is the one case where photos leave Protos. Model servers run on y
 | Use | Service | When | What it receives |
 |---|---|---|---|
 | Model downloads | Hugging Face and GitHub | Only when you run the task | Which file to fetch |
-| Helper programs for models | GitHub (for uv) and the Python Package Index | Only when you run the task | Which file to fetch |
 | Originals kept in iCloud | Apple, through Apple Photos | When you open a photo whose original is only in iCloud, and Protos asks Apple Photos to download it | Nothing from Protos |
 | Originals for enrichments | Apple, through Apple Photos | When an enrichment needs an original only in iCloud (Photo File Info, Video Media Info), unless you turn its download switch off | Nothing from Protos |
 | Maps and place search | Apple Maps | As you use a map or a place search | The area a map shows, and the text of a place search |

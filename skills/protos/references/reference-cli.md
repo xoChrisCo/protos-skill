@@ -70,7 +70,7 @@ protos docs [TOPIC]
 
 Open the help website in your browser, at a topic such as filters or albums, and print its address.
 
-Prints the address. Reads only.
+Prints the address. Opens the address in your default browser; nothing in Protos or Apple Photos changes.
 
 ```sh
 protos docs
@@ -1175,7 +1175,7 @@ protos models remove siglip2-base-256-coreml --yes
 protos models runtime install ID
 ```
 
-Install the runtime a downloaded model runs in, as its Install Runtime button does, and follow it to the end; a runtime on its way is followed, an installed one is left alone.
+Check a downloaded model on this Mac, as the app does by itself after a download, and follow the check to the end; a check on its way is followed, a model that passed is left alone.
 
 Prints progress, then a summary. Changes what Protos stores.
 

@@ -52,7 +52,7 @@ After a measurement the button reads **Measure Again**, and after a failure **Tr
 **Benchmark Models** runs a model on 12 of your photos, once for each kind of recipe: Score, Classify, Describe, and a question on metadata alone. Nothing leaves your Mac.
 
 1. Choose **Run ▸ Benchmark Models…**, or click **Benchmark Models…** in **What This Mac Can Run**. Both open **This Mac**, and both are dimmed until a model is downloaded.
-2. Select the models to time. The sheet selects the ones not measured yet, and **All Models** selects every one that can be timed. A model that does not fit, or whose runtime is not installed, is dimmed and says so.
+2. Select the models to time. The sheet selects the ones not measured yet, and **All Models** selects every one that can be timed. A model that does not fit, or has not passed its check on this Mac, is dimmed and says so.
 3. Check the estimate under the list: about 1 to 3 minutes for each model, plus a few seconds to measure the Mac first.
 4. Click **Benchmark**. The benchmark runs in Background Tasks.
 

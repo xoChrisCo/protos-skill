@@ -41,7 +41,7 @@ Overview gives totals for the whole library.
 | Photos in Albums per Year | Each year's photos that are in an album and those in none. Relative shows which years you have sorted. |
 | Albums by Size | Your albums with the most photos in this set. Albums whose names look like working albums, such as "Exclude", "Temp" or "IMG_2024", come last. It shows only when you have albums. |
 
-Below the cards, the **Forgotten Gems** shelf shows 20 good photos, picked at random, that are not yet favorites in Apple Photos. **Shuffle Gems** shows others, **Gem Settings** sets the lowest aesthetics score a gem can have, and **Show All** opens every gem in the Library. You review the gems in the Forgotten Gems tool under **Curation**; see [Curation Tools](curating.md#forgotten-gems).
+Below the cards, the **Forgotten Gems** shelf shows 20 good photos, picked at random, that are not favorites, in Apple Photos or staged in Protos. **Shuffle Gems** shows others, **Gem Settings** sets the lowest aesthetics score a gem can have, and **Show All** opens every gem in the Library. You review the gems in the Forgotten Gems tool under **Curation**; see [Curation Tools](curating.md#forgotten-gems).
 
 Right below the gems, the library card shows the whole library, whatever the Filter Bar says, with **Update from Apple Photos**, **Write Changes to Apple Photos** and **Library Info**. Waiting to Sync follows it, then Totals and the cards above.
 

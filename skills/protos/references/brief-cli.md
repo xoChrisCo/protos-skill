@@ -76,7 +76,7 @@ Goal: write shell commands and scripts that use `protos`. `protos` is the comman
 - `protos models download ID`: Download a model into the models folder, as its Download button does, and follow it to the end; a model on its way is followed, a ready one is left alone.
 - `protos models status ID`: Where a model's download stands, as one JSON object the tool's live view reads.
 - `protos models remove ID --yes`: Remove a downloaded model from the models folder; download it again to get it back. --yes is required.
-- `protos models runtime install ID`: Install the runtime a downloaded model runs in, as its Install Runtime button does, and follow it to the end; a runtime on its way is followed, an installed one is left alone.
+- `protos models runtime install ID`: Check a downloaded model on this Mac, as the app does by itself after a download, and follow the check to the end; a check on its way is followed, a model that passed is left alone.
 - `protos models runtime status ID`: Where a model's runtime install stands, as one JSON object the tool's live view reads.
 - `protos ai-albums`: The AI Albums: id, name, photos, the album each learns from, and whether it is training.
 - `protos ai-albums train NAME|ID`: Train an AI Album again on its answers, as File ▸ Train AI Album Again does; Background Tasks shows the run. Reviewing an AI Album stays in the app: you answer it by looking at photos.

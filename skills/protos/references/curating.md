@@ -62,16 +62,16 @@ When the album is from Apple Photos, the photos you add wait in **Changes to Wri
 
 ## Forgotten Gems
 
-Use **Forgotten Gems** to find highly scored photos that you have not made favorites in Apple Photos. It is in the **Curation** section of the sidebar, and its badge counts the photos still Proposed.
+Use **Forgotten Gems** to find highly scored photos that you have not made favorites. It is in the **Curation** section of the sidebar. Its badge counts the photos that meet the condition: Apple's aesthetic score is at or above the cut, the photo is not a favorite in Apple Photos or staged in Protos, and you have not ignored it.
 
-The bar at the bottom has a control for **Proposed**, **Gems** and **Ignored**, each with its count, and two slots:
+The bar at the bottom has a control for **Unanswered**, **Gems** and **Ignored**, each with its count, and two slots:
 
-- **Add to Favorites**, or press Y, makes the photo a gem and a favorite, in one undo step. The favorite reaches Apple Photos when you write changes; see [Write Changes to Apple Photos](write-back.md).
-- **Ignore**, or press N, stops Protos proposing the photo again.
+- **Add to Favorites**, or press Y, makes the photo a gem and stages the favorite, in one undo step. The favorite reaches Apple Photos when you write changes; see [Write Changes to Apple Photos](write-back.md).
+- **Ignore**, or press N, stops Protos listing the photo again.
 
-**Image ▸ Approve** and **Image ▸ Decline** do the same as the two slots. A slot is lit when every selected photo already has that answer. Clicking a lit slot takes the photos back to Proposed.
+**Image ▸ Approve** and **Image ▸ Decline** do the same as the two slots. A slot is lit when every selected photo already has that answer. Clicking a lit slot takes the answer back.
 
-Answered photos leave the list at once and the selection moves on. When no photos are left, the list reads "No Proposed Gems", with **Show Gems**.
+Answered photos leave the list at once and the selection moves on. When no photos are left, the list reads "No Forgotten Gems", with **Show Gems**.
 
 ## Similar Shots
 
