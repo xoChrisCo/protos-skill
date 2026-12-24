@@ -17,10 +17,10 @@ The tables named `ai_*` hold what Protos computes and what you add, and every up
 
 The `ai_*` tables are split over 4 pages by the letter after `ai_`.
 
-- [Tables a to c](reference-schema-ai-a-c.md): 25 tables, from `ai_activity_user` to `ai_compare_run`.
-- [Tables d to f](reference-schema-ai-d-f.md): 41 tables, from `ai_data_version` to `ai_fingerprint`.
-- [Tables g to p](reference-schema-ai-g-p.md): 44 tables, from `ai_gem` to `ai_prompt`.
-- [Tables q to z](reference-schema-ai-q-z.md): 48 tables, from `ai_rating` to `ai_white_balance`.
+- [Tables a to c](reference-schema-ai-a-c.md): 26 tables, from `ai_activity_user` to `ai_compare_run`.
+- [Tables d to f](reference-schema-ai-d-f.md): 42 tables, from `ai_data_version` to `ai_fingerprint`.
+- [Tables g to p](reference-schema-ai-g-p.md): 45 tables, from `ai_gem` to `ai_prompt`.
+- [Tables q to z](reference-schema-ai-q-z.md): 49 tables, from `ai_rating` to `ai_white_balance`.
 
 ## Apple's coded columns and the value_code table
 
@@ -119,9 +119,24 @@ Who each face is: one row per visible human face, your Name Faces answers first.
 | `photo_uuid` | TEXT | The photo (photo.uuid). |
 | `face_id` | INTEGER | The face (face.id). |
 | `person_uuid` | – | The person (person.uuid, or one you made in Name Faces); NULL for a face in no one. |
+| `answer` | TEXT | Your Name Faces answer on the face: name or stranger; NULL when you gave none. |
 | `name` | – | The person's name as shown; NULL when unnamed. |
 | `is_me` | – | 1 for the person who is you, else 0. |
 | `hidden` | – | 1 when the person is hidden in People (person.type −1), else 0. |
+
+## The face_person_shown table
+
+Who each face is, as Analytics reads it: face_person less people you hid in Apple Photos and faces dated before the person's birth. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `photo_uuid` | TEXT | The photo (photo.uuid). |
+| `face_id` | INTEGER | The face (face.id). |
+| `person_uuid` | – | The person (person.uuid, or one you made in Name Faces); NULL for a face in no one. |
+| `answer` | TEXT | Your Name Faces answer on the face: name or stranger; NULL when you gave none. |
+| `name` | – | The person's name as shown; NULL when unnamed. |
+| `is_me` | – | 1 for the person who is you, else 0. |
+| `hidden` | – | Always 0: the faces of hidden people are left out. |
 
 ## The face_rejected_person table
 
@@ -209,7 +224,7 @@ Every person: Apple Photos' people, then the ones you made in Name Faces. A temp
 |---|---|---|
 | `id` | INTEGER | The person's number; face.person_id points here. |
 | `uuid` | TEXT | Apple Photos' own identifier for the person. |
-| `name` | TEXT | The full name, where you gave one. |
+| `name` | – | The full name, where you gave one. |
 | `display_name` | TEXT | The name Apple Photos shows. |
 | `type` | INTEGER | Whether this person is a favorite or hidden in People (ZTYPE): -1 hidden; 0 neither; 1 favorite. Decoded from your library; Apple documents none of these codes. Join value_code for the words. |
 | `face_count` | INTEGER | How many faces Apple Photos gives this person. |
@@ -222,7 +237,7 @@ The people you made in Name Faces. A temporary view.
 | Column | Type | Meaning |
 |---|---|---|
 | `uuid` | TEXT | The person's id (ai_person.uuid). |
-| `name` | TEXT | The name you gave. |
+| `name` | – | The name you gave. |
 
 ## The people_photos table
 
@@ -314,7 +329,7 @@ Who added each Shared Library photo: one row per photo per contributor; a photo 
 
 ## The photo_fts table
 
-A full-text index over each photo's search words (from term), Apple's caption and spoken words. Search it with MATCH.
+A full-text index over each photo's search words (from term), Apple's caption and spoken words. Search it with MATCH fts_cjk('…'), which finds Chinese and Japanese words inside longer ones.
 
 | Column | Meaning |
 |---|---|

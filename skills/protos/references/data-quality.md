@@ -51,7 +51,7 @@ Three more rows are at the bottom of the group. [Received Photos](received-photo
 
 Approve accepts the suggestion and saves it in Protos. What it does depends on the fix: it assigns a place, sets a date, names a face, records a camera, turns a photo upright or marks copies for deletion. A mark for deletion is only a mark inside Protos, and the photos stay in Apple Photos.
 
-Decline (N) says the suggestion is wrong; it is never offered again. Where the fix has another answer for the photo, such as a date, a name or a place, that answer shows at once; otherwise the photo leaves the list. To bring declined suggestions back, choose **View ▸ Restore Declined Suggestions**, or switch the bar's **Show** control to **Declined**.
+Decline (N) says the suggestion is wrong; it is never offered again. Where the fix has another answer for the photo, such as a date, a name or a place, that answer shows at once; otherwise the photo leaves the list. To bring declined suggestions back, choose **Tool ▸ Restore Declined Suggestions**, or switch the bar's **Show** control to **Declined**.
 
 Every answer is one undo step. The photos you did not answer stay where they are, so the list does not jump while you work. After you answer part of a group, the next photo is selected; after you answer a whole group, the next group is.
 

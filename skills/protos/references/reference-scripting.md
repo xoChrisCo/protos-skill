@@ -31,7 +31,7 @@ Returns (integer): How many photos the new filter shows.
 
 ### The get setting AppleScript command
 
-A setting's value as it is in force: an environment override for this launch, else what Settings saved. A setting never changed has no saved value and gives an error.
+A setting's value as it is in force: an environment override until the app quits, else what Settings saved. A setting never changed has no saved value and gives an error.
 
 Returns (any): The value: text, a number, a boolean, a list or a record.
 

@@ -230,7 +230,7 @@ each under "Get started".
 ### Analytics
 
 - [Analytics](references/analytics.md): Charts and counts for the photos your filter shows: the pages, how to use their cards, export their data, make a PDF report and compare two people, places or periods.
-- [Analytics Cards](references/analytics-cards.md): Every card on each of the 16 Analytics pages, and what each one shows, page by page in the order of the Dashboard pop-up. Large (29 KB): search it.
+- [Analytics Cards](references/analytics-cards.md): Every card on each of the 16 Analytics pages, and what each one shows, page by page in the order of the sidebar. Large (29 KB): search it.
 
 ### AI Studio
 
@@ -261,7 +261,7 @@ each under "Get started".
 
 ### Settings
 
-- [Settings](references/settings.md): What each of the 16 Settings panes does, from General to Advanced, with the choices it offers and a link to every default.
+- [Settings](references/settings.md): What each of the 15 Settings panes does, from General to Advanced, with the choices it offers and a link to every default.
 
 ### Automation
 
@@ -277,15 +277,15 @@ each under "Get started".
 
 - [Features](references/features.md): Every Protos feature, by part of the app: browsing and search, Apple Photos' quality scores, data quality fixes, local AI, analytics, SQL and the command line. Large (118 KB): search it.
 - [Glossary](references/glossary.md): The meaning of Protos's terms and of Apple's quality scores.
-- [Menu Commands and Shortcuts](references/reference-commands.md): Every Protos menu command, its keyboard shortcut and its action id. Large (46 KB): search it.
+- [Menu Commands and Shortcuts](references/reference-commands.md): Every Protos menu command, its keyboard shortcut and its action id. Large (47 KB): search it.
 - [Settings Options](references/reference-settings.md): Every Protos setting with its key and default value.
 - [AppleScript Commands](references/reference-scripting.md): Every AppleScript command of Protos, with its parameters.
-- [Command-Line Commands](references/reference-cli.md): Every command of the protos command-line tool, how to call it, and the database it reads. Large (49 KB): search it.
+- [Command-Line Commands](references/reference-cli.md): Every command of the protos command-line tool, how to call it, and the database it reads. Large (50 KB): search it.
 - [Menu Actions on the Command Line](references/reference-cli-menu-actions.md): Every Protos menu item as a command of the protos command-line tool. Large (27 KB): search it.
 - [Database Schema](references/reference-schema.md): The tables and columns copied from Apple Photos in Protos's library.db, and the value_code table. Large (27 KB): search it.
 - [Database Schema: the photo table](references/reference-schema-photo.md): The columns of the photo table in Protos's library.db.
 - [Database Schema: the face table](references/reference-schema-face.md): The columns of the face table in Protos's library.db.
 - [Database Schema: ai_a to ai_c](references/reference-schema-ai-a-c.md): The ai_a to ai_c tables and columns of Protos's library.db.
-- [Database Schema: ai_d to ai_f](references/reference-schema-ai-d-f.md): The ai_d to ai_f tables and columns of Protos's library.db. Large (29 KB): search it.
-- [Database Schema: ai_g to ai_p](references/reference-schema-ai-g-p.md): The ai_g to ai_p tables and columns of Protos's library.db. Large (34 KB): search it.
+- [Database Schema: ai_d to ai_f](references/reference-schema-ai-d-f.md): The ai_d to ai_f tables and columns of Protos's library.db. Large (30 KB): search it.
+- [Database Schema: ai_g to ai_p](references/reference-schema-ai-g-p.md): The ai_g to ai_p tables and columns of Protos's library.db. Large (35 KB): search it.
 - [Database Schema: ai_q to ai_z](references/reference-schema-ai-q-z.md): The ai_q to ai_z tables and columns of Protos's library.db. Large (29 KB): search it.

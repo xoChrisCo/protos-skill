@@ -6,9 +6,9 @@ Applies to Protos 1.0.
 
 The **Library** tab shows every photo in your Apple Photos library as a grid. In it you open a photo, zoom into it, compare photos and read what Protos knows about each one.
 
-*Picture: The photo grid of All Photos with three photos selected, each shown with a highlighted outline.*
+*Picture: The photo grid of All Photos; the status bar at the bottom says that three photos are selected.*
 
-On a first launch the grid is sorted oldest first and opens scrolled to your newest photos, as Apple Photos does. When **Reopen where I left off** is on, in **Settings ▸ General ▸ Windows ▸ Launch**, the grid opens where you stopped.
+The first time you open a library, the grid is sorted oldest first and opens scrolled to your newest photos, as Apple Photos does. When **Continue where you left off** is on, in **Settings ▸ General ▸ Windows ▸ Last View**, the grid opens where you stopped.
 
 ## Arrange the grid
 
@@ -79,7 +79,7 @@ In the viewer, the toolbar has a zoom slider with − and + buttons. **View ▸ 
 
 You can zoom from the fitted photo up to 3 200 %. To zoom at the pointer, pinch, or hold ⌘ and scroll. To pan, drag. A two-finger double-tap zooms in and back out.
 
-From 800 % up, **View ▸ Pixel Grid** (⌘') draws a grid line around each pixel. ← and → return to the fitted size. Protos does not remember the zoom between photos.
+From 800 % up, **View ▸ Photo Overlays ▸ Pixel Grid** (⌘') draws a grid line around each pixel. ← and → return to the fitted size. Protos does not remember the zoom between photos.
 
 ## Read a photo's Info
 
@@ -130,16 +130,16 @@ You cannot change which frames Apple Photos picks from Protos. A frame that is n
 
 Side by Side shows the photos next to each other. Click one to make it the active photo. The keys for rating and answering then act on that photo.
 
-Overlay stacks the second photo over the first in one frame. The opacity slider blends them and snaps to 0, 50 and 100 %. **View ▸ Overlay Alignment** sets the Size (Fit, Fill or Actual Pixels) and the Position (Center or a corner). To swap the photos, press \.
+Overlay stacks the second photo over the first in one frame. The opacity slider blends them and snaps to 0, 50 and 100 %. **View ▸ Comparison** sets the Overlay Size (Fit, Fill or Actual Pixels) and the Position (Center or a corner). To swap the photos, press \.
 
 Zoom and pan are linked, so both photos show the same part of the scene. To return to the grid, press Esc, Space or C.
 
 ### Compare the details of several photos
 
 1. Select two to ten photos.
-2. Choose **View ▸ Compare Details**, or click the Compare Details button at the top of Info.
+2. Choose **View ▸ Comparison ▸ Compare Details**, or click the Compare Details button at the top of Info.
 
-Compare Details shows one column per photo and one row per value from Info: Apple's measures, AI model scores and details. **Only Show Differences** hides the rows that match. In each quality row that differs, the best value is bold. To open a photo, double-click its thumbnail.
+Compare Details shows one column per photo and one row per value from Info: Apple's measures, AI model scores and details. **Only Show Differences** hides the rows that match. In each quality row that differs, the best value is bold. To open a photo, double-click its thumbnail. To take a photo out of the table, click the × on its thumbnail, or choose it under **View ▸ Comparison ▸ Remove from Comparison**; at least two photos stay.
 
 ## Go back and forward
 

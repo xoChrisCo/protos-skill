@@ -28,7 +28,7 @@ Protos keeps a copy of your Protos data outside your Photos library, so you lose
 
 Protos copies nothing off your Mac unless you choose a folder on another drive or in iCloud Drive. To make a copy at once, click **Copy Now**. The line below it says when the last copy was made.
 
-Protos makes a copy after each **Write Changes to Apple Photos**, once a day while anything changed, and when you quit if the last copy is over an hour old. Each copy is a file named for the library and the date. It is the same file that **Export Protos Data…** makes with everything selected. Protos keeps the last seven copies of each library.
+Protos makes a copy after each **Write Changes to Apple Photos**, once a day while anything changed, and when you quit if the last copy is over an hour old. Each copy is a file named for the library and the date. It holds everything that **Export Protos Data…** can save, and also your changes not yet written to Apple Photos. Those come back only into the same library, not selected in **Write Changes**, so nothing is written until you select it. Protos keeps the last seven copies of each library.
 
 ### Restore from a copy
 

@@ -23,7 +23,7 @@ Changes you make to an album from Apple Photos wait in **Changes to Write** unti
 1. Choose **File ▸ New Smart Album…** (⌥⌘N).
 2. Type a name. The sheet suggests "Untitled Smart Album".
 3. Keep **Smart Album** chosen and click **Continue**.
-4. On "Choose the Filters", set the filters in the Filter Builder. The count at the bottom shows how many photos match. See [Filters](filters.md).
+4. Set the filters in the Filter Builder. To start from the filters that are on in the window, click **Use Current Filters**. The count at the bottom shows how many photos match. See [Filters](filters.md).
 5. Click **Create Smart Album**.
 
 A Smart Album keeps the filters, the sort and the search, but not the selection. It fills itself each time you open it. A Smart Album can use a saved query, an album or another Smart Album as a filter, but not itself.

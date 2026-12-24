@@ -85,11 +85,11 @@ On a group header for a spot that no place of yours names yet, **Edit Place…**
 3. Select the photos that should have it.
 4. Choose **Image ▸ Location ▸ Paste Location**. Protos keeps the pasted location.
 
-To take the paste back, choose **Edit ▸ Undo**. To go back to the place in Apple Photos, choose **Image ▸ Location ▸ Revert to Photos' Location**.
+To take the paste back, choose **Edit ▸ Undo**. To go back to the place in Apple Photos, choose **Image ▸ Location ▸ Revert to Photos' Location**. Once a place is written to Apple Photos, undo it in **File ▸ Changes Written to Apple Photos** instead.
 
 ## Find photos near a landmark
 
-To find the photos taken at or near a landmark, type its name in the toolbar search. **View ▸ Search Within** sets how near a photo must be. See [Search near a landmark](search.md#search-near-a-landmark).
+To find the photos taken at or near a landmark, type its name in the toolbar search. **Filter ▸ Search Within** sets how near a photo must be. See [Search near a landmark](search.md#search-near-a-landmark).
 
 ## Import your Google location history
 

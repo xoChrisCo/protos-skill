@@ -28,7 +28,7 @@ A plain click on a score row also sorts the grid by that score, lowest first, an
 
 ### Open the full histogram
 
-To see a score's histogram at full size, click the expand button by its histogram, or choose **View ▸ Show Full Histogram**. A sheet opens for that score, and you can resize it.
+To see a score's histogram at full size, click the expand button by its histogram, or choose **View ▸ Sidebar Row ▸ Show Full Histogram**. A sheet opens for that score, and you can resize it.
 
 - The top of the sheet says how many photos are measured and how to read the score.
 - **Bins** sets the number of bars: 12, 24, 48, 96, 192 or 384.
@@ -49,7 +49,7 @@ Overall Aesthetics, Curation, Iconic, Composition, Lighting, Interesting Subject
 
 You can narrow each of these rows to a range. See [Narrow a score to a range](#narrow-a-score-to-a-range).
 
-The section also holds **Blurry**, **Badly Exposed** and **Closed Eyes**, unless you pin them. When you click Blurry or Badly Exposed, the grid shows every photo, worst first.
+The section also holds **Blurry**, **Badly Exposed**, **Closed Eyes** and **Timing**. When you click Blurry or Badly Exposed, the grid shows every photo, worst first.
 
 Apple does not document what most of the scores mean, and the names are Apple's. To learn what a score means, look at its histogram, which shows how your library spreads over the score, and sort by the score to see its highest and lowest photos. Info shows the same scores for one photo, and where that photo stands in the library.
 
@@ -69,7 +69,7 @@ You can narrow every row except **Dominant Colors** to a range. See [Narrow a sc
 
 **White Balance** is a row in **Colors**, after Warmth. It shows how far the light in each photo leans from neutral gray, measured on the photo's near-gray areas. Warmth measures the color of the whole photo, while White Balance reads only those near-gray areas. A warm reading is not a fault: a sunset or candlelight reads warm because the light was warm.
 
-Protos measures every photo from its pixels on your Mac, without a model. A background task named "Measuring White Balance" takes minutes for a whole library, and then keeps up with new and edited photos.
+Protos measures every photo from its pixels on your Mac, without a model. A background task named "Measure White Balance" takes minutes for a whole library, and then keeps up with new and edited photos.
 
 The row has two histograms. **Temperature** runs from cooler to warmer, −30 to +30. **Tint** runs from greener to more magenta, −20 to +20. 0 is neutral and has a line in the middle. Photos past either end share one end bar, such as "+30 or More", so a photo can measure more than +30.
 

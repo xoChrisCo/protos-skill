@@ -42,7 +42,7 @@ The list of filters and fields opens with **Recent** open and the other sections
 
 **Filter Builder…** at the foot of the list opens the Filter Builder.
 
-A plain click on a sidebar row does not add a filter. It replaces all filters with that one row. **Edit ▸ Undo Replace Filters** brings the earlier filters back. To keep your filters when you click another row, turn on **View ▸ Lock Filters**.
+A plain click on a sidebar row does not add a filter. It replaces all filters with that one row. **Edit ▸ Undo Replace Filters** brings the earlier filters back. To keep your filters when you click another row, turn on **Filter ▸ Lock Filters**.
 
 ## Combine filters in the Filter Builder
 
@@ -82,7 +82,7 @@ Protos checks that the filters work before it applies them. If they do not, Prot
 
 **Write Filters** is dimmed when no model is available or you have typed nothing. The model and the Retry setting are under AI Helpers in **Settings ▸ Models**. To use a chatbot of your own instead, choose **⋯ ▸ Copy Context for AI**, which copies a prompt, and then **Paste Answer from AI**, which reads the chatbot's reply back as filters.
 
-Replace Filters does not remove locked filters. To replace them, turn off **View ▸ Lock Filters** first.
+Replace Filters does not remove locked filters. To replace them, turn off **Filter ▸ Lock Filters** first.
 
 ## Filter by Apple's Search Terms
 

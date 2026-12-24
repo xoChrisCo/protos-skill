@@ -28,7 +28,7 @@ Run When Idle: per recipe, how much of its Recommended Library Filter is left to
 | `counted_at` | TEXT | When it was counted; a count older than the last update is counted again. |
 | `filter` | TEXT | The filter it was counted in. |
 | `job_id` | INTEGER | The task running now (ai_job.id); NULL for none or a pass. |
-| `held` | TEXT | stopped when you stopped it: it waits until the next launch; stuck when a run left the count unchanged: it waits until the count changes. |
+| `held` | TEXT | stopped when you stopped it: it waits until you next open the app; stuck when a run left the count unchanged: it waits until the count changes. |
 | `caught_up_at` | TEXT | When nothing was left to read in that filter. |
 
 ## The ai_import table
@@ -130,7 +130,7 @@ The job queue: every model run over a set of photos, queued, running or finished
 | `scope` | TEXT | What it covers: all, result or photo. | – |
 | `scope_label` | TEXT | That scope as shown. | – |
 | `source` | TEXT | The pixels it reads: previews or originals. | – |
-| `state` | TEXT | queued, running, paused, interrupted, failed, done or cancelled. | – |
+| `state` | TEXT | queued, running, paused, interrupted, failed, done or cancelled; awaiting or awaiting_held while its model is still to download. | – |
 | `cursor` | INTEGER | The position of the last photo it committed. | – |
 | `batch` | INTEGER | How many photos it takes at a time. | – |
 | `total` | INTEGER | How many photos it had left to do when queued. | – |
@@ -435,6 +435,18 @@ The names you give people in Settings ▸ People, shown everywhere in place of A
 | `name` | TEXT | The name you gave them, shown in place of Apple Photos'. |
 | `updated_at` | TEXT | When the row last changed, as UTC text. |
 
+## The ai_photos_album_send table
+
+Album changes on their way to Apple Photos; the next write settles any a stopped one left here.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `run_id` | INTEGER | The write sending it (ai_photos_write_run.id). |
+| `album_id` | INTEGER | The album here (ai_album.id). |
+| `album_uuid` | TEXT | The album in Apple Photos it was sent to (album.uuid). |
+| `photo_uuid` | TEXT | The photo added or removed (photo.uuid). |
+| `op` | TEXT | add or remove. |
+
 ## The ai_photos_change table
 
 Changes waiting to be written to Apple Photos: one row per photo, kind and keyword, with Apple Photos' value when staged. Album changes wait in ai_album_change.
@@ -454,6 +466,7 @@ Changes waiting to be written to Apple Photos: one row per photo, kind and keywo
 | `staged_at` | TEXT | When it was staged, as UTC text. |
 | `route` | TEXT | photos or album for this change alone; empty to follow its kind's choice in Write Changes. |
 | `dismissed_at` | TEXT | When an update found it taken out of its album in Apple Photos, as UTC text. |
+| `sent` | TEXT | While a write is under way: the value sent to Apple Photos and not recorded yet, JSON-quoted; empty otherwise. |
 
 ## The ai_photos_parked table
 
@@ -466,7 +479,8 @@ Photos collected in one of the albums of changes to make in Apple Photos (Photos
 | `role` | TEXT | The album it was collected in: todo:rotate:90, todo:rotate:180, todo:rotate:270, todo:hidden:1 or todo:delete:1. |
 | `run_id` | INTEGER | The write that collected it (ai_photos_write_run.id). |
 | `parked_at` | TEXT | When it was collected, as UTC text. |
-| `adjusted_at` | TEXT | The photo's edit time then: a later edit counts as the rotation done. |
+| `adjusted_at` | TEXT | The photo's edit time then: a later edit that turned it counts as the rotation done. |
+| `wide` | INTEGER | 1 when the photo was wider than tall then, 0 taller, empty square: a quarter turn swaps it. |
 
 ## The ai_photos_seen table
 

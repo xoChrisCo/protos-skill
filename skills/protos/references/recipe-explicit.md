@@ -8,11 +8,13 @@ Sensitive Photos rates how sexually explicit each photo is, on a scale of 0 to 8
 
 A high score means the photo is worth a look; check it yourself before you act on it. Steps 6 to 8 have the fewest training examples and the lowest test results.
 
-Sensitive Photos reads what Protos worked out for each photo when you ran **Embed Photos**, so run that first. It asks no other AI model, and nothing leaves your Mac. To train it on your own answers, see [Train a Score recipe on your answers](fine-tune.md#train-a-score-recipe-on-your-answers).
+A run on **All Photos** checks photos, not videos, so a video gets no score and is not hidden, locked or held back from an album as sensitive.
+
+Sensitive Photos reads what Protos worked out for each photo when you ran **Embed Photos**, so run that first. By default it asks no other AI model, and nothing leaves your Mac. To train it on your own answers, see [Train a Score recipe on your answers](fine-tune.md#train-a-score-recipe-on-your-answers).
 
 ## Inputs
 
-Sensitive Photos reads each photo's embedding from **Embed Photos**. It uses the size of the search model (SigLIP 2) that your library already has, trying So400m, Giant, Large, then Base, in that order. It runs on **All Photos**. The recipe's page shows its **Full Run** time on your Mac. See [Embed and Match](embeddings.md).
+Sensitive Photos reads each photo's embedding from **Embed Photos**. It uses the size of the search model (SigLIP 2) that your library already has, trying So400m first, then Base. It runs on **All Photos**. The recipe's page shows its **Full Run** time on your Mac. See [Embed and Match](embeddings.md).
 
 ## Output and the nine steps
 
@@ -38,22 +40,24 @@ The steps are:
 
 ## Child Check
 
-Sensitive Photos scores a photo 0 when it shows any sign of a child, whatever else it shows, so such a photo never shows up as explicit. A photo counts when any of these holds:
+Sensitive Photos has a child check, which is meant to score every photo of a child 0, whatever else it shows, but it can miss some. A photo scores 0 when any of these holds:
 
 - A person in it is under 18 on the day, by their birth date.
 - A face Apple puts with babies or children is in it.
-- Estimated Age put a face under 18.
+- Estimated Age put a face under 18. This sign counts only after Estimated Age has run, and ages from a later run also apply to the scores you already have.
 - Apple's search word "child" or "baby" applies.
 - A second part of Protos's weights sees a child where no face was found.
 - The photo was taken within 2 minutes of one of those. This applies to camera photos only.
+
+The second part of the weights needs a photo's embedding. If you choose a far slower vision model for a run, it can also score photos that have no embedding. Those are checked by the other signs, and by the weights once **Embed Photos** has read them.
 
 Some photos of adults among children score 0 too. After a run, the recipe's **How It Answers** shows how many photos were set to 0 and which sign did it. The child check stays on when you train the recipe on your answers. Training changes only the part that picks the step.
 
 ## Accuracy and training
 
-On 15 794 photos it never learned from, Sensitive Photos scored 73 to 77 % of the photos within one step of their label, depending on the embedding size. Steps 6 to 8 do worst, and a step under 70 % shows in orange on the recipe's page. Revealing is most often mistaken for Bare Skin, Lingerie or Covered for Underwear, and Topless or Bare Bottom for Lingerie or Covered. Steps 3 and up are well separated from the rest.
+Sensitive Photos finds many sensitive photos but not all of them, so look through your photos yourself too. In tests on 16 616 photos, each scored by a version that had not learned from it, it scored 68 to 73 % within one step of their label, depending on the embedding size and counting each of the nine steps equally. Steps 6 to 8 do worst, and a step under 70 % shows in orange on the recipe's page. Revealing is most often mistaken for Bare Skin, Lingerie or Covered for Underwear, and Topless or Bare Bottom for Lingerie or Covered. Steps 3 and up are well separated from the rest.
 
-Sensitive Photos learned from about 16 000 labeled photos. No photos ship with Protos, only Protos's weights learned from them. When you train the recipe on your own answers, the new version also learns from those answers, which stay on your Mac.
+Sensitive Photos learned from about 17 000 labeled photos. No photos ship with Protos, only Protos's weights learned from them. When you train the recipe on your own answers, the new version also learns from those answers, which stay on your Mac.
 
 ## Words nearest each step
 

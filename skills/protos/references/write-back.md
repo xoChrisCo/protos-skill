@@ -23,6 +23,8 @@ Each of these commands is one undo step.
 These changes wait to be written without a separate command:
 
 - Adding photos to an album from Apple Photos, or removing them. The album shows a pencil mark until you write the change.
+- An album of the photos on a page, such as the funniest ones, with **File ▸ New Album in Apple Photos…**. Hidden photos never go in, and sensitive photos and identity documents stay out unless you select **Include N sensitive photos** in the sheet.
+- An album of your own, with **File ▸ Add Album to Apple Photos…**. Hidden photos stay behind; for sensitive ones, see [Sensitive photos in albums](#sensitive-photos-in-albums).
 - A title or caption, when you save it. Info shows the value Apple Photos will get. If Info offers a suggested title, press Tab in the empty Title field to take it.
 - A rotation, as you make it with **Image ▸ Rotate Left**, **Rotate Right**, **Rotate 180°** or in [Rotated](rotated.md).
 
@@ -32,7 +34,7 @@ An up-arrow marks a photo whose change waits to be written: white on its tile, p
 
 *Picture: The Photos Sync window: the changes made in Protos that wait to be written to Apple Photos, grouped by kind, and any Apple Photos refused.*
 
-*Picture: The status bar at the foot of the Library: how many photos have changes waiting to be written to Apple Photos, and how many pages are out of date.*
+*Picture: The status bar at the foot of the Library: 11 changes to write on 8 photos.*
 
 Info lists one photo's changes under the camera details, in **Waiting for Write Changes**. Each line shows the value Apple Photos holds now and the value it gets, as the review shows them. Click a line to scroll to that field further down Info. Each field whose change waits has a pink background and a pink up-arrow; point at the arrow to see the value it had. **Review Changes…** at the end of the list opens the review. Click the section's heading to close it; it stays closed for every photo until you open it again.
 
@@ -62,6 +64,7 @@ The review sheet has these parts:
 | A row for each kind of change | A checkbox, the kind, how many of its changes are selected, the photos where that number differs, and one example under **Now** and **After**. Rotations, hiding and deletions also have a pop-up that sets how they are written; see [Write or collect](#write-or-collect). Hiding and deleting have a warning mark. |
 | The changes under a kind | Click a kind's arrow to see its changes, at most 200 a kind; a kind with more ends with a row that says how many show. Grouped another way, or under **Show** or a search, one line over the list says each kind lists its first 200. Each change has a checkbox, a thumbnail, **Now**, **After** and a status. With many changes the kinds start closed, and each kind stays open or closed as you last left it. |
 | **Collected in Albums** | The albums an earlier write filled, one row each, when there are any. |
+| **Include N sensitive photos** | Shows only while sensitive photos wait to go into albums; see [Sensitive photos in albums](#sensitive-photos-in-albums). |
 | Warning line | What Apple Photos cannot undo. **Details** lists what the selected changes do, and the questions Apple Photos will ask. |
 | Footer | The **?** button for this page, **Revert Unselected**, and how many changes and photos are selected. |
 
@@ -70,6 +73,17 @@ Deselecting a kind's row leaves out every change of that kind. Some changes star
 - A change that Apple Photos has changed since you made it starts deselected.
 - A change that is already done, or whose photo is gone, cannot be selected.
 - A change to a photo from a shared album cannot be selected. Its row reads **Can't Be Written**.
+
+### <a id="sensitive-photos-in-albums"></a>Sensitive photos in albums
+
+With iCloud Photos, an album in Apple Photos shows on your other devices too. So photos found by **Sensitive Photos** or **Identity Documents** go into an album, a [People album](people.md#write-person-albums-to-apple-photos) included, only when you say so:
+
+- Select **Include N sensitive photos** to add them with this write. The box is off each time the review opens.
+- Leave it off to write everything else. Those photos stay in the album in Protos and wait for a later write.
+
+A run of **Sensitive Photos** on **All Photos** [checks no videos](recipe-explicit.md), so videos are not held back.
+
+Photos you hid, in Apple Photos or in Protos, never go into an album, and one that is in a People album already stays there. The albums that hold your rotations, ratings and deletions take every photo you changed. If Protos can't check for sensitive photos, it adds no photos to albums and still writes your other changes; click **Try Again** to check again.
 
 ## Write or collect
 

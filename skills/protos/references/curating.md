@@ -36,7 +36,7 @@ To keep skipped photos out of the list, click **Skipped: Hidden** in the bar, or
 
 ### Progress
 
-The bar shows your progress, for example "312 done · 1 528 left". To start over, choose **Restart Progress**.
+A ring in the bar shows your progress, for example "62 % done". To see the number of photos, hold the pointer over it. To start over, choose **Restart Progress**.
 
 ### Suggestions
 
@@ -90,7 +90,7 @@ A copy that **Duplicates** already found appears here only as its keeper, with a
 3. Press Return. The button reads "Keep Shot 2" or "Keep 2 Shots". Protos marks the shots you did not choose for deletion, and the group leaves the list.
 4. To move the marked shots to Recently Deleted in Apple Photos, choose **File ▸ Write Changes to Apple Photos…**. Apple Photos asks first. See [Write Changes to Apple Photos](write-back.md).
 
-To keep every shot in a group and mark none, press N (**Keep All**). To come back to a group later, press S (**Skip Group**). **Unskip All Groups** brings skipped groups back.
+To keep every shot in a group and mark none, press N (**Keep All**). To come back to a group later, press S (**Skip Group**). **Tool ▸ Unskip All Photos** brings skipped groups back.
 
 To see all groups or one at a time, switch between **Groups** and **One Group**. In **One Group**, hold M to see the kept shot, and let go to return.
 
@@ -119,7 +119,7 @@ When no photo is left, Cull shows "Nothing Left to Cull" with the counts.
 Use **Assign Ratings** to give many photos a star rating. It has **Approve** and **Decline** slots for the suggested rating, a Not Applicable slot and a slot for each of 1 to 5 stars. Drag photos onto a slot, or press its key:
 
 - **Approve**, or press Y or Return, gives the photo the suggested rating, rounded to a whole star.
-- **Decline**, or press N, says the suggestion is wrong, so it is not offered again; see [What Approve and Decline do](data-quality.md#what-approve-and-decline-do). **Image ▸ Decline Suggestion** does the same, and **Edit ▸ Undo** brings the suggestion back.
+- **Decline**, or press N, says the suggestion is wrong, so it is not offered again; see [What Approve and Decline do](data-quality.md#what-approve-and-decline-do). **Tool ▸ Decline Suggestion** does the same, and **Edit ▸ Undo** brings the suggestion back.
 - 1 to 5 gives the photo that many stars instead.
 
 To see only unrated photos, turn on **Hide Rated Photos**. A rating waits in **Changes to Write** and becomes the photo's star rating in Apple Photos when you write changes. See [Star ratings](write-back-reference.md#star-ratings). To rate photos by dragging or by key outside this tool, see [Rating](sidebar.md#rating).
@@ -150,7 +150,7 @@ Use **Rank in Pairs** to build your own ranking of photos by choosing the better
 | 3 | **Both Equal** |
 | S | **Skip Pair** |
 
-The bar shows your progress, for example "41 of 1 528 settled · 312 comparisons". A photo is settled after about ten comparisons, and you can stop at any time. Under the pair, Protos says how often Apple's aesthetic score agrees with you.
+A ring in the bar shows your progress, for example "62 % settled". To see the number of photos, hold the pointer over it. A photo is settled after about ten comparisons, and you can stop at any time. Under the pair, Protos says how often Apple's aesthetic score agrees with you.
 
 Your ranking works as a score. It appears under "Your Rankings" in **Rank By** in the Sort By menu, so the grid can sort by it, and Info shows its place, for example "Your Ranking #38 of 1 528".
 

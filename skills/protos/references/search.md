@@ -6,7 +6,7 @@ Applies to Protos 1.0.
 
 Search finds photos by words. After a one-time setup, it also finds them by meaning. The search field is at the end of the Library toolbar; to jump into it, press ⌘F (**Edit ▸ Find…**). Search narrows the grid like a filter, and other filters can stay on. Searching runs on your Mac, and your photos are not uploaded.
 
-*Picture: The Library after a search for beach: the search field in the toolbar holds the word and the grid shows the photos it found.*
+*Picture: The Library after a search for beach: the Filter Bar shows the search and how many photos it found, and the grid shows them.*
 
 ## Search by words
 
@@ -17,6 +17,10 @@ Type two or more characters. Protos looks in:
 - the original file name, from three characters on, anywhere in the name. "IMG_03" finds IMG_0333.jpg.
 
 Each word matches the start of a word. "birth" finds "birthday", but "day" does not.
+
+Protos leaves out common words such as "the", "on" and "with", so "dog on the beach" searches for "dog" and "beach". To search for an exact phrase, put it in quotation marks. Protos then looks for those words together, in that order.
+
+A search finds the photos that match every word. To find photos that match any of the words, choose **Match Any Word** under **Filter ▸ Search By**; photos with more of the words come first. To go back, choose **Match Every Word** there. When few photos match every word, a line under the grid offers **Match Any Word** with the number of photos it finds.
 
 The results are sorted by how well each photo matches, with **Most Relevant First**. This sort applies only while you search. When you clear the search, your earlier sort comes back.
 
@@ -56,13 +60,13 @@ Info's **Search Keywords** section lists a photo's keywords by kind. To search f
 
 ## Search with synonyms and narrower words
 
-With **View ▸ Include Synonyms and Narrower Words** on, a broad word also finds the photos labeled with narrower ones: "nature" also finds forest, beach and plant. Protos adds these words from its own list of broad words, such as nature, animals, pets, food and drinks, and the grid shows what it added under an **Also Matching** header. The extra words match whole labels, AI tags, your tags and keywords, never text inside a title or caption.
+With **Filter ▸ Include Synonyms and Narrower Words** on, a broad word also finds the photos labeled with narrower ones: "nature" also finds forest, beach and plant. Protos adds these words from its own list of broad words, such as nature, animals, pets, food and drinks, and the Filter Bar lists the first of them in the search. The extra words match whole labels, AI tags, your tags and keywords, never text inside a title or caption.
 
-This is on by default, for every search in the app. To turn it off, choose **View ▸ Include Synonyms and Narrower Words**, and choose it again to turn it back on.
+This is on by default, for every search in the app. To turn it off, choose **Filter ▸ Include Synonyms and Narrower Words**, and choose it again to turn it back on.
 
 ## Search near a landmark
 
-Type the name of a landmark or an area of interest, or choose it from the suggestions. Protos finds the photos Apple Photos tagged with it, and every photo with a location within a set distance of it. **View ▸ Search Within** sets the distance: Inside Its Area, 200 m, 500 m, 1 km, 5 km or Text Match Only. The default is 500 m. With imperial units the distances read 500 ft, 1 500 ft, 1 mi and 3 mi.
+Type the name of a landmark or an area of interest, or choose it from the suggestions. Protos finds the photos Apple Photos tagged with it, and every photo with a location within a set distance of it. **Filter ▸ Search Within** sets the distance: Inside Its Area, 200 m, 500 m, 1 km, 5 km or Text Match Only. The default is 500 m. With imperial units the distances read 500 ft, 1 500 ft, 1 mi and 3 mi.
 
 A landmark is an area of interest from Apple Photos. Protos places each landmark where your photos tagged with it were taken, not at the landmark's true center, and gives each located photo its nearest landmark. So a search for the Eiffel Tower also finds photos from the gardens outside, which Apple Photos files under another name. Every place with the landmark's name counts, so "Terminal" finds three airports.
 
@@ -72,7 +76,7 @@ While a landmark search runs, you can sort by **Nearest First**, and Info shows 
 
 Apple Photos reads text in pictures, such as a whiteboard, a sign or a receipt. Searching for a word in that text finds the photo.
 
-Info's **Text** section lists the lines Apple Photos read. With the photo open in the viewer, point at a line in Info, and Protos outlines it on the picture. To outline every line, choose **View ▸ Show Text Outlines**. To copy the text, use **Copy Text** in the Command Palette (⌘K).
+Info's **Text** section lists the lines Apple Photos read. With the photo open in the viewer, point at a line in Info, and Protos outlines it on the picture. To outline every line, choose **View ▸ Photo Overlays ▸ Show Text Outlines**. To copy the text, use **Copy Text** in the Command Palette (⌘K).
 
 Apple Photos has read the text in only part of a library. The **Read Text** recipe in AI Studio reads it for the rest, and keeps headings, lists and tables. See [Read Text](recipes-describe.md#read-text).
 

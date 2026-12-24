@@ -12,7 +12,7 @@ The explanation of each pane is on the [Settings](settings.md) page.
 
 | Option | Meaning | Values | Key | Default |
 |---|---|---|---|---|
-| Launch | Reopens each window as you left it. | On or Off | `general.reopen` | `true` |
+| Last View | Reopens each window as you left it. | On or Off | `general.reopen` | `true` |
 | Notices | Checked each time the app opens; File ▸ Update from Apple Photos brings the imported metadata up to date. | On or Off | `general.stale_notice` | `true` |
 | Keywords | From when you turn it on, each tag you give or take away in Assign Tags is added to the changes you write to Apple Photos, as a keyword. | On or Off | `writeback.tags_as_keywords` | `false` |
 | Measurement System | System follows Language & Region. | One of: System, Metric, Imperial | `general.measurement` | `system` |
@@ -52,7 +52,7 @@ These options are not in a Settings pane: you save and manage sorts with View �
 |---|---|---|---|---|
 | AI Helpers Model | The model the AI Helpers use to write SQL, filters and Global Filter conditions. | Best Available, or the id of a downloaded model | `queries.ask_model` | `best-available` |
 | AI Helpers Retry | How many times an AI Helper tries again when the model's answer can't be used. | 0 to 5 times | `helpers.retries` | `3` |
-| Load Models | When each model is loaded into memory. Set for each model in AI Studio ▸ Models. | For each model: When Needed, Keep Loaded or At Launch | `models.load` | `{}` |
+| Load Models | When each model is loaded into memory. Set for each model in AI Studio ▸ Models. | For each model: When Needed, Keep Loaded or With the App | `models.load` | `{}` |
 
 ## Options in Processing
 
@@ -78,7 +78,7 @@ These options are not in a Settings pane. Most are changed on an enrichment's or
 | Option | Meaning | Values | Key | Default |
 |---|---|---|---|---|
 | Default Size | The size View ▸ Default Size (⌘0) returns to. | One of: 24, 44, 90, 140, 200, 300 points | `grid.default_zoom` | `140` |
-| Default Sort | The sort a view starts at and Reset Sort returns to. | One of: Date, Score, Shuffled | `grid.default_sort` | `date` |
+| Default Sort | The sort a view starts at and Reset Sort returns to. | One of: Date Taken, Score, Shuffled | `grid.default_sort` | `date` |
 | Default Sort Order | Whether the sort a view starts with runs ascending or descending. Set with Sort By in Settings ▸ Grid & Thumbnails. | On (ascending) or Off (descending) | `grid.default_sort_ascending` | `true` |
 
 ## Options in Search
@@ -92,7 +92,7 @@ These options are not in a Settings pane. Most are changed on an enrichment's or
 
 | Option | Meaning | Values | Key | Default |
 |---|---|---|---|---|
-| Leave Out Groups of at Most | A country in a year, a city, a camera. 0 keeps everything. | 0 to 99 photos; 0 keeps every group | `analytics.min_photos` | `3` |
+| Leave Out Groups of at Most | In a small set the limit is lower, at most 1 photo in 100. | 0 to 99 photos; 0 keeps every group | `analytics.min_photos` | `3` |
 | Leave Out Common Words | Whether Analytics leaves common words such as "the" out of its word views. | On or Off | `analytics.stopwords` | `true` |
 | Common Words Languages | The languages whose lists of common words Analytics leaves out of its word views. | A list of two-letter language codes; to start with, English and your Mac's preferred languages | `analytics.stopwords.languages` | `English and your Mac's preferred languages` |
 | Your Common Words | The words you added to leave out of Analytics' word views. Changed in the Your Words sheet or by right-clicking a word in Analytics. | A list of words; empty to start with | `analytics.stopwords.mine` | `[]` |

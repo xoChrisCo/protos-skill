@@ -23,7 +23,7 @@ To cancel a query that runs too long, press ⌘. or choose **Query ▸ Stop**.
 When a query fails, Protos shows the database's error message. Other commands while you write:
 
 - To comment out the selected lines, choose **Query ▸ Toggle Comment** (⌘/).
-- To start another query, choose **File ▸ New Query** (⌘N).
+- To start another query, choose **File ▸ New ▸ New Query** (⌘N).
 
 The grid shows the first 2 000 rows of a result. A column named `thumbnail`, or `thumbnail(p.uuid)`, shows each photo's thumbnail.
 

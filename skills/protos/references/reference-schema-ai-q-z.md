@@ -483,6 +483,16 @@ Suggested Title's title for each photo, from its newest run.
 | `model` | TEXT | The model that answered. |
 | `updated_at` | TEXT | When, as UTC text. |
 
+## The ai_tool_mark table
+
+Which Tool marked a photo for deletion (Cull or Similar Shots), and when.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
+| `mode` | TEXT | The Tool that marked it: cull or similarShots. |
+| `at` | TEXT | When, as UTC text: the same as the photo's ai_rating row. |
+
 ## The ai_training_face table
 
 Not used in this version of Protos.

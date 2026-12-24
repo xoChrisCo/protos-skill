@@ -30,6 +30,7 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos file rename-photos-folder VALUE` | File ▸ Rename Apple Photos Folder | value |  | yes |
 | `protos file move-to-folder VALUE` | File ▸ Move to Folder | value |  | yes |
 | `protos file add-to-photos` | File ▸ Add Album to Apple Photos… |  |  | yes |
+| `protos file new-photos-album` | File ▸ New Album in Apple Photos… |  |  | yes |
 | `protos file open-session` | File ▸ Open Protos Database… |  |  |  |
 | `protos file open-sample` | File ▸ Open Sample Library |  |  |  |
 | `protos file open-library` | File ▸ Open Apple Photos Library… |  |  |  |
@@ -144,6 +145,7 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos view compare-top-photo` | View ▸ Show Photo Below |  |  |  |
 | `protos view compare-mode VALUE` | View ▸ Compare | value |  |  |
 | `protos view compare-details` | View ▸ Compare Details |  |  |  |
+| `protos view remove-from-comparison VALUE` | View ▸ Remove from Comparison | value |  |  |
 | `protos view measure-histograms` | View ▸ Show Measure Histograms |  |  |  |
 | `protos view only-show-differences` | View ▸ Only Show Differences |  |  |  |
 | `protos view as-years` | View ▸ as Years |  |  |  |
@@ -181,12 +183,9 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos view delete-saved-sort VALUE` | View ▸ Delete Saved Sort | value |  |  |
 | `protos view rank-by VALUE` | View ▸ Rank By | value |  |  |
 | `protos view group-by VALUE` | View ▸ Group By | value |  |  |
+| `protos view recipe-columns VALUE` | View ▸ Columns | value |  |  |
 | `protos view sidebar` | View ▸ Hide Sidebar |  |  |  |
 | `protos view search-sidebar` | View ▸ Search Sidebar |  |  |  |
-| `protos view run-compare-show VALUE` | View ▸ Show Runs | value |  |  |
-| `protos view run-compare-agreement VALUE` | View ▸ Agreement | value |  |  |
-| `protos view most-disagreement-first` | View ▸ Most Disagreement First |  |  |  |
-| `protos view swap-runs` | View ▸ Swap |  |  |  |
 
 ## Image menu
 
@@ -207,6 +206,7 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos image approve-all` | Image ▸ Approve All… |  |  | yes |
 | `protos image decline-all` | Image ▸ Decline All… |  |  | yes |
 | `protos image hide` | Image ▸ Hide Photo |  |  | yes |
+| `protos image keep` | Image ▸ Keep |  |  | yes |
 | `protos image mark-for-deletion` | Image ▸ Mark for Deletion |  |  | yes |
 | `protos image rotate-left` | Image ▸ Rotate Left |  |  | yes |
 | `protos image rotate-right` | Image ▸ Rotate Right |  |  | yes |
@@ -346,6 +346,10 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos run move-up` | Run ▸ Move Up |  |  |  |
 | `protos run move-down` | Run ▸ Move Down |  |  |  |
 | `protos run move-bottom` | Run ▸ Move to Bottom |  |  |  |
+| `protos view run-compare-show VALUE` | Run ▸ Show Runs | value |  |  |
+| `protos view run-compare-agreement VALUE` | Run ▸ Agreement | value |  |  |
+| `protos view most-disagreement-first` | Run ▸ Most Disagreement First |  |  |  |
+| `protos view swap-runs` | Run ▸ Swap |  |  |  |
 
 ## Window menu
 
@@ -368,6 +372,7 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos help.privacy` | Help ▸ About Protos & Privacy |  |  |  |
 | `protos help.cli` | Help ▸ Command-Line Tool |  |  |  |
 | `protos help.contact-support` | Help ▸ Contact Support… |  |  |  |
+| `protos help.send-feedback` | Help ▸ Send Feedback… |  |  |  |
 | `protos help.diagnostic-report` | Help ▸ Create Diagnostic Report… |  |  |  |
 
 ## Tool menu

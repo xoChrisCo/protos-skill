@@ -128,7 +128,7 @@ Rotation Check finds photos stored the wrong way round: turned left, right or up
 | Where you see it | **Library ▸ Data Quality ▸ Rotated**, where you approve the turn. See [Rotated](rotated.md). |
 | Needs | **Embed Rotated Photos**. Its Run dialog prepares the photos it has not seen yet, then checks them. See [Run Rotation Check](recipes.md#run-rotation-check). |
 | Reads | Each thumbnail, turned four ways, with SigLIP 2 Base |
-| Accuracy | On 20 000 photos checked by hand, 94 % of the photos it flagged were clearly turned, 3 % had no right way up (food shot from above) and 3 % were wrong. It flags about 3 photos in every 1 000. |
+| Accuracy | In a test on 20 000 photos, with the flagged ones checked by hand, 94 % of the photos it flagged were clearly turned, 3 % had no right way up (food shot from above) and 3 % were wrong. It flags about 3 photos in every 1 000. |
 
 Its answer for each photo is No, Left, Right or Upside Down. It never answers Not Applicable.
 

@@ -25,7 +25,7 @@ The fixes on this page belong to the Clutter problem. Pictures that arrived thro
 
 In Larger Copy Found and Suggested for Deletion, Approve marks the small photo for deletion instead. There the button names the action: **Keep Larger Copy** or **Mark for Deletion**. See [Low Resolution](#low-resolution).
 
-Screenshots, Screen Recordings, Receipts, Documents, Accidental Shots and Low Resolution list pictures before you run **Embed Photos**. From Chat Apps needs **Embed Photos** to have run. Screenshots and Graphics and Memes list more pictures after it has run, because they then also match by how a picture looks. See [Embed and Match](embeddings.md).
+Screenshots, Screen Recordings, Photos of Screens, Receipts, Documents, Accidental Shots and Low Resolution list pictures before you run **Embed Photos**. From Chat Apps needs **Embed Photos** to have run. Screenshots and Graphics and Memes list more pictures after it has run, because they then also match by how a picture looks. See [Embed and Match](embeddings.md).
 
 ## Clutter's fixes
 
@@ -35,7 +35,7 @@ Screenshots, Screen Recordings, Receipts, Documents, Accidental Shots and Low Re
 
 ### Screenshots
 
-**Screenshots** lists screenshots at any size. It uses Apple Photos' screenshot mark, the file name a screenshot tool gives, and how the picture looks.
+**Screenshots** lists screenshots at any size. It uses what was saved as a screenshot, the file name a screenshot tool gives, and how the picture looks.
 
 Once the **Screenshot Kind** recipe has run, **View ▸ Group By** offers **Screenshot Kind**.
 
@@ -46,6 +46,7 @@ These fixes only list a kind of picture:
 | Fix | What it lists |
 |---|---|
 | **Screen Recordings** | Videos Apple Photos marks as screen recordings |
+| **Photos of Screens** | Photos of a monitor, TV or phone screen that Apple Photos detected |
 | **Receipts** | Pictures in Apple Photos' Receipts collection, and screenshots read as an order or receipt |
 | **Documents** | Pictures in Apple Photos' Documents and Handwriting collections |
 

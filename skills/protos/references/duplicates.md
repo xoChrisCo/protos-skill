@@ -76,7 +76,7 @@ When a larger copy of a camera photo was added to the library later than the pho
 
 ## Choose keepers for many groups by rule
 
-**Apply Rules…** picks the keeper in many groups at once, by a list of rules. Choose **Image ▸ Apply Rules…** while a group is open, or **Apply Rules…** in the bar's ⋯ menu. A sheet titled **Choose Keepers by Rule** opens.
+**Apply Rules…** picks the keeper in many groups at once, by a list of rules. Choose **Tool ▸ Duplicates ▸ Apply Rules…** while a group is open, or **Apply Rules…** in the bar's ⋯ menu. A sheet titled **Choose Keepers by Rule** opens.
 
 1. Select the rules you want.
 2. Drag the rules into order. Each rule decides between the copies that the rules above it leave equal.

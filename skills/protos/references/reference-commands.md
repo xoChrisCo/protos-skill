@@ -38,6 +38,7 @@ These are the commands in the File menu of the Protos menu bar.
 | Rename Apple Photos Folder | Renames the Apple Photos folder you choose by its path; the rename waits in Changes to Write. | – | `file.rename-photos-folder` |
 | Move to Folder | Moves the selected album into a folder you choose; moving one from Apple Photos waits in Changes to Write. | – | `file.move-to-folder` |
 | Add Album to Apple Photos… | Adds the selected album you made in Protos, with its folders, to Apple Photos at the next write. | – | `file.add-to-photos` |
+| New Album in Apple Photos… | Makes an album of the selected photos, or of every photo the page lists, and adds it to Apple Photos at the next write. | – | `file.new-photos-album` |
 | Open Protos Database… | Opens a Protos database file, with the library it belongs to. | ⇧⌘O | `file.open-session` |
 | Open Sample Library | Opens the sample library that comes with the App Store version of Protos, in its own window. | – | `file.open-sample` |
 | Open Apple Photos Library… | Opens another Apple Photos library in place of this one. | – | `file.open-library` |
@@ -156,6 +157,7 @@ These are the commands in the View menu of the Protos menu bar.
 | Show Photo Below | Hides the top photo of an overlay comparison to show the one below, or shows it again. | – | `view.compare-top-photo` |
 | Compare | Opens the two compared runs side by side in the Library, so you can answer them. | – | `view.compare-mode` |
 | Compare Details | Shows a table with one column per selected photo and one row per value from Info. | – | `view.compare-details` |
+| Remove from Comparison | In Compare Details, takes the photo you choose out of the table; at least two photos stay. | – | `view.remove-from-comparison` |
 | Show Measure Histograms | Shows or hides the histogram of every Apple measure in Info at once. | – | `view.measure-histograms` |
 | Only Show Differences | In Compare Details, hides or shows again the rows where every photo has the same value. | – | `view.only-show-differences` |
 | as Years | Shows the photos as one wide card for each year. | ⌃⌘1 | `view.as-years` |
@@ -193,12 +195,9 @@ These are the commands in the View menu of the Protos menu bar.
 | Delete Saved Sort | Deletes the saved sort you choose from the list. | – | `view.delete-saved-sort` |
 | Rank By | Chooses what Best and Worst sort by: a measure, a ranking, or face quality or size. | – | `view.rank-by` |
 | Group By | Groups the photos under headings by a field, such as year, camera or an AI Album's answer. | – | `view.group-by` |
+| Columns | Shows or hides a column of AI Studio's Recipes table; Recipe always shows. | – | `view.recipe-columns` |
 | Hide Sidebar | Hides or shows the sidebar. | ⌃⌘S | `view.sidebar` |
 | Search Sidebar | Puts the cursor in the sidebar's search field, to find a row by name. | ⌥⌘J | `view.search-sidebar` |
-| Show Runs | Shows both runs of a comparison, or only the left or the right one. | – | `view.run-compare-show` |
-| Agreement | Compares the two runs photo by photo. | – | `view.run-compare-agreement` |
-| Most Disagreement First | Puts the photos where the two runs disagree most at the top, or returns to the usual order. | – | `view.most-disagreement-first` |
-| Swap | Swaps the left and right runs in a comparison. | – | `view.swap-runs` |
 
 ## Image menu commands
 
@@ -221,6 +220,7 @@ These are the commands in the Image menu of the Protos menu bar.
 | Approve All… | Approves every photo left in the review, after asking. | – | `image.approve-all` |
 | Decline All… | Declines every photo left in the review, after asking. | – | `image.decline-all` |
 | Hide Photo | Hides the selected photos, or shows them again; the change waits in Changes to Write. | ⌘L | `image.hide` |
+| Keep | Keeps the selected photos on Clutter, or in a Clutter or Received Photos fix; they leave the problem. | – | `image.keep` |
 | Mark for Deletion | Marks the selected photos for deletion in Protos, or unmarks them; Apple Photos keeps them. | ⌘⌫ | `image.mark-for-deletion` |
 | Rotate Left | Turns the selected photos a quarter turn to the left; the change waits in Changes to Write. | ⌘R | `image.rotate-left` |
 | Rotate Right | Turns the selected photos a quarter turn to the right; the change waits in Changes to Write. | ⌥⌘R | `image.rotate-right` |
@@ -368,6 +368,10 @@ These are the commands in the Run menu of the Protos menu bar.
 | Move Up | Moves the selected task one place up the queue. | ⌥⌘↑ | `run.move-up` |
 | Move Down | Moves the selected task one place down the queue. | ⌥⌘↓ | `run.move-down` |
 | Move to Bottom | Moves the selected task to the bottom of the queue. | ⌥⇧⌘↓ | `run.move-bottom` |
+| Show Runs | Shows both runs of a comparison, or only the left or the right one. | – | `view.run-compare-show` |
+| Agreement | Compares the two runs photo by photo. | – | `view.run-compare-agreement` |
+| Most Disagreement First | Puts the photos where the two runs disagree most at the top, or returns to the usual order. | – | `view.most-disagreement-first` |
+| Swap | Swaps the left and right runs in a comparison. | – | `view.swap-runs` |
 
 ## Window menu commands
 
@@ -386,14 +390,15 @@ These are the commands in the Help menu of the Protos menu bar.
 
 | Command | What it does | Shortcut | Action id |
 |---|---|---|---|
-| Copy Context for AI | Copies the command-line tool's full reference, for a chat assistant. | – | `query.copy-help-prompt` |
+| Copy Context for AI | Copies what a chat assistant needs to know to write SQL for your library. | – | `query.copy-help-prompt` |
 | About This Row | Shows the description of the selected Library sidebar row, or the profile of the selected column in Data Studio. | – | `help.about-row` |
 | Protos Help | Opens the Protos help website in your browser. | ⌘? | `help.help` |
 | Keyboard Shortcuts | Lists every keyboard shortcut in the app. | – | `help.keyboard-shortcuts` |
 | Feature Tour | Shows the feature slides from the first time you opened Protos again. | – | `help.feature-tour` |
 | About Protos & Privacy | Opens the window on what Protos reads, stores and sends. | – | `help.privacy` |
-| Command-Line Tool | Opens the help page for the protos command-line tool. | – | `help.cli` |
+| Command-Line Tool | Opens the help page for the protos command-line tool; the App Store version does not have this command. | – | `help.cli` |
 | Contact Support… | Opens a new email to support with the versions of Protos and macOS filled in. | – | `help.contact-support` |
+| Send Feedback… | Opens a sheet to tell support what happened, with a screenshot and the parts of a diagnostic report you choose, then starts an email to support with them attached. | – | `help.send-feedback` |
 | Create Diagnostic Report… | Makes a report on the app and your Mac that you can send with a support request. | – | `help.diagnostic-report` |
 
 ## Tool menu commands

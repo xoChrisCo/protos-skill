@@ -16,7 +16,7 @@ Export Photos works only on the System Photo Library. It works in the Library an
 2. Choose **File ▸ Export ▸ Export Photos…** (⇧⌘E). The menu item shows the count, for example "Export 12 Photos…".
 3. Choose **Photo Kind**: JPEG, TIFF or PNG.
 4. Optional: click the chevron beside **Photo Kind** to set **JPEG Quality** (JPEG only), **Color Profile** and **Size**. **Size** can be a custom maximum width, height or dimension in pixels. Protos never makes a photo larger than the original.
-5. Set **Folders**, **File Name** and **When a Name Is Too Long**. See [Choose the folders for exported photos](#choose-the-folders-for-exported-photos), [Set the file names](#set-the-file-names) and [Shorten names that are too long](#shorten-names-that-are-too-long). The sheet shows **Example Names** for the first photos as you change them.
+5. Set **Folders** and **File Name**, and under **Advanced Options**, **When a Name Is Too Long**. See [Choose the folders for exported photos](#choose-the-folders-for-exported-photos), [Set the file names](#set-the-file-names) and [Shorten names that are too long](#shorten-names-that-are-too-long). **Preview** shows how many photos and folders the export writes, and the first file names. For a large export, click **Preview** to work them out, and **Update Preview** after a change.
 6. Click **Export…** and choose a folder. Protos writes the files there.
 
 Protos gets the photos from Apple Photos as they look now, so it needs your permission to read Apple Photos. When access is denied, the menu item is dimmed with the reason "Allow access to Photos in Privacy & Security first", and the sheet offers **Open Privacy Settings**.
@@ -27,7 +27,7 @@ These options in the sheet decide what goes into the files:
 |---|---|
 | **Include ▸ Title, Keywords, and Caption** | Puts the title, keywords and caption in each file. |
 | **Include ▸ Location Information** | Puts the location in each file. The camera's GPS time stays, and so do its altitude and direction when the place is still the camera's own. |
-| **All Protos Data as a Sidecar File** | Writes a JSON file beside each photo with every value Protos holds for it. |
+| **Sidecar File** | **None** is the default. **JSON: Everything Protos Holds** writes a JSON file beside each photo with every value Protos holds for it, and leaves out what you turned off under **Include**. |
 | **Movie Quality** | Sets how videos are exported. |
 
 A video that Apple Photos does not hand over within 10 minutes is skipped, with that reason. **Stop** works while Protos waits. A photo removed from the library since you chose it is skipped too, with the reason "No longer in the library".
@@ -52,7 +52,7 @@ To see a burst's frames before you export, see [Bursts](browsing.md#bursts).
 
 ## Export unmodified originals
 
-**File ▸ Export ▸ Export Unmodified Originals…** (⌥⇧⌘E) writes the files as you imported them, with no edits applied. Its sheet has **Export IPTC and Rating as XMP** in place of the two **Include** choices. That option writes a small file beside each original with its title, caption, keywords and your rating, because Protos does not change the original file.
+**File ▸ Export ▸ Export Unmodified Originals…** (⌥⇧⌘E) writes the files as you imported them, with no edits applied. Because Protos does not change the original files, the sheet has no **Title, Keywords, and Caption** choice. To export that information, choose **XMP: Title, Keywords, People, and Rating** under **Sidecar File**. It writes a small .xmp file beside each original, which Lightroom, Capture One and Bridge read.
 
 The sheet also has **Location Information**, the same switch as in Export Photos. With it off, the XMP sidecar has no GPS and the JSON sidecar leaves out the location fields. The original files keep the place the camera wrote.
 
@@ -62,7 +62,7 @@ The sheet also has **Location Information**, the same switch as in Export Photos
 
 1. Choose **File ▸ Export ▸ Export Photos…**.
 2. Under **Folders**, choose a layout from **Put photos in:**.
-3. Optional: for your own layout, choose **Custom…** and type a **Pattern:**.
+3. Optional: for your own layout, choose **Custom…** and type a **Pattern:**, or choose **SQL…** and write an expression.
 
 The default layout is **Year / Month**. The other layouts are **One folder (no subfolders)**, **Year**, **Year / Month / Day**, **Year / Year-Month**, **Year-Month**, **Year / Month number and name**, **Place** and **Day and Place**.
 
@@ -80,6 +80,8 @@ A custom pattern uses these parts:
 
 For example, `{yyyy}/{mm}-{dd}` puts each day in a folder inside its year.
 
+**SQL…** takes a SQLite expression on `photo_view` that gives the folder for each photo, such as `year || '/' || month_name`. A `/` in the result starts a subfolder. A photo for which the whole expression gives nothing goes straight into the folder you chose. **Preview** runs the expression over the whole export. An error shows under the field, and **Export…** stays dimmed until you fix it. [Data Studio](data-studio.md) lists the columns.
+
 A photo with no date goes in a folder named "No Date". Protos makes folders as it needs them, and reuses an existing folder whose name differs only in letter case.
 
 ## Set the file names
@@ -90,7 +92,9 @@ A photo with no date goes in a folder named "No Date". Protos makes folders as i
 2. Optional: to move a part, click the up or down arrow beside it. To remove a part, click its minus button.
 3. Optional: change **Between parts:**. The default is " - ". File names cannot contain / or :.
 4. Optional: set a part's format in the row under its name.
-5. Check **Example Names** under the list.
+5. Check the names under **Preview**, at the end of the sheet.
+
+To build the whole name yourself, set **Make names from:** to **SQL** and write an expression on `photo_view`. A `/` or `:` in the result becomes `-`, and Protos adds the extension.
 
 Each kind of part has its own format:
 
@@ -119,7 +123,7 @@ Some parts take more than one click:
 
 ## Shorten names that are too long
 
-macOS limits a file name to 255 bytes, which is 255 plain letters. **When a Name Is Too Long** in the Export Photos sheet sets how Protos shortens a name that goes over.
+macOS limits a file name to 255 bytes, which is 255 plain letters. **When a Name Is Too Long**, under **Advanced Options** in the Export Photos sheet, sets how Protos shortens a name that goes over.
 
 **Longest name:** counts bytes, not letters, and includes the extension. It starts at 249, which leaves room for a number such as "(2)". Letters such as é take 2 bytes, Chinese characters 3 and emoji 4, so names with them reach the limit sooner.
 
@@ -139,7 +143,7 @@ When a name is too long, Protos works down a list of steps and stops as soon as 
 
 To skip a step, deselect it. To run a step earlier or later, use its arrows. If the 2-decimal step runs before the 4-decimal step, the 4-decimal step has nothing left to do. A part that a step drops is left empty.
 
-**Truncate: cut the end of the name to fit, marked ~** is always the last step and always on. It is the only step that cuts into the original file name, and it never cuts the extension. **Example Names** shows each name's size and the steps it used, or "Fits as is".
+**Truncate: cut the end of the name to fit, marked ~** is always the last step and always on. It is the only step that cuts into the original file name, and it never cuts the extension. **Preview** shows the shortened names.
 
 **Missing value:**, in the same section, sets what a part writes for a photo with no value:
 
@@ -149,9 +153,12 @@ To skip a step, deselect it. To run a step earlier or later, use its arrows. If 
 
 ## Handle a file name that is taken
 
-An export never overwrites a file. Two names count as the same when they differ only in letter case or accents, as on a Mac disk. Two settings decide what Protos does instead:
+An export never overwrites a file that it did not write. Two names count as the same when they differ only in letter case or accents, as on a Mac disk. Two settings under **Advanced Options** decide what Protos does:
 
-- **If a file is already there:** applies when the folder already has a file with that name. **Number the new one** is the default. It adds a number after the highest one already there, so with IMG_1923 and IMG_1923 (2) in the folder, the new file becomes IMG_1923 (3). **Skip it** leaves the new photo out. The summary at the end of the export counts both.
+- **When a File Is Already There:** applies when the folder already has a file with that name.
+  - **Replace What This Export Wrote** is the default. A file that an earlier export wrote, and that has not changed since, goes to the Trash, and the new file takes its name. Any other file stays, and the new file gets a number.
+  - **Keep Both, Number the New One** replaces nothing. The number follows the highest one already there, so with IMG_1923 and IMG_1923 (2) in the folder, the new file becomes IMG_1923 (3).
+  - **Skip the Photo** keeps the file that is there and does not export the photo.
 - **Same name twice:** applies when two photos in the same export get one name. Choose **Keep the first name, number the rest (2), (3)…** or **Keep the first name, number the rest -2, -3…**.
 
 A photo's files share one name and one number: a Live Photo and its video, a RAW and JPEG pair, or an original and its edit.

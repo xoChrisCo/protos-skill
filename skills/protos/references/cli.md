@@ -175,7 +175,7 @@ The tool ends with one of these codes, so a script can check what happened:
 
 ### Have an AI assistant write commands
 
-`protos --llm` prints a brief to paste into an AI chat: the goal, the rules, every command and examples. **Help ▸ Copy Context for AI** copies the tool's full reference. Add `--with-samples` to include values from your library, such as its years; names, places, captions, file names and IDs are never included. Read a script before you run it.
+`protos --llm` prints a brief to paste into an AI chat: the goal, the rules, every command and examples. Add `--with-samples` to include values from your library, such as its years; names, places, captions, file names and IDs are never included. Read a script before you run it.
 
 AppleScript can run the same commands; see [Scripting and Automation](automation.md).
 

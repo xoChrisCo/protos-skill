@@ -21,12 +21,12 @@ On the first launch, Protos shows a window called **Choose a Photos Library**. I
 
 1. Select the library you want. A library on an external drive works if the drive is connected.
 2. Optional: if your library is not listed, click **Other Library…** and choose a `.photoslibrary` file.
-3. To open the same library every time, leave **Open this library at startup** selected. To see this window at each launch instead, deselect it.
+3. Protos opens the last library you used. To see this window each time you open Protos instead, select **Ask which library to open each time**.
 4. Click **Choose Library**. Protos makes a database for the library and starts importing its metadata.
 
 Protos imports nothing until you click **Choose Library**. It works on its own copy and changes nothing in Apple Photos until you write changes back with **File ▸ Write Changes to Apple Photos…**. See [Write Changes to Apple Photos](write-back.md).
 
-You can change the startup choice later in **Settings ▸ General**. To see this window at any launch, hold ⌥ while Protos opens.
+You can change this later in **Settings ▸ General ▸ Library to Open**. To see this window at any time, hold ⌥ while Protos opens.
 
 Protos works on one Photos library at a time. To read another library later, choose **File ▸ Open Apple Photos Library…**. See [Libraries and Databases](sessions.md).
 
@@ -38,19 +38,23 @@ While the import runs, the window shows:
 
 - the step running now, in a plain sentence, with its own count such as "3 000 of 12 000 faces";
 - one bar for the whole import, with a percentage and an estimate of the time left;
-- a list of the eight steps, each with a check mark and its count once it is done.
+- **Steps**, with how many are done. Click it to see each step, with a check mark and its count once it is done;
+- a short tour of what Protos does, which you can hide with **Skip Tour**;
+- the recipes to start with. The ones you leave selected run when the import is done.
 
 The first import is the slowest, because it reads every photo, so a large library takes a while. You can leave the window open and do something else.
 
-When the import is done, the Library tab opens.
+When the import is done, the window says "Protos is ready", and the recipes you selected start. To open your library, click **Start Using Protos**. The recipes keep running in Background Tasks.
+
+To see the tour again later, choose **Help ▸ Feature Tour**.
 
 Until you unlock Protos, every part of the app works on a sample of 1 000 photos. The sample is whole days picked at random from across your library, the same ones each time. A strip across the top of the window says how many photos you are seeing. See [Buying Protos](license.md).
 
 ### Stop or restart the import
 
-- To stop the import, click **Cancel**. If the import has run for more than 30 seconds, Protos first asks "Stop Importing?", with **Keep Importing** and **Stop Importing**. If you stop a first import, Protos deletes what it read so far.
+- To stop the import, click **Stop Importing…**. If the import has run for more than 30 seconds, Protos first asks "Stop Importing?", with **Keep Importing** and **Stop Importing**. If you stop a first import, Protos deletes what it read so far.
 - If you picked the wrong library, click **Choose Another Library…** in the same window. Protos stops this import, deletes what it read so far, and opens the library you pick.
-- If the import fails, the window offers **Try Again**, **Choose Another Library…** and **Close Window**.
+- If the import fails, the window offers **Import Again**, **Choose Another Library…** and **Close Window**.
 
 ## Find your way around the four tabs
 

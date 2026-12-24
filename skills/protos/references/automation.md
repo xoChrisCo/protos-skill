@@ -55,7 +55,9 @@ The tool can count, filter, read and select photos, run SQL that only reads, exp
 
 ## Let an AI assistant write the script
 
-**Help ▸ Copy Context for AI** copies the command-line tool's reference to the clipboard. Paste it into an AI chat, then describe what you want, such as "list the ten sharpest photos of 2023". The assistant can answer with a shell script that uses `protos`. Read the script before you run it. In Terminal, `protos help --llm` prints a brief of the tool for an AI assistant: its rules, exit codes and commands.
+In Terminal, `protos help --llm` prints a brief of the tool for an AI assistant: its rules, exit codes and commands. Paste it into an AI chat, then describe what you want, such as "list the ten sharpest photos of 2023". The assistant can answer with a shell script that uses `protos`. Read the script before you run it.
+
+**Help ▸ Copy Context for AI** copies what the assistant needs to know to write SQL for your library, which you run in Data Studio.
 
 *Picture: Terminal showing the start of protos help --llm: a brief for an AI assistant with the tool's rules, exit codes and the list of its commands.*
 

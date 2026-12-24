@@ -15,6 +15,10 @@ A diagnostic report is a zip file that tells support what state your Mac and Pro
 
 If the report could not be made, the footer says why. **Email to Support…** is dimmed when no mail account is set up in Mail; save the file instead. **Cancel** closes the window and keeps nothing.
 
+## Send feedback
+
+To tell support what happened, choose **Help ▸ Send Feedback…**. Write what happened, and add a screenshot if it helps: paste it, drop it on the screenshot area, or click **Choose…**. The parts of the diagnostic report that go with it are listed below, each with a switch; Machine, App and Library are on to start, and the ⓘ beside each says what it holds. Click **Preview…** to read every file exactly as it will be sent. **Send** opens a new email to support in Mail with your note and the zip attached; nothing goes until you send that email. When Mail can't take it, Protos saves the zip to a folder you choose and shows the address, subject and text to copy into your own email.
+
 ## What the report holds
 
 The window lists nine parts:

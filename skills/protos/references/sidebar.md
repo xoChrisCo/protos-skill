@@ -6,11 +6,11 @@ Applies to Protos 1.0.
 
 The Library sidebar lists ways to narrow the grid, and every row shows how many photos it holds. It is the column on the left of the **Library** tab. Its rows include the scores that Apple Photos computes for each picture and never shows, and the colors Protos measures itself; those rows are explained in [Scores and Colors](scores-and-colors.md).
 
-To hide or show the sidebar, choose **View ▸ Hide Sidebar** (⌃⌘S). To find a row by name, choose **View ▸ Search Sidebar** (⌥⌘J).
+To hide or show the sidebar, choose **View ▸ Hide Sidebar** (⌃⌘S). To find a row by name, choose **View ▸ Sidebar Row ▸ Search Sidebar** (⌥⌘J).
 
 ## Show the photos of a row
 
-Click a row, and the grid shows only the photos that match it. A plain click makes that row the only row filter, so it also clears the search, the years and any other filter. When **View ▸ Lock Filters** is on, Protos keeps your current filters when you click a row. See [Filters](filters.md).
+Click a row, and the grid shows only the photos that match it. A plain click makes that row the only row filter, so it also clears the search, the years and any other filter. When **Filter ▸ Lock Filters** is on, Protos keeps your current filters when you click a row. See [Filters](filters.md).
 
 *Picture: The About popover of the Favorites row in the sidebar, opened from its info button: what the row shows and where its photos come from.*
 
@@ -71,9 +71,9 @@ A rating reaches Apple Photos when you write changes; see [Star ratings](write-b
 
 ### <a id="pinned"></a>Pinned
 
-**Pinned** holds shortcuts to rows from other sections. It starts with **Favorites**, **Named Person**, **Videos**, **Overall Aesthetics**, **Iconic**, **Timing**, **Funny** and **No Location**. **Funny** is the AI Album of the Funny recipe.
+**Pinned** holds shortcuts to rows from other sections. It starts with **Favorites**, **Forgotten Gems**, **Named Person**, **Overall Aesthetics**, **Videos**, **Wrong Face**, **Duplicates**, **Has Birth Date**, **No Location**, **Rotated** and **Accidental Shots**, in that order. After them come the AI Albums **AI Image**, **Funny**, **Kids' Art**, **Old Prints**, **Sensitive Photos**, **Stereotype** and **Style**. A starting row that your library does not have yet shows once it does.
 
-To pin a row, such as a quality from Apple Photos Qualities, right-click it and choose **Pin**, or choose **View ▸ Pin or Unpin Row**. The row moves to the end of Pinned and keeps its name, icon and range. To send a row back to its own section, right-click it and choose **Unpin**. You can unpin the starting rows too.
+To pin a row, such as **Timing** from Apple Photos Qualities, right-click it and choose **Pin**, or choose **View ▸ Sidebar Row ▸ Pin or Unpin Row**. The row keeps its name, icon and range, and stays in its own section too. In Pinned, it goes after the starting rows, with your other pins in order of name. Once you drag a row in Pinned, your order stays, and rows you pin later go to the end. To take a row out of Pinned, right-click it and choose **Unpin**. You can unpin the starting rows too.
 
 ## Category sections
 

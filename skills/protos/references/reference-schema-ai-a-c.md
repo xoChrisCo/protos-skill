@@ -72,6 +72,15 @@ Photos added to or taken out of an album here, waiting to be written to Apple Ph
 | `op` | TEXT | add or remove. |
 | `at` | TEXT | When, as UTC text. |
 
+## The ai_album_check table
+
+Album photos checked again before they are written to Apple Photos.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `album_id` | INTEGER | The album (ai_album.id); 0 for the People albums. |
+| `member` | TEXT | The photo (photo.uuid). |
+
 ## The ai_album_photo table
 
 The photos in each album made here, one row each.

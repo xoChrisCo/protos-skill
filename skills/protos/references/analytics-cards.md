@@ -1,16 +1,16 @@
 # Analytics Cards
 
-> Every card on each of the 16 Analytics pages, and what each one shows, page by page in the order of the Dashboard pop-up.
+> Every card on each of the 16 Analytics pages, and what each one shows, page by page in the order of the sidebar.
 
 Applies to Protos 1.0.
 
-Analytics Cards lists the cards on each Analytics page and what each card shows. To see a page, choose **Go ▸ Analytics** (⌘2), then pick the page in the **Dashboard** pop-up in the toolbar. For how to choose pages, open the photos behind a number, compare and export, see [Analytics](analytics.md).
+Analytics Cards lists the cards on each Analytics page and what each card shows. To see a page, choose **Go ▸ Analytics** (⌘2), then click the page in the sidebar. For how to choose pages, open the photos behind a number, compare and export, see [Analytics](analytics.md).
 
 *Picture: The Time page of Analytics: cards that show when the library's photos were taken, by year, month and hour.*
 
 ## Cards on each page
 
-The pages, in the order of the Dashboard pop-up. Four of them open from another page:
+The pages, in the order of the sidebar. Four of them open from another page:
 
 - [Overview](#overview)
 - [Time](#time)
@@ -53,9 +53,9 @@ Time shows when you took photos: by year, month, day of the week and hour. It ca
 |---|---|
 | Photos per Year | How many photos each year has, from the first photo to the last. A year without photos shows as 0, and 1970, the year a photo gets when its camera's clock was never set, is left out. |
 | Over the Years | Each year's photos by media type. Types under 0.5 % fold into Other. |
-| Photos per Month | Every year added together, by month. |
+| Photos per Month | Every year added together, by month. 1970 is left out. |
 | Months and Years | Photos per month, one column a year. |
-| Hour and Weekday | Photos per hour of the week, in local time. |
+| Hour and Weekday | Photos per hour of the week, in local time. 1970 is left out. |
 | Every Day | Photos per day, one row a year with the oldest at the top. 1970 is left out. |
 | Busiest Days and Hours | The dates, or the hours of the week, with the most photos, with the best photos of each, one per burst. |
 | On This Day | Your photos taken on today's date, by year, newest first. |
@@ -213,7 +213,7 @@ Clicking a card opens the photos behind it in the Library:
 | Photos by Color | A grid with hue across and brightness down. Each cell shows the photo whose average color is closest to the cell's color. | A cell opens that photo. |
 | Warmth and White Balance | How blue-cool or amber-warm your photos are, by year, by hour and for your cameras with the most photos. | A year, an hour or a camera opens its photos. |
 | Saturation and Brightness | Every photo as a dot, with saturation across and brightness up. | A dot opens that photo. Drag a box to open the photos inside it. |
-| Your Average Photo | All your photos laid on top of each other, to show where in the frame each color sits. The **Split** pop-up picks **By Season**, **By Place** or **By Shape**. | Clicking this card does nothing. |
+| Your Average Photo | All your photos laid on top of each other, to show where in the frame each color sits. The **Split** pop-up picks **By Season**, **By Place** or **By Shape**. | A picture opens the photos it was averaged from. Right-click it for **Show in Library** or **Filter Analytics to** that picture's photos. |
 
 ## Gear
 
@@ -245,7 +245,7 @@ Camera shows one camera. It opens when you choose a camera on Gear.
 | ISO | Photos per ISO, in stops. |
 | Shutter Speed | Photos per exposure time, in stops. |
 | Lenses | Photos per lens. |
-| Hour and Weekday | Photos per hour of the week, in local time. |
+| Hour and Weekday | Photos per hour of the week, in local time. 1970 is left out. |
 | Where, by Area | Photos per area of about 10 km, brighter for more. |
 | Photos per Country | Its photos in each country, most first. |
 | Cities | Its photos in each city, most first. |
@@ -269,7 +269,7 @@ Lens shows one lens. It opens when you choose a lens on Gear. Its cards are Came
 | Focal Length (35 mm) | Photos per focal length, as on a full-frame camera, in mm. |
 | ISO | Photos per ISO, in stops. |
 | Shutter Speed | Photos per exposure time, in stops. |
-| Hour and Weekday | Photos per hour of the week, in local time. |
+| Hour and Weekday | Photos per hour of the week, in local time. 1970 is left out. |
 | Where, by Area | Photos per area of about 10 km, brighter for more. |
 | Photos per Country | Its photos in each country, most first. |
 | Cities | Its photos in each city, most first. |
@@ -315,7 +315,7 @@ AI Albums shows what your AI Albums and recipe runs have looked at. A row at the
 | Card | What it shows |
 |---|---|
 | At a Glance | Your AI Albums in figures: how many models, the photos they scored, their labels, the embeddings, the photos waiting and how many runs. |
-| Coverage by Model | The photos each model has written results for in this set, one row per model name. Models that never ran are left out. |
+| Coverage by AI Album | The photos each AI album has written results for in this set, one row per name. AI albums that never ran are left out. |
 | Results per Year | The photos the chosen model wrote results for, per year. Choose the model on the card. |
 | Run against Run | Two versions' scores for the same photos, in fifths. Two scores agree when they fall on the same side of 50. |
 

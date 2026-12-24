@@ -13,6 +13,7 @@ Every face Apple Photos found, tiny background faces and pets (detection_type) i
 | Column | Type | Meaning | Range |
 |---|---|---|---|
 | `id` | INTEGER | The face's number. | – |
+| `photos_id` | TEXT | Apple Photos' own identifier for the face. | – |
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). | – |
 | `person_id` | INTEGER | The person the face belongs to (person.id); NULL when none. | – |
 | `quality` | REAL | Apple's face quality (ZQUALITY): −1 where Apple has not measured it, else 0 to about 0.9. | −1 (not measured), else 0 to about 0.9 |

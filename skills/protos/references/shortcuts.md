@@ -26,7 +26,7 @@ Choose **Help ▸ Keyboard Shortcuts**. The window lists each menu's shortcuts i
 | ⌥⌘9 | **Window ▸ Console** |
 | ⌘, | **Protos ▸ Settings…** |
 | ⌃⌘S | **View ▸ Hide Sidebar** |
-| ⌥⌘J | **View ▸ Search Sidebar** |
+| ⌥⌘J | **View ▸ Sidebar Row ▸ Search Sidebar** |
 
 While you edit a text field, ⌘← and ⌘→ move the cursor instead. ⌘[ and ⌘] always go back and forward.
 

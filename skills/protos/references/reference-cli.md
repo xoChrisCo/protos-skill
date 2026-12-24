@@ -277,8 +277,8 @@ The photos that match, from the whole library (never the window's Global Filter)
 - `--place TEXT`: Place, city or country contains TEXT, any case.
 - `--label LABEL`: Has this scene label from Apple Photos (`protos labels`).
 - `--name PATTERN`: Original file name matches; * for any run of characters: "IMG_12*".
-- `--added-after YYYY-MM-DD`: Added to the library on or after this day.
-- `--added-before YYYY-MM-DD`: Added to the library before this day.
+- `--added-after YYYY-MM-DD`: Added to the library on or after this day, in UTC (a time may follow: "2024-03-01 18:30").
+- `--added-before YYYY-MM-DD`: Added to the library before this day, in UTC.
 - `--added-in-last SPAN`: Added in the last 12h, 7d, 2w, 3m or 1y.
 - `--min-size SIZE`: The original is at least SIZE: 800k, 20MB, 1.5GB.
 - `--max-size SIZE`: The original is at most SIZE.
@@ -436,8 +436,8 @@ Data Quality's problems, with how many photos in the whole library have each. Wi
 - `--place TEXT`: Place, city or country contains TEXT, any case.
 - `--label LABEL`: Has this scene label from Apple Photos (`protos labels`).
 - `--name PATTERN`: Original file name matches; * for any run of characters: "IMG_12*".
-- `--added-after YYYY-MM-DD`: Added to the library on or after this day.
-- `--added-before YYYY-MM-DD`: Added to the library before this day.
+- `--added-after YYYY-MM-DD`: Added to the library on or after this day, in UTC (a time may follow: "2024-03-01 18:30").
+- `--added-before YYYY-MM-DD`: Added to the library before this day, in UTC.
 - `--added-in-last SPAN`: Added in the last 12h, 7d, 2w, 3m or 1y.
 - `--min-size SIZE`: The original is at least SIZE: 800k, 20MB, 1.5GB.
 - `--max-size SIZE`: The original is at most SIZE.
@@ -671,12 +671,13 @@ protos changes -o csv
 ### `protos write`
 
 ```sh
-protos write [--only KINDS] [--to-album | --from-album ALBUM] [--dry-run] [--yes --expected N]
+protos write [--only KINDS] [--include-sensitive] [--to-album | --from-album ALBUM] [--dry-run] [--yes --expected N]
 ```
 
 Write the staged changes to Apple Photos, as Write Changes does: only to the System Photo Library, with Photos' own prompts for hiding and deleting, which go only when --only names hidden or delete. Protos asks in its own dialog first, naming the count and the library, whoever sent it.
 
-- `--only KINDS`: Only these kinds, by commas: title, caption, keyword, favorite, hidden, delete, date, location, rotate, rating, album_add…
+- `--only KINDS`: Only these kinds, by commas: title, caption, keyword, favorite, hidden, delete, date, location, rotate, rating, album_add… New albums and folders come with the changes that go in them and can't be named alone
+- `--include-sensitive`: Put sensitive photos and identity documents in their albums too; left out, they wait.
 - `--dry-run`: Write nothing: print each kind with how many changes would be written.
 - `--yes`: Go straight to Protos's dialog without printing the plan first; it never skips the dialog. Needs --expected.
 - `--expected N`: With --yes: write only if N changes are to be written (write --dry-run counts them), else nothing.
@@ -701,7 +702,7 @@ Import photos and videos into Apple Photos: files, or folders and everything und
 - `--title-from stem|sidecar`: Give each photo a title: its file name without the extension, or the title (and description) in the sidecar beside it.
 - `--keyword WORDS`: Give every photo these keywords, separated by commas.
 - `--keywords-from sidecar|folder`: Also the keywords in the sidecar, or the name of the folder the file is in; both with sidecar,folder.
-- `--skip-dups`: Leave out files already in Photos, which import does unless told otherwise: a photo of exactly the same size with the same name, or of the same size and kind of file taken within a second of it (a burst of same-size shots can match: check --dry-run), or a file imported before.
+- `--skip-dups`: Leave out files already in Photos, which import does unless told otherwise: a photo of exactly the same size with the same name, or of the same size and kind of file taken within a second of it (for a RAW or TIFF, only one with the same name, size and camera date, or the same bytes, which alone count for one changed since an earlier import; a file that can't be compared goes in, and its note names the photo it may be a copy of), or a file imported before.
 - `--import-dups`: Import files Photos already has too, as new photos.
 - `--resume`: Leave out the files an earlier import already brought in, to go on where a stopped one ended.
 - `--dry-run`: Import nothing: print each file with what would happen to it.
@@ -780,7 +781,7 @@ Export the photos themselves into DIR, as they look now (edits included) as Appl
 - `--show`: Print the folder's export record: its stored settings, what it holds, its last run's summary and what is pending; export nothing.
 - `--runs`: With --show: list every saved run, newest first.
 - `--summary FILE`: Also write the end summary to FILE (with --no-record, the only place it is saved).
-- `--update-settings`: Use the options given in place of the stored ones, and store them.
+- `--update-settings`: Store the options given in place of their stored values; the stored options not given stay.
 - `--ignore-stored`: Use the options given once, leaving the export record as it is (and unread).
 - `--no-record`: Keep no export record: a one-off export.
 - `--relayout`: When the folder or name SQL changed, move the files already exported to the new layout instead of exporting them again.
@@ -1247,7 +1248,7 @@ protos settings
 protos settings get KEY
 ```
 
-A setting's value in force: an environment override for this launch, else the saved one.
+A setting's value in force: an environment override until the app quits, else the saved one.
 
 Prints a value. Reads only.
 

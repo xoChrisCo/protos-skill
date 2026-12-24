@@ -30,8 +30,8 @@ The **Examples** group, and the queries the recipes read, by what they find:
 | **Photos with Text** | Every photo Photos read text in, the most text first. |
 | **Screenshots** | Photos Apple detected as screenshots. |
 | **Photos with People**, **Photos with Named People**, **Animal Photos** | Photos where Apple Photos found a person, a named person or an animal. |
-| **Possible Prints and Scans**, **Drawings and Handwriting** | Photos that look like a scanned print or a drawing. |
-| **Photos Without a Place**, **Photos Far from a Place** | Photos with no location, and photos far from where the photos around them were taken. The place recipes start from these. |
+| **Drawings and Handwriting** | Photos that look like a drawing or handwriting. |
+| **Photos Without a Place** | Photos with no location. The place recipes start from these. |
 | **Ticket and Pass Screenshots**, **Past Tickets and Passes** | The photos the Tickets & Passes recipe reads. |
 | **Known Age**, **Named People's Faces**, **Body in Frame**, **People Aged 3 and Over**, **Apple's Text** | The faces and text that the age, outfit and text recipes read. |
 

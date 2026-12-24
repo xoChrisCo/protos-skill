@@ -93,7 +93,9 @@ Choosing **Run** on the Rotation Check recipe opens its own sheet, **Run Rotatio
 
 ## The Recipes table
 
-To see a table of recipes, click **Recipes** or one section. To sort the table, click a column heading. The columns that matter most are **Recipe**, **Read**, **Time**, **State** and the two switches.
+To see a table of recipes, click **Recipes** or one section. To sort the table, click a column heading. The columns that matter most are **Recipe**, **Read**, **Time** and **State**.
+
+The table starts with six columns: **Recipe**, **Section**, **Read**, **Time**, **AI Album** and **State**. To show or hide the others, Control-click a column heading, or choose **View ▸ Columns**. **Recipe** always shows.
 
 *Picture: The Speed column of AI Studio's Recipes table: Fast, Medium or Slow for each recipe as measured on this Mac, or Not measured before its first run.*
 

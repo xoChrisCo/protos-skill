@@ -10,7 +10,7 @@ Analytics shows charts and counts for the photos the Library shows. To open it, 
 
 ## Choose an Analytics page
 
-To change the page, use the **Dashboard** pop-up in the toolbar, or **Go ▸ Analytics Page**. The pages are:
+To change the page, use its row under Analytics in the sidebar, or **Go ▸ Analytics Page**. The pages are:
 
 | Page | What it shows |
 |---|---|

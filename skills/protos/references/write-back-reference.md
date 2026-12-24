@@ -19,7 +19,7 @@ Protos can write these changes to the System Photo Library. Titles, captions and
 - A rotation you gave a photo in Protos. A video's rotation goes as an album instead; see [Albums that stand in for what Apple Photos cannot take](#albums-that-stand-in-for-what-photos-cannot-take).
 - An album for each named person, in the **People** folder inside the **Protos** folder in Apple Photos, in place of face names.
 - A place you gave a photo, in **Data Quality ▸ No Location**, with **Image ▸ Location ▸ Paste Location**, or by approving a location fix.
-- A date you gave a photo, in **Data Quality ▸ No Date** or by approving a date fix. A date known only to the month, year or decade is written as its first day at noon, in the photo's own time zone.
+- A date you gave a photo, in **Data Quality ▸ No Date** or by approving a date fix. A date known only to the month, year or decade is written as the middle of it at noon, in the photo's own time zone: 2001 becomes July 2, 2001, and the 1980s become January 1, 1985.
 - A star rating, as the photo's star rating in Apple Photos. See [Star ratings](#star-ratings).
 - Tags from **Assign Tags**, as keywords, if you turn the setting on. See [Assign Tags as keywords](#assign-tags-as-keywords).
 - Photos added to or removed from an album that came from Apple Photos.

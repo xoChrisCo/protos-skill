@@ -36,7 +36,7 @@ Which copy you kept and which you skipped in the Duplicates Tool.
 | Column | Type | Meaning |
 |---|---|---|
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
-| `tier` | TEXT | The tier it was decided in: exact or near (similar before Similar Shots had its own table). |
+| `tier` | TEXT | The tier it was decided in: exact or near (similar before Similar Shots had its own table); a photo has one answer per tier. |
 | `role` | TEXT | keep or skip. |
 | `at` | TEXT | When, as UTC text. |
 
@@ -369,6 +369,25 @@ The probability of each class for each face, from a face Classify run.
 | `class` | TEXT | The class. | – |
 | `probability` | REAL | How likely the face is in it, 0 to 1. | 0 to 1 |
 
+## The ai_face_held table
+
+Your answers about faces, set aside when an update couldn't tell which face they belong to now.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `id` | INTEGER | The row's number. |
+| `source` | TEXT | The table the row came from. |
+| `face_id` | INTEGER | The face's number when the row was made. |
+| `face_uuid` | TEXT | Apple Photos' own identifier for the face (face.photos_id); NULL when it was not known. |
+| `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
+| `center_x` | REAL | Where the face's center was across the photo. |
+| `center_y` | REAL | Where the face's center was in the other direction. |
+| `size` | REAL | The face's size, 0 to 1. |
+| `library_id` | TEXT | The Photos library the row was made in. |
+| `row` | TEXT | The whole row, as JSON; for an answer in Name Faces also photos_person, whom Apple Photos had on the face. |
+| `reason` | TEXT | gone: Apple Photos no longer has the face; other_face: its number is another face's now; unknown: no telling whose it was. |
+| `held_at` | TEXT | When it was set aside, as UTC text. |
+
 ## The ai_face_label table
 
 Text per face from each face recipe run, as ai_label holds it per photo.
@@ -478,7 +497,7 @@ Every file the command line's import met: what became of it, the photo it made o
 | `result` | TEXT | imported, duplicate, skipped or failed. |
 | `photo_uuid` | TEXT | The photo it made in Photos. |
 | `match_uuid` | TEXT | The photo it matched, for a duplicate. |
-| `match_rule` | TEXT | How it matched: size+name, size+date or record. |
+| `match_rule` | TEXT | How it matched: size+name, size+date, bytes, record, or this import for a copy of another file in it. |
 | `error` | TEXT | Why it failed or was skipped, or a note on how it went in. |
 | `texts` | TEXT | Its title, description and keywords: pending, written, or failed with why; empty when none were asked for. |
 | `at` | TEXT | When it was recorded, as UTC text. |

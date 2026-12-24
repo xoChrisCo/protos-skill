@@ -51,6 +51,7 @@ Not used in this version of Protos; model vectors are in ai_vector.
 ## face (table)
 Every face Apple Photos found, tiny background faces and pets (detection_type) included. Each has its pose, eyes, smile, quality and Apple’s face print; photo.face_count counts only people’s faces big enough.
 - id INTEGER: The face’s number.
+- photos_id TEXT: Apple Photos’ own identifier for the face.
 - photo_uuid TEXT: The photo this row is about (photo.uuid).
 - person_id INTEGER: The person the face belongs to (person.id); NULL when none.
 - quality REAL [−1 (not measured), else 0 to about 0.9]: Apple’s face quality (ZQUALITY): −1 where Apple has not measured it, else 0 to about 0.9.
@@ -102,9 +103,20 @@ Who each face is: one row per visible human face, your Name Faces answers first.
 - photo_uuid TEXT: The photo (photo.uuid).
 - face_id INTEGER: The face (face.id).
 - person_uuid: The person (person.uuid, or one you made in Name Faces); NULL for a face in no one.
+- answer TEXT: Your Name Faces answer on the face: name or stranger; NULL when you gave none.
 - name: The person’s name as shown; NULL when unnamed.
 - is_me: 1 for the person who is you, else 0.
 - hidden: 1 when the person is hidden in People (person.type −1), else 0.
+
+## face_person_shown (view)
+Who each face is, as Analytics reads it: face_person less people you hid in Apple Photos and faces dated before the person’s birth. A temporary view.
+- photo_uuid TEXT: The photo (photo.uuid).
+- face_id INTEGER: The face (face.id).
+- person_uuid: The person (person.uuid, or one you made in Name Faces); NULL for a face in no one.
+- answer TEXT: Your Name Faces answer on the face: name or stranger; NULL when you gave none.
+- name: The person’s name as shown; NULL when unnamed.
+- is_me: 1 for the person who is you, else 0.
+- hidden: Always 0: the faces of hidden people are left out.
 
 ## face_rejected_person (table)
 Faces you told Apple Photos are not a given person.
@@ -160,7 +172,7 @@ Facts about this database: when Protos read the library, which one, on which mac
 Every person: Apple Photos’ people, then the ones you made in Name Faces. A temporary view.
 - id INTEGER: The person’s number; face.person_id points here.
 - uuid TEXT: Apple Photos’ own identifier for the person.
-- name TEXT: The full name, where you gave one.
+- name: The full name, where you gave one.
 - display_name TEXT: The name Apple Photos shows.
 - type INTEGER: Whether this person is a favorite or hidden in People (ZTYPE): -1 hidden; 0 neither; 1 favorite. Decoded from your library; Apple documents none of these codes. Join value_code for the words.
 - face_count INTEGER: How many faces Apple Photos gives this person.
@@ -169,7 +181,7 @@ Every person: Apple Photos’ people, then the ones you made in Name Faces. A te
 ## people_own (view)
 The people you made in Name Faces. A temporary view.
 - uuid TEXT: The person’s id (ai_person.uuid).
-- name TEXT: The name you gave.
+- name: The name you gave.
 
 ## people_photos (view)
 Apple Photos’ people, as person lists them. A temporary view.
@@ -209,7 +221,7 @@ One row per asset in Apple Photos, trashed, hidden and cloud-shared ones include
 - filename: Apple Photos’ own name for the file.
 - original_filename: The name the file had when it came in, such as IMG_0117.jpg.
 - created: When the photo was taken, in UTC (YYYY-MM-DD HH:MM:SS). Local time is created plus tz_offset seconds.
-- year: The year of created.
+- year: The year the photo was taken, in its local time (created plus tz_offset).
 - added: When it was added to the library, in UTC.
 - favourite: 1 if you marked it a favorite in Photos.
 - rating: Apple Photos’ own star rating, new in macOS 27. Read-only: Apple Photos’ scripting cannot set it.
@@ -366,7 +378,7 @@ Who added each Shared Library photo: one row per photo per contributor; a photo 
 - photo_uuid TEXT: The photo (photo.uuid).
 
 ## photo_fts (table)
-A full-text index over each photo’s search words (from term), Apple’s caption and spoken words. Search it with MATCH.
+A full-text index over each photo’s search words (from term), Apple’s caption and spoken words. Search it with MATCH fts_cjk('…'), which finds Chinese and Japanese words inside longer ones.
 - terms: Apple’s search words for the photo, then its caption and spoken words.
 - uuid: The photo (photo.uuid).
 
@@ -558,6 +570,10 @@ Columns: id, photos_uuid, cloud_guid, kind, name, photos_name, parent_id, positi
 ## ai_album_change (table)
 Photos added to or taken out of an album here, waiting to be written to Apple Photos.
 Columns: album_id, photo_uuid, op, at
+
+## ai_album_check (table)
+Album photos checked again before they are written to Apple Photos.
+Columns: album_id, member
 
 ## ai_album_photo (table)
 The photos in each album made here, one row each.
@@ -755,6 +771,10 @@ Columns: face_id, photo_uuid, person_uuid, age, confidence, model, updated_at, m
 The probability of each class for each face, from a face Classify run.
 Columns: version_id, face_id, photo_uuid, class, probability
 
+## ai_face_held (table)
+Your answers about faces, set aside when an update couldn’t tell which face they belong to now.
+Columns: id, source, face_id, face_uuid, photo_uuid, center_x, center_y, size, library_id, row, reason, held_at
+
 ## ai_face_label (table)
 Text per face from each face recipe run, as ai_label holds it per photo.
 Columns: version_id, face_id, photo_uuid, kind, text, confidence, from_version
@@ -919,13 +939,17 @@ Columns: person_uuid, name, born, died, born_from, died_before, updated_at
 The names you give people in Settings ▸ People, shown everywhere in place of Apple Photos’.
 Columns: person_uuid, name, updated_at
 
+## ai_photos_album_send (table)
+Album changes on their way to Apple Photos; the next write settles any a stopped one left here.
+Columns: run_id, album_id, album_uuid, photo_uuid, op
+
 ## ai_photos_change (table)
 Changes waiting to be written to Apple Photos: one row per photo, kind and keyword, with Apple Photos' value when staged. Album changes wait in ai_album_change.
-Columns: id, photo_uuid, kind, key, value, before, source, state, run_id, error, staged_at, route, dismissed_at
+Columns: id, photo_uuid, kind, key, value, before, source, state, run_id, error, staged_at, route, dismissed_at, sent
 
 ## ai_photos_parked (table)
 Photos collected in one of the albums of changes to make in Apple Photos (Photos to Rotate Left, Photos to Hide…), instead of changed: which album, and when.
-Columns: photo_uuid, kind, role, run_id, parked_at, adjusted_at
+Columns: photo_uuid, kind, role, run_id, parked_at, adjusted_at, wide
 
 ## ai_photos_seen (table)
 What Apple Photos last showed for each photo (its place, date and so on), to find the edits you make in Apple Photos.
@@ -1122,6 +1146,10 @@ Columns: model, revision, purpose, text, dims, vector, created_at
 ## ai_title (table)
 Suggested Title's title for each photo, from its newest run.
 Columns: photo_uuid, version_id, title, model, updated_at
+
+## ai_tool_mark (table)
+Which Tool marked a photo for deletion (Cull or Similar Shots), and when.
+Columns: photo_uuid, mode, at
 
 ## ai_training_face (table)
 Not used in this version of Protos.

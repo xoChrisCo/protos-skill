@@ -16,7 +16,7 @@ One row per asset in Apple Photos, trashed, hidden and cloud-shared ones include
 | `filename` | – | Apple Photos' own name for the file. | – |
 | `original_filename` | – | The name the file had when it came in, such as IMG_0117.jpg. | – |
 | `created` | – | When the photo was taken, in UTC (YYYY-MM-DD HH:MM:SS). Local time is created plus tz_offset seconds. | – |
-| `year` | – | The year of created. | – |
+| `year` | – | The year the photo was taken, in its local time (created plus tz_offset). | – |
 | `added` | – | When it was added to the library, in UTC. | – |
 | `favourite` | – | 1 if you marked it a favorite in Photos. | – |
 | `rating` | – | Apple Photos' own star rating, new in macOS 27. Read-only: Apple Photos' scripting cannot set it. | – |

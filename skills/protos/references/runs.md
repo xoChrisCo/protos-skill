@@ -42,7 +42,7 @@ To make a comparison:
 2. Click **Add Comparison Run**. The dialog gets one tab for each run.
 3. Give the new run another model, then click **Run**.
 
-You can also right-click a run in **AI Studio ▸ Runs** and choose **New Comparison With** or **Add to Comparison**. **Remove from Comparison** and **Ungroup Comparison** undo it.
+You can also right-click a run in **AI Studio ▸ Runs** and choose **New Comparison With** or **Add to Comparison**. **Remove from Comparison** takes one run out, and **Ungroup Comparison 1** (with the comparison's number) ends the comparison.
 
 To open the report, right-click a run whose **Comparison** column reads "Comparison 1" and choose **Show Comparison Report**. While a comparison is open in the Library, **Run ▸ Show Comparison Report** opens it too. The report has these parts, top to bottom:
 

@@ -1,6 +1,6 @@
 # Settings
 
-> What each of the 16 Settings panes does, from General to Advanced, with the choices it offers and a link to every default.
+> What each of the 15 Settings panes does, from General to Advanced, with the choices it offers and a link to every default.
 
 Applies to Protos 1.0.
 
@@ -12,7 +12,7 @@ Settings are saved with the library. For each setting and its default, see [Sett
 
 ## General
 
-The General pane shows your purchase, and sets which library opens, where a copy of your Protos data goes, the Global Filter, formats, keywords and what happens at launch. It has these eight blocks, in order:
+The General pane shows your purchase, and sets which library opens, where a copy of your Protos data goes, the Global Filter, formats, keywords and whether each window reopens as you left it. It has these eight blocks, in order:
 
 *Picture: The General pane of Settings, its Notices row: the switch that says each time the app opens when Apple Photos has newer photos than Protos imported.* General holds the library, the license and the notices the app shows.
 
@@ -21,17 +21,17 @@ The General pane shows your purchase, and sets which library opens, where a copy
 | **Purchase** | Shows whether your Mac is unlocked. While it is not, **Unlock Protos…** opens the unlock window. See [Buying Protos](license.md). |
 | **Library** | Shows the Photos library in use, with its location, a **System Photo Library** badge and a **Show in Finder** button. To read another library, choose **File ▸ Open Apple Photos Library…**. Its **Copy of Data** row sets where Protos keeps a copy of your data; see [Back Up and Move Your Protos Data](backup.md). See [Library rows](#library-rows). |
 | **Global Filter** | Hides photos from the whole app, for example everything before 1995. To set it, type a condition such as `year > 1994`, or `photo.sensitive < 7` for an AI Album's score, and click **Apply**; the library then reopens. See [Scores in a condition](filters.md#scores-in-a-condition). See [Hide photos from the whole app](filters.md#hide-photos-from-the-whole-app-with-the-global-filter). |
-| **Privacy** | Has **Locked Rows**. With it on, Protos asks for Touch ID or your password before it shows the photos of Identity Documents or of any Sensitive Photos run. |
+| **Privacy** | Has **Locked Rows**. With it on, Protos asks for Touch ID or your password before it opens the Library rows of **Hidden in Protos**, Identity Documents and Sensitive Photos. It locks those rows, not the photos everywhere; see [Locked Rows](privacy.md#locked-rows). |
 | **Formats** | Sets **Measurement System** (System, Metric or Imperial), **First Day of Week** and **Time Format** (System, 12-Hour or 24-Hour). System follows Language & Region in System Settings. |
 | **Answers** | Has **Sounds**: one sound when you approve or choose, and another when you decline. |
 | **Write Changes** | Has **Keywords**: **Also write Assign Tags as keywords**. See [Write Changes to Apple Photos](write-back.md). |
-| **Windows** | Has **Launch**: **Reopen where I left off** reopens each window as you left it. **Clear Saved State…** returns the app to how it looks the first time you open it, and keeps your saved queries, scores and settings. |
+| **Windows** | Has **Last View**: **Continue where you left off** reopens each window as you left it. **Clear Saved State…** returns the app to how it looks the first time you open it, and keeps your saved queries, scores and settings. |
 
 ### Library rows
 
 | Row | What it does |
 |---|---|
-| **Open at Launch** | Chooses **Last Library Used** or **Ask Each Time**. If you hold ⌥ while Protos opens, it always asks. |
+| **Library to Open** | Chooses **Last Library Used** or **Ask Each Time**. If you hold ⌥ while Protos opens, it always asks. |
 | **Imported Metadata** | Shows the metadata's size and when it was last updated. |
 | **Database** | Shows the library's database, the `.protos` file that Protos keeps for this library, with **Show in Finder**. |
 | **Notices** | Tells you when Apple Photos has changed since the last update. Protos checks each time the app opens. |
@@ -166,7 +166,7 @@ The Processing pane lets Protos read your photos while your Mac is idle, and new
 | **Run When Idle** | Reads the older photos in the recipe's Recommended Library Filter while your Mac is idle, in turns of about 30 minutes. |
 | **Run on Import** | Reads new photos as they arrive. With only Run When Idle on, new photos wait for the next idle time. |
 
-The recipes that read embeddings start with both switches on; the face recipes and the recipes marked Slow start with both off. **Restore Defaults** puts every switch back to that. A warning under a recipe says why it cannot run yet, with a button that fixes it, such as **Embed With** or **Show in AI Studio**. When **Prepare** in [Background Tasks](#background-tasks) is **Only when you ask**, nothing runs automatically. The same switches are in [the Recipes table](recipes.md#the-recipes-table).
+The recipes that read embeddings start with both switches on, including the face recipes Estimated Age, Odd Moments and Outfits. The other recipes start with both off, except Fingerprints and Photo File Info, which start with **Run on Import** on. **Restore Defaults** puts every switch back to that. A warning under a recipe says why it cannot run yet, with a button that fixes it, such as **Embed With** or **Show in AI Studio**. When **Prepare** in [Background Tasks](#background-tasks) is **Only when you ask**, nothing runs automatically. The same switches are in [the Recipes table](recipes.md#the-recipes-table).
 
 ## Benchmark
 

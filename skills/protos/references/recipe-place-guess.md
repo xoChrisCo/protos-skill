@@ -56,6 +56,6 @@ It writes one class for each photo and run, with how likely it is: Place Found, 
 
 ### How well Place Guess does
 
-When Protos hid the places of photos that already had one and guessed them back, Place Guess put 97 % back within 1 km, and 51 % when no other photo was taken within 3 days. On 120 photos without a place, checked by hand, 90 % of the guesses at 90 % or more were right. Your own library can score differently.
+When Protos hid the places of photos that already had one and guessed them back, Place Guess put 97 % back within 1 km, and 51 % when no other photo was taken within 3 days. On 120 photos without a place, checked by hand, 82 % of the judged guesses at 90 % or more were the right place. Your own library can score differently.
 
 Place Guess learned from a large library of placed photos. Protos's weights ship with Protos; the photos never do.

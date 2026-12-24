@@ -52,7 +52,7 @@ In the Faces layout, rows such as **Smiling** apply to each face on its own, not
 
 ## Show face names and details
 
-In the viewer, choose **View ▸ Show Face Names** to put a circle and a name on each face.
+In the viewer, choose **View ▸ Photo Overlays ▸ Show Face Names** to put a circle and a name on each face.
 
 Info lists each face in the photo as a round crop. Click a crop to open its panel under the row, with its details, Estimated Age and any face recipes you ran. The circle shows on the photo while the panel is open.
 

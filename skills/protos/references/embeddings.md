@@ -28,7 +28,7 @@ The work has two parts. Embedding looks at every photo. It can take a long time 
 
 Some Data Quality fixes also read Embed Photos: From Chat Apps, Screenshots, Graphics and Memes, Camera Look, and the Landmarks clue inside Best Guess under No Location. Same Event, a fix in Unnamed Faces, also reads Embed Full Body.
 
-A recipe's row says whether it is **Running**, **Runs on import**, **Runs when idle** or **Off**, and how many results its features have written. Some features answer like an older recipe of the same name that asks a model: Estimated Age, Odd Moments, Outfits (Hair), Rotation Check and Place Guess. Protos keeps the two sets of answers apart, so you can compare them. Under **Used By**, such a feature's row names the older recipe. For Odd Moments it reads "Answered 1 200 faces; compared with Odd Moments once both have run", and afterwards, for example, "Agrees with Odd Moments on 84 % of 1 200 faces". **Show Odd Moments** opens the older recipe.
+A recipe's row says whether it is **Running**, **Runs on import**, **When idle** or **Off**, and how many results its features have written. Some features answer like an older recipe of the same name that asks a model: Estimated Age, Odd Moments, Outfits (Hair), Rotation Check and Place Guess. Protos keeps the two sets of answers apart, so you can compare them. Under **Used By**, such a feature's row names the older recipe. For Odd Moments it reads "Answered 1 200 faces; compared with Odd Moments once both have run", and afterwards, for example, "Agrees with Odd Moments on 84 % of 1 200 faces". **Show Odd Moments** opens the older recipe.
 
 ## Read an embedding recipe's page
 

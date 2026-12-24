@@ -17,7 +17,7 @@ Approving a date saves it in Protos and adds it to **Changes to Write**. Apple P
 1. Select **No Date**.
 2. Give each photo a date in one of these ways:
    - Drag the photos onto the decade, year or day they belong to in the date browser at the bottom, or press 1 to 5 to pick one of the browser's cells.
-   - For an exact span, choose **Image ▸ Set Date…**.
+   - For an exact span, choose **Tool ▸ Assign Date ▸ Set Date…**.
    - For photos whose date cannot be known, click the **Date Unknown** answer button.
 
 A photo leaves the list when it has a date. To let Protos suggest dates, open one of the fixes under No Date: **Best Guess**, **File Dates** or **Photos Before and After**. Four more clues also count in Best Guess. See [Date clues that only Best Guess uses](#date-clues-that-only-best-guess-uses).

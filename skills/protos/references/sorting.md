@@ -71,4 +71,4 @@ Exporting, importing and resetting settings all include your saved sorts.
 
 The **Group By** section of **View ▸ Sort By** puts photos under headings. In Data Quality, for example, each heading is a fix Protos suggests, so you can answer the whole group at once. Group By works on a Data Quality row, in a review and on an AI Studio row. Everywhere else it is dimmed, with the reason "Only in a review, a Data Quality row or an AI Studio row". See [How Data Quality Works](data-quality.md#group-a-problems-photos).
 
-Each heading has a checkbox that selects the group, and a triangle that folds it. **View ▸ Collapse Group** (⌥←), **Expand Group** (⌥→), **Collapse All Groups** and **Expand All Groups** do the same from the menu. **Edit ▸ Select All** skips folded groups.
+Each heading has a checkbox that selects the group, and a triangle that folds it. **View ▸ Groups ▸ Collapse Group** (⌥←), **Expand Group** (⌥→), **Collapse All Groups** and **Expand All Groups** do the same from the menu. **Edit ▸ Select All** skips folded groups.

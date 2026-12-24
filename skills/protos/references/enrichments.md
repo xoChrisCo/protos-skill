@@ -45,7 +45,7 @@ Remove deletes what the enrichment stored in Protos. It never touches your photo
 
 ## See how a run went
 
-Each enrichment's page in **AI Studio ▸ Recipes** has a **Runs** section with a **Last Run** row. The row shows the date the task last finished, or "Never". To open the **Task Info** sheet for the task, click **Run Details…** on that row. The sheet's heading reads "Last run" and a date, or "Run of" and a date for an earlier run. With no run yet, the sheet says to run the task first.
+Each enrichment's page in **AI Studio ▸ Recipes** has a **Runs** section with a **Last Run** row. The row shows the date the task last finished, or "Never". To open a sheet with the details, click **Run Details…** on that row. The sheet's heading reads "Last run" and a date, or "Run of" and a date for an earlier run. With no run yet, the sheet says to run the task first.
 
 The sheet shows:
 

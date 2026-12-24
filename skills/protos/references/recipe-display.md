@@ -10,7 +10,7 @@ A Score [recipe](recipes.md) rates each photo, for example how memorable it is. 
 
 When a recipe run finishes, its photos appear as an AI Album in the **AI Albums** section of the Library sidebar, unless you removed the run from the sidebar. Each score has a row with a histogram; to filter photos by score, drag across the histogram to set a range.
 
-**AI Studio ▸ Runs** has an **AI Album** column for every run. Use it to add a run to the sidebar or remove it. You can also right-click a run and choose **Add to AI Albums** or **Remove from AI Albums**. See [AI Albums](ai-albums.md).
+A recipe has one AI Album, and the **AI Album** column in **AI Studio ▸ Runs** shows which run it uses. To use another run, click the check in that run's row, or right-click the run and choose **Use in AI Album**. See [AI Albums](ai-albums.md).
 
 ## Change how the scores read
 
