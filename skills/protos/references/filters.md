@@ -109,7 +109,7 @@ An AI Album's score reads as `photo.` followed by the album's name in the sideba
 
 ## Hide photos from the whole app with the Global Filter
 
-The **Global Filter** leaves photos out of the whole app: the grid, albums, counts, maps, Analytics, exports and Data Studio. Use it for a rule such as "only photos after 1994".
+The **Global Filter** leaves photos out of the whole app: the grid, albums, counts, maps, Analytics, exports and Data Studio. Use it for a rule such as "only photos after 1994". An album, person or place whose photos are all left out says so, and **Show Global Filter in Settings** opens the filter.
 
 *Picture: The Global Filter in Settings, General: the condition that hides photos from the whole app, and how many photos it leaves out.*
 

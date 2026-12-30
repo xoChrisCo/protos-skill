@@ -24,11 +24,11 @@ Then run `protos --help` for the list of commands, or `man protos` for the manua
 
 ### Before you run a command
 
-The tool works through Protos: the app reads your Photos library and runs each command. Protos must be on your Mac and must have opened a library once. Without it, only `protos help` works.
+The tool works through Protos: the app reads your Photos library and runs each command. Protos must be on your Mac and must have opened a library once. Without it, only `protos help` and `protos --version` work.
 
 Until Protos is unlocked, each command starts with a short notice on standard error: commands work on the free version's sample of 1,000 photos, and **Protos ▸ Unlock Protos…** unlocks the whole library. It never reaches standard output, so pipes and `-o json` stay clean, and `-q` hides it.
 
-The first command makes macOS ask whether your terminal may control Protos. Allow it. To change the answer later, open **System Settings ▸ Privacy & Security ▸ Automation**.
+The first command makes macOS ask whether your terminal may control Protos, and the tool says so on standard error while it waits. Allow it. To change the answer later, open **System Settings ▸ Privacy & Security ▸ Automation**.
 
 ### When a command stops for setup
 
@@ -88,7 +88,7 @@ protos query --keyword beach --from-date 2024-06-01 --to-date 2024-06-30 --count
 
 `--like "TEXT"` finds photos by what they show, as search by meaning does in the app, and `--like-photo UUID` finds photos that look like one photo. The photos must be embedded first; the tool says how if they are not.
 
-`protos info`, `albums`, `keywords`, `persons`, `places` and `labels` describe and list the library. `protos rows` and `protos problems` reach the sidebar's rows and Data Quality. These listings and `query` count the whole library and never follow the window's Global Filter.
+`protos info`, `albums`, `keywords`, `persons`, `places` and `labels` describe and list the library. `protos rows` and `protos problems` reach the sidebar's rows and Data Quality. These listings and `query` count the whole library, within the Global Filter, whatever the front window shows.
 
 ### Run SQL and read Analytics
 
@@ -172,6 +172,7 @@ The tool ends with one of these codes, so a script can check what happened:
 | 69 | The tool could not reach the app, or this copy of the app can't do what you asked. |
 | 77 | A macOS permission is missing, or the app waits for an answer on screen. |
 | 78 | Something must be set up first; the message gives the commands and the place in the app. |
+| 130 | You stopped it with Control-C. |
 
 ### Have an AI assistant write commands
 

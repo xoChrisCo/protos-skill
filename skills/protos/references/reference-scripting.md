@@ -51,7 +51,7 @@ Returns (any): The file written, or the list of uuids.
 
 ### The run command line AppleScript command
 
-Run one command of the command-line tool, as typed after its name, and return what it prints. The tool in the app's Helpers folder sends this; "help" lists the commands. write, import and sync change your Photos library or Protos's data, and Protos asks in its own dialog before each one, whoever sent it; --yes never skips that.
+Run one command of the command-line tool, as typed after its name, and return what it prints. The command-line tool sends this; "help" lists the commands. write, import and sync change your Photos library or Protos's data, and Protos asks in its own dialog before each one, whoever sent it; --yes never skips that.
 
 Returns (text): A JSON object: status (the exit status), out (standard output) and err (standard error).
 

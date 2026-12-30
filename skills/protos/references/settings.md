@@ -124,12 +124,12 @@ Defaults: [Settings Options](reference-settings.md#options-in-queries).
 
 The Analytics pane sets what the charts leave out and which countries count as visited.
 
-*Picture: The Analytics pane of Settings: Leave Out Groups of at Most a number of photos, Exported Images appearance, and Leave out common words with a list of languages* Analytics sets which small groups and common words the charts leave out, and how exported cards look.
+*Picture: The Analytics pane of Settings: Leave Out Groups of at Most a number of photos, Exported Images appearance, and Leave Out Common Words with a list of languages* Analytics sets which small groups and common words the charts leave out, and how exported cards look.
 
 | Setting | What it does |
 |---|---|
-| **Leave Out Groups of at Most** | Hides the smallest groups from charts, such as a country in one year, a city or a camera. 0 keeps everything. |
-| **Common Words** | Leaves words such as "the" out of the word views. Select **Leave out common words**, then select the languages whose lists apply. Each row shows how many words its list holds, and its info button shows them. The **Your Words** row holds the words you added. |
+| **Leave Out Groups of at Most** | Hides the smallest groups from charts, such as a country in one year, a city or a camera. In a small set of photos the limit is lower, at most 1 photo in 100. 0 keeps everything. |
+| **Common Words** | Leaves words such as "the" out of the word views. Select **Leave Out Common Words**, then select the languages whose lists apply. Each row shows how many words its list holds, and its info button shows them. The **Your Words** row holds the words you added. |
 | **Countries Visited Override** | Marks a country as Visited or Not Visited, whatever the photos say. The Places map and its country count follow it; the photos are not changed. For a country marked Visited you can also enter a first visit, a year or a month such as 2014 or 2014-06, which puts the country on the **Where** map's years and Play. |
 
 Defaults: [Settings Options](reference-settings.md#options-in-analytics).
@@ -202,11 +202,11 @@ Defaults: [Settings Options](reference-settings.md#options-in-background-tasks).
 
 The Integrations pane lists the outside services Protos reaches and the keys they need. Keys stay in your keychain, and out of exports and settings files. No service receives photos except a model server you connect. See [Privacy and Your Data](privacy.md).
 
-*Picture: The Integrations pane of Settings: Services (Apple Maps, Hugging Face, GitHub) with what each is sent, and a Model Server block with Status and Address* Integrations lists the outside services Protos uses, what each receives, and connects a model server.
+*Picture: The Integrations pane of Settings: under Services, Apple Maps and Hugging Face, each with what it is sent* Integrations lists the outside services Protos uses and what each receives.
 
 | Row | What it does |
 |---|---|
-| **Services** | Apple Maps, Hugging Face, GitHub and a Model Server, each with what it is for and what it receives. Protos uses them only when you run a task, look at a map or ask for a download. |
+| **Services** | Apple Maps, Hugging Face and a Model Server, each with what it is for and what it receives. Protos uses them only when you run a task, look at a map or ask for a download. |
 | **Model Server** | Connects Ollama, LM Studio or another model server, so recipes can run on models you already have. To connect, type its address and click **Connect**. To forget it, click **Disconnect**. A server on another computer needs **Allow a server on another computer**. See [Use a model you already have in Ollama or LM Studio](models.md#use-a-model-you-already-have-in-ollama-or-lm-studio) and [What a model server receives](models.md#what-a-model-server-receives). |
 | **Location History** | Shows the Google Maps Timeline export you imported, with its span and points. **Remove Location History…** deletes the points from your Mac. See [Import your Google location history](places.md#import-your-google-location-history). |
 

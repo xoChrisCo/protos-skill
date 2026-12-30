@@ -158,10 +158,10 @@ How each of Apple’s measures is spread over the library, worked out when Proto
 - measure TEXT: The measure: a photo column name.
 - low REAL: The lowest value.
 - high REAL: The highest value.
-- n INTEGER: How many photos have a value.
+- n INTEGER: How many photos have a value; empty while photos are left out.
 - p10 REAL: The threshold for the bottom tenth, stepping over ties.
 - p90 REAL: The threshold for the top tenth, stepping over ties.
-- histogram TEXT: 24 comma-separated bucket counts from low to high.
+- histogram TEXT: 24 comma-separated bucket counts from low to high; empty while photos are left out.
 
 ## meta (table)
 Facts about this database: when Protos read the library, which one, on which macOS, its schema version and row counts.
@@ -279,8 +279,8 @@ One row per asset in Apple Photos, trashed, hidden and cloud-shared ones include
 - file_size [bytes]: The original file’s size in bytes; NULL when unknown.
 - cloud_guid: Apple Photos’ iCloud identifier for the photo; it stays the same in another library where the uuid does not.
 - original_hash: Apple Photos’ stable hash of the original file; exact copies share it.
-- tz_offset [s]: Seconds east of UTC where it was taken.
-- tz_name: The time zone where it was taken, such as Europe/Oslo or GMT+0200.
+- tz_offset [s]: Seconds east of UTC where it was taken, on its date; this Mac’s when Apple Photos knows no time zone for it.
+- tz_name: The time zone where it was taken, such as Europe/Oslo or GMT+0200; empty when Apple Photos knows none.
 - location_accuracy [m]: Horizontal GPS accuracy in meters, where one was recorded.
 - white_balance: EXIF white balance: 0 auto, 1 manual. A few carry EXIF light-source codes (2, 3, 9, 10, 11). Never Kelvin.
 - altitude [m]: Meters above sea level, where recorded.
@@ -475,9 +475,9 @@ One row per photo with friendly columns: the view the command-line tool’s --wh
 - duration: A video's length in seconds.
 - edited: 1 when edited in Photos.
 - edited_at: When it was last edited in Photos, UTC, or NULL.
-- aesthetics REAL: Apple's aesthetic score, 0 to 1.
-- curation REAL: Apple's curation score, 0 to 1.
-- iconic REAL: Apple's iconic score, 0 to 1.
+- aesthetics REAL: Apple's aesthetic score, 0 to 100.
+- curation REAL: Apple's curation score, 0 to 100.
+- iconic REAL: Apple's iconic score, 0 to 100; −1 or −2 when it gave none.
 - in_library: 1 for a photo the library shows: not trashed, hidden or only in an iCloud link.
 - live: 1 for a Live Photo.
 - portrait: 1 for a Portrait-mode photo.
@@ -676,7 +676,7 @@ Photos you marked Not Duplicates: the photos of one mark are not copies of each 
 Columns: set_id, photo_uuid, tier, at
 
 ## ai_dedup_merge (table)
-What Approve in the Duplicates Tool carried to the photo you kept from another copy: one row per field taken.
+What Approve in the Duplicates Tool carried to the photo you kept from another copy: one row per field taken, and a kept row for each copy marked in its place.
 Columns: keeper_uuid, field, from_uuid, at
 
 ## ai_dq_bar (table)
@@ -805,7 +805,7 @@ Columns: version_id, face_id, photo_uuid, center_x, center_y, size, dims, vector
 
 ## ai_file_import (table)
 Every file the command line's import met: what became of it, the photo it made or the one it matched.
-Columns: id, run_id, path, paired, size, mtime, result, photo_uuid, match_uuid, match_rule, error, texts, at
+Columns: id, run_id, path, paired, size, mtime, result, photo_uuid, match_uuid, match_rule, error, texts, at, paired_mtime
 
 ## ai_file_import_run (table)
 Each time the command line's import ran: what it was given, and how many files it imported, found already there or failed.
@@ -813,7 +813,7 @@ Columns: id, state, source, options, total, imported, duplicate, failed, started
 
 ## ai_file_import_sending (table)
 The files of an import on their way to Apple Photos; the next import looks for any a stopped run left here.
-Columns: id, run_id, path, paired, size, mtime, texts, at
+Columns: id, run_id, path, paired, size, mtime, texts, at, paired_mtime
 
 ## ai_file_metadata (table)
 What each still’s original file says: creator, rights, EXIF facts Apple Photos lacks, and the file’s own date, GPS, lens, title, caption and keywords.
@@ -939,6 +939,14 @@ Columns: person_uuid, name, born, died, born_from, died_before, updated_at
 The names you give people in Settings ▸ People, shown everywhere in place of Apple Photos’.
 Columns: person_uuid, name, updated_at
 
+## ai_photo_read (table)
+The edit of each photo that the hash, the embeddings and Sensitive Photos last read: an edit in Apple Photos since then reads the photo again.
+Columns: reader, photo_uuid, adjusted_at
+
+## ai_photos_album_edit (table)
+Renames and moves on their way to Apple Photos; the next update settles any a stopped write left here.
+Columns: album_id, kind, run_id, album_uuid, sent, was, at
+
 ## ai_photos_album_send (table)
 Album changes on their way to Apple Photos; the next write settles any a stopped one left here.
 Columns: run_id, album_id, album_uuid, photo_uuid, op
@@ -965,7 +973,7 @@ Columns: sync_id, photo_uuid, kind, role, outcome
 
 ## ai_photos_write (table)
 Every change Write Changes sent to Photos: what it set, how, and whether it worked.
-Columns: id, run_id, photo_uuid, album_id, kind, key, before, after, via, result, error, at
+Columns: id, run_id, photo_uuid, album_id, kind, key, before, after, via, result, error, at, before_altitude
 
 ## ai_photos_write_run (table)
 Each time Write Changes ran: when, and how many changes it wrote, skipped or failed.
@@ -1105,7 +1113,7 @@ Columns: id, mode, position, kind, name, symbol, latitude, longitude, span, lock
 
 ## ai_task_run (table)
 Every Background Task run: what ran, on what, how long, and how it ended.
-Columns: id, task, title, ai_job_id, state, started_at, finished_at, done, total, unit, seconds, scope, engine, prompt, prompt_hash, shipped_hash, error
+Columns: id, task, title, ai_job_id, state, started_at, finished_at, done, total, unit, seconds, scope, engine, prompt, prompt_hash, shipped_hash, error, locked_row
 
 ## ai_temp_album (table)
 The temporary albums opened from Analytics or a search, newest first; past the newest 100, the oldest go.

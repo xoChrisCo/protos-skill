@@ -53,12 +53,12 @@ Photos you marked Not Duplicates: the photos of one mark are not copies of each 
 
 ## The ai_dedup_merge table
 
-What Approve in the Duplicates Tool carried to the photo you kept from another copy: one row per field taken.
+What Approve in the Duplicates Tool carried to the photo you kept from another copy: one row per field taken, and a kept row for each copy marked in its place.
 
 | Column | Type | Meaning |
 |---|---|---|
 | `keeper_uuid` | TEXT | The photo you kept (photo.uuid). |
-| `field` | TEXT | What it took: a fact by name, keywords, or picks for albums. |
+| `field` | TEXT | What it took: a fact by name, keywords, or picks for albums; kept where it only stands for the copy. |
 | `from_uuid` | TEXT | The copy it took it from (photo.uuid). |
 | `at` | TEXT | When, as UTC text. |
 
@@ -501,6 +501,7 @@ Every file the command line's import met: what became of it, the photo it made o
 | `error` | TEXT | Why it failed or was skipped, or a note on how it went in. |
 | `texts` | TEXT | Its title, description and keywords: pending, written, or failed with why; empty when none were asked for. |
 | `at` | TEXT | When it was recorded, as UTC text. |
+| `paired_mtime` | TEXT | When each paired file was last changed, in seconds since 1970, in their order, by semicolons; empty for older rows. |
 
 ## The ai_file_import_run table
 
@@ -533,6 +534,7 @@ The files of an import on their way to Apple Photos; the next import looks for a
 | `mtime` | REAL | When the file was last changed, in seconds since 1970. |
 | `texts` | TEXT | pending when it has a title, description or keywords to write. |
 | `at` | TEXT | When it was sent, as UTC text. |
+| `paired_mtime` | TEXT | When each paired file was last changed, in seconds since 1970, in their order, by semicolons; empty for older rows. |
 
 ## The ai_file_metadata table
 

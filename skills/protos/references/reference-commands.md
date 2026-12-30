@@ -35,6 +35,8 @@ These are the commands in the File menu of the Protos menu bar.
 | Train AI Album Again | Trains the selected AI Album again, as a new version. | – | `file.retrain-ai-album` |
 | New Query | Opens a new, empty query in Data Studio. | ⌘N | `file.new-query` |
 | Rename Album | Renames the selected album, Smart Album or folder; renaming one from Apple Photos waits in Changes to Write. | – | `file.rename-album` |
+| Duplicate Album | Makes a copy of the selected album or Smart Album; an AI Album is copied as a plain album of its photos. | – | `file.duplicate-album` |
+| Duplicate as Album | Copies the photos the selected Smart Album finds now into a new plain album. | – | `file.duplicate-as-album` |
 | Rename Apple Photos Folder | Renames the Apple Photos folder you choose by its path; the rename waits in Changes to Write. | – | `file.rename-photos-folder` |
 | Move to Folder | Moves the selected album into a folder you choose; moving one from Apple Photos waits in Changes to Write. | – | `file.move-to-folder` |
 | Add Album to Apple Photos… | Adds the selected album you made in Protos, with its folders, to Apple Photos at the next write. | – | `file.add-to-photos` |
@@ -99,6 +101,7 @@ These are the commands in the Edit menu of the Protos menu bar.
 
 | Command | What it does | Shortcut | Action id |
 |---|---|---|---|
+| Delete Album | Deletes the album or folder selected in the sidebar at once; Undo brings it back. Albums from Apple Photos are deleted in Photos. | – | `edit.delete-album` |
 | Deselect All | Deselects every selected photo. | ⇧⌘A | `edit.deselect-all` |
 | Select Group | Adds the photos of the current group to the selection, in a grouped grid. | – | `edit.select-group` |
 | Select Next Group | Selects the photos of the next group, in a grouped grid. | ⌥↓ | `edit.select-next-group` |
@@ -196,6 +199,7 @@ These are the commands in the View menu of the Protos menu bar.
 | Rank By | Chooses what Best and Worst sort by: a measure, a ranking, or face quality or size. | – | `view.rank-by` |
 | Group By | Groups the photos under headings by a field, such as year, camera or an AI Album's answer. | – | `view.group-by` |
 | Columns | Shows or hides a column of AI Studio's Recipes table; Recipe always shows. | – | `view.recipe-columns` |
+| Exclude Colors… | Opens the list of colors to leave out of the cards on the Color page, in the Filter Bar. | – | `view.exclude-colors` |
 | Hide Sidebar | Hides or shows the sidebar. | ⌃⌘S | `view.sidebar` |
 | Search Sidebar | Puts the cursor in the sidebar's search field, to find a row by name. | ⌥⌘J | `view.search-sidebar` |
 
@@ -333,6 +337,7 @@ These are the commands in the Query menu of the Protos menu bar.
 | Show Rows | Shows the first 100 rows of the selected table. | – | `query.show-rows` |
 | Open as Query | Opens the rows on view as a query you can change and run. | – | `query.open-rows-as-query` |
 | Edit Results | Lets you change the values of your own tables in the result grid until you save or discard. | – | `query.edit-results` |
+| Include Hidden Photos | Reads the photos hidden in Apple Photos or in Protos too, until you quit or they lock again. | – | `query.include-hidden` |
 | Reset to Default | Puts back the shipped version of a query you edited. | – | `query.reset-to-default` |
 | Keep My Edit | Keeps your edit of a shipped query after an update changed its default. | – | `query.keep-my-edit` |
 
@@ -415,7 +420,9 @@ These are the commands in the Tool menu of the Protos menu bar.
 | Show Skipped Photos | Shows the photos you skipped in the tool. | – | `tool.show-skipped` |
 | Unskip All Photos | Brings every skipped photo back into the tool's list. | – | `tool.restore-all-skipped` |
 | Restore Declined Suggestions | Brings back the suggestions you declined in the open fix. | – | `tool.restore-rejected-suggestions` |
+| Rename Person… | Renames the person whose page is open, or the person suggested for the selected face. | – | `tool.rename-person` |
 | Show All People | Goes back from one person to all people, in Unnamed Faces. | – | `tool.show-all-people` |
+| Show Person Page | Opens the page of the person you chose, in Unnamed Faces. | – | `tool.show-person-page` |
 | Reset Kept Boxes | Puts the chosen person's pinned face slots back to the default. | – | `tool.reset-slots` |
 | Ranking | Chooses which of your rankings Rank in Pairs works on. | – | `tool.ranking` |
 | New Place… | Adds a new slot to the tool's answer bar, such as a new place in No Location. | – | `tool.new-slot` |

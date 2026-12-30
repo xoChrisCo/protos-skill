@@ -98,14 +98,9 @@ Each card has a **⋯** menu. The menu shows only the items that apply to that c
 | **Refresh Card** | Counts the card again. |
 | **How This Is Computed** | Opens a popover with the card's own explanation, what the card leaves out and whether you edited it. After the card's query has been edited, the popover has **Reset to Default**. |
 | **Open in Data Studio** | Opens the card's query in Data Studio, selected under Analytics in its sidebar, with your filters and the page's settings written in. |
-| **Duplicate Card**, **Copy to Page** | Copy the card. |
 | **Copy Data**, **Export as PNG…**, **Export as CSV…**, **Export as JSON…** | Take the card's result out of Protos. |
 
 A pencil beside the card's title marks a card whose query was edited in [Data Studio](shipped-queries.md#change-a-shipped-query). To bring the original back, click **Reset to Default** in **How This Is Computed**.
-
-**Edit SQL…**, in **How This Is Computed**, opens the card's query in a sheet with the card under it. **Preview** shows your change on the card; **Save** keeps it.
-
-*Picture: The Edit SQL sheet for the Cameras in Use card: the card's query above, the card itself below, with Preview, Cancel and Save.*
 
 ## Open a card large
 

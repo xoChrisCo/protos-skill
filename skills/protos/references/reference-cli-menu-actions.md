@@ -27,6 +27,8 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos file retrain-ai-album` | File ▸ Train AI Album Again |  | job | yes |
 | `protos file new-query` | File ▸ New Query |  |  | yes |
 | `protos file rename-album` | File ▸ Rename Album |  |  | yes |
+| `protos file duplicate-album` | File ▸ Duplicate Album |  |  | yes |
+| `protos file duplicate-as-album` | File ▸ Duplicate as Album |  |  | yes |
 | `protos file rename-photos-folder VALUE` | File ▸ Rename Apple Photos Folder | value |  | yes |
 | `protos file move-to-folder VALUE` | File ▸ Move to Folder | value |  | yes |
 | `protos file add-to-photos` | File ▸ Add Album to Apple Photos… |  |  | yes |
@@ -89,6 +91,7 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 
 | command | menu item | value | result | writes |
 |---|---|---|---|---|
+| `protos edit.delete-album` | Edit ▸ Delete Album |  |  | yes |
 | `protos edit.deselect-all` | Edit ▸ Deselect All |  |  |  |
 | `protos edit.select-group` | Edit ▸ Select Group |  |  |  |
 | `protos edit.select-next-group` | Edit ▸ Select Next Group |  |  |  |
@@ -184,6 +187,7 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos view rank-by VALUE` | View ▸ Rank By | value |  |  |
 | `protos view group-by VALUE` | View ▸ Group By | value |  |  |
 | `protos view recipe-columns VALUE` | View ▸ Columns | value |  |  |
+| `protos view exclude-colors` | View ▸ Exclude Colors… |  |  |  |
 | `protos view sidebar` | View ▸ Hide Sidebar |  |  |  |
 | `protos view search-sidebar` | View ▸ Search Sidebar |  |  |  |
 
@@ -313,6 +317,7 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos query.show-rows` | Query ▸ Show Rows |  |  |  |
 | `protos query.open-rows-as-query` | Query ▸ Open as Query |  |  |  |
 | `protos query.edit-results` | Query ▸ Edit Results |  |  |  |
+| `protos query.include-hidden` | Query ▸ Include Hidden Photos |  |  |  |
 | `protos query.reset-to-default` | Query ▸ Reset to Default |  |  | yes |
 | `protos query.keep-my-edit` | Query ▸ Keep My Edit |  |  | yes |
 
@@ -387,7 +392,9 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos tool show-skipped` | Tool ▸ Show Skipped Photos |  |  |  |
 | `protos tool restore-all-skipped` | Tool ▸ Unskip All Photos |  |  | yes |
 | `protos tool restore-rejected-suggestions` | Tool ▸ Restore Declined Suggestions |  |  | yes |
+| `protos tool rename-person` | Tool ▸ Rename Person… |  |  | yes |
 | `protos tool show-all-people` | Tool ▸ Show All People |  |  |  |
+| `protos tool show-person-page` | Tool ▸ Show Person Page |  |  |  |
 | `protos tool reset-slots` | Tool ▸ Reset Kept Boxes |  |  | yes |
 | `protos tool ranking VALUE` | Tool ▸ Ranking | value |  |  |
 | `protos tool new-slot` | Tool ▸ New Place… |  |  | yes |

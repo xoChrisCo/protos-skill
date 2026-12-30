@@ -18,6 +18,8 @@ Duplicates needs fingerprints to find copies. Until they exist, the row shows **
 2. Click **Fingerprint Photos**.
 3. Wait for the task to finish. Duplicates then lists the groups.
 
+A photo you edit in Apple Photos leaves Duplicates after your next [update](updating.md), until **Fingerprint Photos** has read the edited picture.
+
 Fingerprints come from thumbnails. They match copies that were resized, recompressed, rotated or mirrored. The Fingerprint page has two switches, **Rotated copies** and **Mirrored copies**, both on by default. Each one stores more fingerprints for every photo.
 
 ## Choose how alike two photos must be

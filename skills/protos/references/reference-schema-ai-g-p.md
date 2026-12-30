@@ -23,8 +23,8 @@ Run When Idle: per recipe, how much of its Recommended Library Filter is left to
 | Column | Type | Meaning |
 |---|---|---|
 | `recipe_key` | TEXT | The recipe (ai_model.key) that runs when the Mac is idle. |
-| `unread` | INTEGER | Photos or faces in its Recommended Library Filter no version of it has answered, at the last count. |
-| `total` | INTEGER | Photos or faces in that filter at the last count. |
+| `unread` | INTEGER | Photos or faces in its Recommended Library Filter no version of it has answered, at the last count; empty while photos are left out. |
+| `total` | INTEGER | Photos or faces in that filter at the last count; empty while photos are left out. |
 | `counted_at` | TEXT | When it was counted; a count older than the last update is counted again. |
 | `filter` | TEXT | The filter it was counted in. |
 | `job_id` | INTEGER | The task running now (ai_job.id); NULL for none or a pass. |
@@ -131,13 +131,13 @@ The job queue: every model run over a set of photos, queued, running or finished
 | `scope_label` | TEXT | That scope as shown. | – |
 | `source` | TEXT | The pixels it reads: previews or originals. | – |
 | `state` | TEXT | queued, running, paused, interrupted, failed, done or cancelled; awaiting or awaiting_held while its model is still to download. | – |
-| `cursor` | INTEGER | The position of the last photo it committed. | – |
+| `cursor` | INTEGER | The position of the last photo it committed; empty while photos are left out. | – |
 | `batch` | INTEGER | How many photos it takes at a time. | – |
-| `total` | INTEGER | How many photos it had left to do when queued. | – |
-| `done` | INTEGER | How many it did. | – |
-| `skipped` | INTEGER | How many it skipped. | – |
-| `failed` | INTEGER | How many failed. | – |
-| `flagged` | INTEGER | How many it flagged. | – |
+| `total` | INTEGER | How many photos it had left to do when queued; empty while photos are left out. | – |
+| `done` | INTEGER | How many it did; empty while photos are left out. | – |
+| `skipped` | INTEGER | How many it skipped; empty while photos are left out. | – |
+| `failed` | INTEGER | How many failed; empty while photos are left out. | – |
+| `flagged` | INTEGER | How many it flagged; empty while photos are left out. | – |
 | `seconds` | REAL | Time spent running. | s |
 | `runtime` | TEXT | What its last stretch ran on: the versions of the packages that can change an answer. A resume refuses when one of them has changed. | – |
 | `weights` | TEXT | The model file it started with (size and date), kept as a record. | – |
@@ -309,10 +309,10 @@ How each score model's active version is spread over the library, as measure_sta
 | `version_id` | INTEGER | The model version that produced this row (ai_version.id). |
 | `low` | REAL | The lowest value. |
 | `high` | REAL | The highest value. |
-| `n` | INTEGER | How many photos have a value. |
+| `n` | INTEGER | How many photos have a value; empty while photos are left out. |
 | `p10` | REAL | The threshold for the bottom tenth, stepping over ties. |
 | `p90` | REAL | The threshold for the top tenth, stepping over ties. |
-| `histogram` | TEXT | 24 comma-separated bucket counts from low to high. |
+| `histogram` | TEXT | 24 comma-separated bucket counts from low to high; empty while photos are left out. |
 
 ## The ai_media_info table
 
@@ -435,6 +435,30 @@ The names you give people in Settings ▸ People, shown everywhere in place of A
 | `name` | TEXT | The name you gave them, shown in place of Apple Photos'. |
 | `updated_at` | TEXT | When the row last changed, as UTC text. |
 
+## The ai_photo_read table
+
+The edit of each photo that the hash, the embeddings and Sensitive Photos last read: an edit in Apple Photos since then reads the photo again.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `reader` | TEXT | Which reader: hash, an embedding size, sensitive or matches. |
+| `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
+| `adjusted_at` | TEXT | The photo's edit time in Apple Photos when the reader read it. |
+
+## The ai_photos_album_edit table
+
+Renames and moves on their way to Apple Photos; the next update settles any a stopped write left here.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `album_id` | INTEGER | The album or folder here (ai_album.id). |
+| `kind` | TEXT | rename or move. |
+| `run_id` | INTEGER | The write that sent it (ai_photos_write_run.id). |
+| `album_uuid` | TEXT | The album in Apple Photos it was sent to (album.uuid). |
+| `sent` | TEXT | The name sent, or the folder here it was moved into (ai_album.id); empty for the top level. |
+| `was` | TEXT | What Apple Photos had then, in the same form. |
+| `at` | TEXT | When it was sent. |
+
 ## The ai_photos_album_send table
 
 Album changes on their way to Apple Photos; the next write settles any a stopped one left here.
@@ -466,7 +490,7 @@ Changes waiting to be written to Apple Photos: one row per photo, kind and keywo
 | `staged_at` | TEXT | When it was staged, as UTC text. |
 | `route` | TEXT | photos or album for this change alone; empty to follow its kind's choice in Write Changes. |
 | `dismissed_at` | TEXT | When an update found it taken out of its album in Apple Photos, as UTC text. |
-| `sent` | TEXT | While a write is under way: the value sent to Apple Photos and not recorded yet, JSON-quoted; empty otherwise. |
+| `sent` | TEXT | The value on its way to Apple Photos and not recorded yet, JSON-quoted; for a rotation, the mark its edit carries there, kept with the line; else empty. |
 
 ## The ai_photos_parked table
 
@@ -525,7 +549,7 @@ Every change Write Changes sent to Photos: what it set, how, and whether it work
 | Column | Type | Meaning |
 |---|---|---|
 | `id` | INTEGER | The write's number. |
-| `run_id` | INTEGER | The run it belongs to (ai_photos_write_run.id). |
+| `run_id` | INTEGER | The run it belongs to (ai_photos_write_run.id); 0 for a rotation from a data copy that may already be in Apple Photos. |
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
 | `album_id` | INTEGER | The album, for an album change (ai_album.id). |
 | `kind` | TEXT | What it set: a kind of ai_photos_change, album_add or album_remove. |
@@ -536,6 +560,7 @@ Every change Write Changes sent to Photos: what it set, how, and whether it work
 | `result` | TEXT | done, failed, or skipped when Apple Photos already had the value. |
 | `error` | TEXT | Why it failed. |
 | `at` | TEXT | When it was written, as UTC text. |
+| `before_altitude` | REAL | For a changed place, the altitude of the place before, in meters; empty when it had none. |
 
 ## The ai_photos_write_run table
 

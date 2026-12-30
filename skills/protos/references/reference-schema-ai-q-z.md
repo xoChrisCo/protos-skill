@@ -96,9 +96,9 @@ Each time a version was trained or run over photos.
 | `version_id` | INTEGER | The model version that produced this row (ai_version.id). | – |
 | `kind` | TEXT | train, score, embed or label. | – |
 | `status` | TEXT | running, paused, done, failed, interrupted or cancelled. | – |
-| `total` | INTEGER | How many photos it had to do. | – |
-| `done` | INTEGER | How many it did. | – |
-| `failed` | INTEGER | How many failed. | – |
+| `total` | INTEGER | How many photos it had to do; empty while photos are left out. | – |
+| `done` | INTEGER | How many it did; empty while photos are left out. | – |
+| `failed` | INTEGER | How many failed; empty while photos are left out. | – |
 | `started_at` | TEXT | When it started, as UTC text. | – |
 | `finished_at` | TEXT | When it finished, as UTC text. | – |
 | `seconds` | REAL | How long it ran. | s |
@@ -281,10 +281,10 @@ The runs in the Library sidebar's AI Albums section, one row each, with the name
 | `position` | REAL | Its place in the section, newest highest. |
 | `low` | REAL | The lowest value. |
 | `high` | REAL | The highest value. |
-| `n` | INTEGER | How many photos have a value. |
+| `n` | INTEGER | How many photos have a value; empty while photos are left out. |
 | `p10` | REAL | The threshold for the bottom tenth, stepping over ties. |
 | `p90` | REAL | The threshold for the top tenth, stepping over ties. |
-| `histogram` | TEXT | 24 comma-separated bucket counts from low to high. |
+| `histogram` | TEXT | 24 comma-separated bucket counts from low to high; empty while photos are left out. |
 | `added_at` | TEXT | When it was added to the sidebar. |
 
 ## The ai_tag_group table
@@ -341,8 +341,8 @@ Every Background Task run: what ran, on what, how long, and how it ended.
 | `state` | TEXT | done, cancelled or failed. | – |
 | `started_at` | TEXT | When it started, as UTC text. | – |
 | `finished_at` | TEXT | When it ended, as UTC text. | – |
-| `done` | REAL | How much it did, in unit. | – |
-| `total` | REAL | How much it had to do, in unit. | – |
+| `done` | REAL | How much it did, in unit; empty while photos are left out. | – |
+| `total` | REAL | How much it had to do, in unit; empty while photos are left out. | – |
 | `unit` | TEXT | What done and total count. | – |
 | `seconds` | REAL | Time spent running, in seconds. | s |
 | `scope` | TEXT | What it ran on, in words. | – |
@@ -351,6 +351,7 @@ Every Background Task run: what ran, on what, how long, and how it ended.
 | `prompt_hash` | TEXT | That prompt's hash. | – |
 | `shipped_hash` | TEXT | The hash of the prompt the app ships, so a run says whether it used it. | – |
 | `error` | TEXT | Why it failed. | – |
+| `locked_row` | TEXT | For an AI run whose photos came from a locked row: that row's id. While the rows are locked, its counts read Locked. | – |
 
 ## The ai_temp_album table
 
@@ -579,11 +580,11 @@ The tables you pasted or brought in, ai_table_<name>, and how their rows found p
 |---|---|---|
 | `name` | TEXT | The table's name: ai_table_<name>. |
 | `title` | TEXT | Its name as you typed it. |
-| `matched_by` | TEXT | How its rows found their photos: uuid or filename. |
-| `key_column` | TEXT | The pasted column that matched. |
+| `matched_by` | TEXT | How its rows found their photos: uuid, filename or none; NULL while photos are left out. |
+| `key_column` | TEXT | The pasted column that matched; NULL while photos are left out. |
 | `source` | TEXT | clipboard, or the file's name. |
 | `rows` | INTEGER | How many rows were pasted. |
-| `matched` | INTEGER | How many rows found a photo. |
+| `matched` | INTEGER | How many rows found a photo; NULL while photos are left out. |
 | `created` | TEXT | When it was made, as UTC text. |
 
 ## The ai_user_tag table

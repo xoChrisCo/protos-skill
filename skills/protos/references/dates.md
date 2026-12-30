@@ -38,7 +38,7 @@ A photo leaves the list when it has a date. To let Protos suggest dates, open on
 
 Four more date clues run in the background and count in Best Guess. They have no row in the sidebar, so you cannot open them.
 
-- **Printed Date** reads dates in the text Photos found in the picture, such as a camera's date stamp, a receipt or a newspaper. It suggests the month of the latest date it finds. It ignores printed dates later than the day the photo was added to Apple Photos, because the photo already existed then.
+- **Printed Date** reads dates in the text Photos found in the picture, such as a camera's date stamp, a receipt or a newspaper. It suggests the month of the latest date it finds. A date such as 03/04/2005 can mean March 4 or April 3, so Protos suggests both months, unless another date in the same picture shows which order it uses. It ignores printed dates later than the day the photo was added to Apple Photos, because the photo already existed then.
 - **Ages and Life Dates** takes the age Protos estimates for each named face and the person's birth date, and gives the span of years in which the photo was taken. It needs birth dates, which you add in **Settings ▸ People**. Several faces in one photo narrow the span.
 - **Era** learns from your own camera photos what each year looked like, and suggests a span of one, three or five years. It only knows the years your camera photos cover. Run **Embed Photos** first. See [Embed and Match](embeddings.md).
 - **Season and Time of Day** never dates a photo alone. It narrows another clue's range using the season the picture shows, for example from a year to the winter months in it. It also needs **Embed Photos** to have run.
@@ -87,7 +87,7 @@ The Life Dates check and the Ages and Life Dates clue need birth and death dates
 
 ### Camera Clock
 
-**Camera Clock** finds a camera, other than a phone, whose clock was off for a whole import (all the photos you brought in together). It matches that camera's photos to phone photos that look nearly the same and were taken within two days. If most pairs agree on one shift of 15 minutes or more, it suggests that shift for every photo of the import. A reason reads like "Nikon Z6's clock ran 45 min behind for 240 photos".
+**Camera Clock** finds a camera, other than a phone, whose clock was off for a whole import (all the photos you brought in together). It matches that camera's photos to phone photos that look nearly the same and were taken within two days. If most pairs agree on one shift of 15 minutes or more, it suggests that shift for every photo of the import. It leaves out a photo whose date no longer matches the date in its file, because someone or something has already changed it. A reason reads like "Nikon Z6's clock ran 45 min behind for 240 photos".
 
 Approving or declining one photo covers the whole import. Approve sets each photo's date to its corrected minute, in one undo step named "Shift Clock for 240 Photos".
 

@@ -203,7 +203,7 @@ Use **Captions** to write a caption for each photo. It shows one photo at a time
 1. Type a caption. If AI Studio has written a caption, it shows as the placeholder, and pressing Tab takes it.
 2. Press Return. Protos saves the caption, and the next photo comes up.
 
-Info's **Caption** field shows the same caption, and you can type it there too. With several photos selected, pressing Return in Info's **Caption** row sets the text on all of them as one undo step, and **Clear Captions** removes their captions. Your caption is used in place of the one from Apple Photos, and search finds it.
+Info's **Caption** field shows the same caption, and you can type it there too. With several photos selected, pressing Return or leaving Info's **Caption** row sets the text on all of them as one undo step (Esc drops what you typed), and **Clear Captions** removes their captions. Your caption is used in place of the one from Apple Photos, and search finds it.
 
 Each caption you save waits to be written to Apple Photos with your other changes. A suggestion you did not take is never sent. See [Write Changes to Apple Photos](write-back.md). Once Protos has written a caption, Apple Photos holds it, and Protos shows a later edit you make in Apple Photos.
 

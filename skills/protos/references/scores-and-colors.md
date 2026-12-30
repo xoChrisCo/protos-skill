@@ -85,7 +85,7 @@ For a ready-made range, open the **⋯** menu by either histogram. The menus off
 | Temperature | **Warmer · +10 or More**, **Cooler · −10 or Less**, **Near Neutral · −5 to +5**, **Full Range** |
 | Tint | **More Magenta · +5 or More**, **Greener · −5 or Less**, **Near Neutral · −3 to +3**, **Full Range** |
 
-The row's Sort menu offers **Furthest from Neutral First** (the default), **Closest to Neutral First**, **Warmest First**, **Coolest First**, **Most Magenta First** and **Greenest First**.
+The row's Sort menu offers **Farthest from Neutral First** (the default), **Closest to Neutral First**, **Warmest First**, **Coolest First**, **Most Magenta First** and **Greenest First**.
 
 Info shows one photo's reading as "White Balance  Temperature +18 · Tint −4". A photo with no near-gray area shows "No neutral area: the scene's own color". Info says "Likely a color cast" only when Temperature is +55 or more, or −55 or less, on a photo that has a near-gray area.
 

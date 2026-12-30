@@ -27,6 +27,12 @@ When a query fails, Protos shows the database's error message. Other commands wh
 
 The grid shows the first 2 000 rows of a result. A column named `thumbnail`, or `thumbnail(p.uuid)`, shows each photo's thumbnail.
 
+## Include hidden photos
+
+A query leaves out photos you hid in Apple Photos or in Protos. To read them too, select **Include Hidden Photos** above the result, or choose **Query ▸ Include Hidden Photos**. Protos may ask for Touch ID or your password, then runs the query again.
+
+It turns off when you quit, and when hidden photos lock again. A result that has them is then covered until you turn it back on.
+
 ## Fix a query that fails with "now called"
 
 Some `ai_*` columns were renamed, for example `a` and `b` in `ai_duplicate_pair` are `photo_uuid_a` and `photo_uuid_b`. Protos updates your saved queries, saved filters and Analytics cards by itself.

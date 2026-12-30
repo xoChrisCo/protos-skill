@@ -149,6 +149,10 @@ Back and Forward move between pages: the four tabs, an Analytics page, an open p
 
 In a text field, ⌘← and ⌘→ move to the start and end of the line, and ⌘[ and ⌘] still go back and forward.
 
+## Wait for photos to load
+
+When the grid takes more than a second to show a new list of photos, it says "Loading photos…". After three seconds, the grid also says why it takes long, for example that the library is still being read. You can click something else while you wait.
+
 ## Read the status bar
 
 The status bar is one slim line under the window's content, the same on every tab. To show or hide it, choose **View ▸ Show Status Bar**. A part with nothing to say is left out, and each part is a button that takes you to more:

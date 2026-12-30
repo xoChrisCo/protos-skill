@@ -114,9 +114,9 @@ Every answer you gave a suggestion or a Tool: what was suggested, how sure it wa
 | Column | Type | Meaning |
 |---|---|---|
 | `id` | INTEGER | The answer's number; it only grows, and the retrain counter reads it. |
-| `domain` | TEXT | What the answer is about: place, date, rotation, camera or person. |
+| `domain` | TEXT | What the answer is about: place, date, rotation, camera or person; person_album for a move into or out of a person's album you left out of Write Changes. |
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
-| `subject` | TEXT | A face's id, for an answer about one face; else empty. |
+| `subject` | TEXT | A face's id, for an answer about one face; for person_album, the person and which way, "<uuid>:in" or ":out"; else empty. |
 | `fix` | TEXT | The suggestion that asked, such as place.suggested. |
 | `verdict` | TEXT | approve, decline, correct, restore or label. |
 | `answer` | TEXT | What you gave, as JSON. |
@@ -266,7 +266,7 @@ Every camera make and model in the library sorted into a kind (phone, DSLR…), 
 | `camera_make` | TEXT | The make as Apple Photos recorded it (photo.camera_make), empty for none. |
 | `camera_model` | TEXT | The model as Apple Photos recorded it. |
 | `kind` | TEXT | The kind of camera, as ai_camera_answer.kind; NULL is Unsorted. |
-| `step` | TEXT | The matcher step that sorted it: corrected, exact, family, android, make or unsorted. |
+| `step` | TEXT | The matcher step that sorted it, from corrected (your own answer) and exact down to make; unsorted if none did. |
 
 ## The ai_camera_kind_correction table
 

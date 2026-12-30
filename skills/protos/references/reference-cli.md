@@ -14,7 +14,7 @@ This page lists every command of the `protos` command-line tool, as the tool's o
 - `-o table` (default, aligned for people), `-o json` (or `--json`), `-o csv`. A table with one column prints one bare value a line, for pipes.
 - `--to PATH` writes the output to a file instead; with no `-o`, a `.json` or `.csv` extension chooses the format.
 - A lone `-` argument is replaced by the lines of standard input: `protos ids | head -20 | protos select -`.
-- Options every command takes: `-o table|json|csv` the output format; --json is -o json; `--to PATH` write the output to a file; `--library PATH` the library to use: a database package or a .photoslibrary; without it, the front window's, else the last one opened; `--color auto|always|never` colour on a terminal (auto), always, or never; NO_COLOR turns it off; `--ascii` [ok]-style tags instead of symbols; `-q, --quiet` errors and the outcome line only; -qq (--silent): nothing but the exit code; `-v, --verbose` a line for each item too; -vv (--debug): internal timings; `--progress auto|always|never` live progress for long runs; --no-progress is never; `-h, --help` help for the command.
+- Options every command takes: `-o table|json|csv` the output format; --json is -o json; `--to PATH` write the output to a file; `--library PATH` the library to use: a database package or a .photoslibrary; without it, the front window's, else the last one opened; `--color auto|always|never` color on a terminal (auto), always, or never; NO_COLOR turns it off; `--ascii` [ok]-style tags instead of symbols; `-q, --quiet` errors and the outcome line only; -qq (--silent): nothing but the exit code; `-v, --verbose` a line for each item too; -vv (--debug): internal timings; `--progress auto|always|never` live progress for long runs; --no-progress is never; `-h, --help` help for the command.
 - Exit status: 0 the command worked; 1 it failed, and the message says why and what to do; 2 the tool did not understand the command or its options; 69 the app could not be reached, or this copy of it cannot do what was asked; 77 a permission of macOS's is missing, or the app waits for an answer on screen; 78 something must be set up first, and the message gives the commands and the place in the app; 130 it was interrupted with Control-C.
 - JSON rows are objects keyed by column, in column order; a record (`status`, `jobs show`) is one object.
 
@@ -226,13 +226,14 @@ protos show "Summer 2024"
 ### `protos sql`
 
 ```sh
-protos sql STATEMENT [--limit N] [--thumbs N]
+protos sql STATEMENT [--limit N] [--thumbs N] [--include-hidden]
 ```
 
 Run one read-only SQL statement on the front window's library database, as Data Studio does, and print every row. A second statement, a PRAGMA or one that writes is refused. On a terminal, when the first column holds photo uuids, each row starts with a small color thumbnail of its photo.
 
 - `--limit N, -n N`: stop after N rows
 - `--thumbs N`: thumbnails N lines tall in front of the rows, when the first column holds photo uuids; 0 for none. Never in JSON, CSV or a file
+- `--include-hidden`: read photos hidden in Apple Photos or in Protos too; refused while rows are locked
 
 Prints rows. Reads only.
 
@@ -246,7 +247,7 @@ protos sql "SELECT uuid, aesthetics FROM photo ORDER BY aesthetics DESC LIMIT 5"
 protos query [--where SQL] [OPTIONS]
 ```
 
-The photos that match, from the whole library (never the window's Global Filter): export's selection, osxphotos' query flags and sidebar rows, printed as rows or counted.
+The photos that match, from the whole library (within the Global Filter): export's selection, osxphotos' query flags and sidebar rows, printed as rows or counted.
 
 - `--where SQL`: Only photos where this SQLite condition on photo_view holds: "year = '2024' AND rating >= 4".
 - `--album NAME`: In this Photos album: one at the top by its name, one in folders by its path, Folder/Album (albums lists the paths). Repeat with commas: "Trip,Family".
@@ -339,7 +340,7 @@ protos ids | head -3 | protos ascii -
 protos analytics [PAGE [CARD]] [--person P | --camera C | --lens L] | explore CARD
 ```
 
-The Analytics tab as data, over the whole library: with no page, the pages; with a page, its cards; with a card, the rows it shows. Person, Camera and Lens are about one subject: with no --person, --camera or --lens they list the choices. explore CARD gives a card's Explore rows. -o json on a page gives every card whole, as File ▸ Export ▸ Export Page Data… writes it.
+The Analytics tab as data, over the whole library (within the Global Filter): with no page, the pages; with a page, its cards; with a card, the rows it shows. Person, Camera and Lens are about one subject: with no --person, --camera or --lens they list the choices. explore CARD gives a card's Explore rows. -o json on a page gives every card whole, as File ▸ Export ▸ Export Page Data… writes it.
 
 - `--window`: over the photos the front window's Filter Bar shows, as the tab does
 - `--person P`: the person the Person page is about: Photos uuid or name
@@ -374,7 +375,7 @@ protos info --selected
 protos dump [--limit N]
 ```
 
-Every photo the whole library shows, one row each, with photo_view's columns: the names export --where and sql read (`protos help export sql-naming`).
+Every photo the library shows (within the Global Filter), one row each, with photo_view's columns: the names export --where and sql read (`protos help export sql-naming`).
 
 - `--limit N, -n N`: stop after N photos
 
@@ -406,7 +407,7 @@ protos rows --section quality
 protos problems [KEY] [OPTIONS]
 ```
 
-Data Quality's problems, with how many photos in the whole library have each. With a problem's key, those photos, as query prints them, with query's options.
+Data Quality's problems, with how many photos have each (within the Global Filter). With a problem's key, those photos, as query prints them, with query's options.
 
 - `--where SQL`: Only photos where this SQLite condition on photo_view holds: "year = '2024' AND rating >= 4".
 - `--album NAME`: In this Photos album: one at the top by its name, one in folders by its path, Folder/Album (albums lists the paths). Repeat with commas: "Trip,Family".
@@ -479,7 +480,7 @@ protos problems
 protos fixes [PROBLEM]
 ```
 
-Data Quality's fixes, with how many each has left to review in the whole library at its default Confidence range, as their rows count them. With a fix's id, what it would change, surest first: photos, a face fix's faces, or Camera Clock's runs.
+Data Quality's fixes, with how many each has left to review (within the Global Filter) at its default Confidence range, as their rows count them. With a fix's id, what it would change, surest first: photos, a face fix's faces, or Camera Clock's runs.
 
 - `--whole-range`: A fix's photos at every confidence, not only inside its default Confidence range.
 - `--limit N, -n N`: Stop after N photos.
@@ -522,7 +523,7 @@ protos answer camera.none --approve --dry-run
 protos albums
 ```
 
-Every album: Apple Photos' and your own in Protos, with how many of the whole library's photos each holds (never the window's Global Filter) and its folder.
+Every album: Apple Photos' and your own in Protos, with how many of the library's photos each holds (within the Global Filter) and its folder.
 
 Prints rows. Reads only.
 
@@ -536,7 +537,7 @@ protos albums -o csv
 protos keywords
 ```
 
-Every keyword, with how many photos in the whole library have it.
+Every keyword, with how many photos have it (within the Global Filter).
 
 Prints rows. Reads only.
 
@@ -550,7 +551,7 @@ protos keywords | head
 protos labels
 ```
 
-The scene labels Apple Photos gave the photos (beach, dog, sunset), with how many photos in the whole library have each.
+The scene labels Apple Photos gave the photos (beach, dog, sunset), with how many photos have each (within the Global Filter).
 
 Prints rows. Reads only.
 
@@ -592,7 +593,7 @@ protos people -o json
 protos places
 ```
 
-Every place the photos were taken: countries, states, cities, areas and landmarks, with how many photos each, in the whole library.
+Every place the photos were taken: countries, states, cities, areas and landmarks, with how many photos each (within the Global Filter).
 
 Prints rows. Reads only.
 
@@ -637,7 +638,7 @@ Stage changes to the chosen photos for Apple Photos: title, description, keyword
 - `--clear-favorite`: Make each photo not a favorite.
 - `--set-location LAT,LON`: Put each photo at this point, as Assign Location on Map does.
 - `--set-date DATE`: Give each photo this date: YYYY-MM-DD, or "YYYY-MM-DD HH:MM", as Assign Date does.
-- `--shift-date SPAN`: Move each photo's date by a signed span: +2h, -30m, +1d, +2w, -1y in calendar units, to the minute; a photo with no time keeps its date.
+- `--shift-date SPAN`: Move each photo's date by a signed span: +2h, -30m, +1d, +2w, -1y in calendar units, seconds kept; a photo with no time keeps its date.
 - `--add-to-album NAME`: Also add the photos to this album of yours in Protos (it must exist).
 - `--dry-run`: Stage nothing: print each change and how many photos it would touch.
 - `--row KEY`: Only photos in this sidebar row (`protos rows` lists the keys); commas for all of several.
@@ -742,7 +743,7 @@ Export the photos themselves into DIR, as they look now (edits included) as Appl
 - `--only-photos`: Only photos, no videos.
 - `--only-movies`: Only videos.
 - `--uuid IDS`: Only these photos, by id, separated by commas.
-- `--row KEY`: In this sidebar row, by key (`protos rows` lists them); stored as the key, so a repeat reads the row as it is then.
+- `--row KEY`: In this sidebar row, by key (`protos rows` lists them; commas for all of several). Stored as the key, so a repeat reads the row as it is then.
 - `--include-hidden`: Hidden photos too.
 - `--limit N`: At most N photos, the earliest first (closest first with --like).
 - `--like TEXT`: Closest in meaning to these words, closest first, as search by meaning finds them (Embed Photos indexes them).
@@ -770,7 +771,7 @@ Export the photos themselves into DIR, as they look now (edits included) as Appl
 - `--keyword-template SQL`: The same as --keyword-sql, for scripts written for osxphotos.
 - `--person-keyword`: Add each named person as a keyword.
 - `--album-keyword`: Add each Photos album it is in as a keyword.
-- `--embed-metadata`: Also write the metadata into the exported copies: ImageIO for JPEG, HEIC and TIFF; exiftool, when installed, for RAW and video. The originals in Photos are never touched.
+- `--embed-metadata`: Also write the metadata into the exported copies: exiftool, when installed, for every kind, dates and places included; without it, ImageIO writes the words into JPEG, HEIC, TIFF and PNG. The originals in Photos are never touched.
 - `--exiftool`: The same as --embed-metadata, for scripts written for osxphotos.
 - `--touch-file`: Set each file's dates to when the photo was taken.
 - `--add-sidecars`: Write the sidecars that photos exported before lack, as --sidecar asks, without exporting them again.
@@ -785,7 +786,7 @@ Export the photos themselves into DIR, as they look now (edits included) as Appl
 - `--ignore-stored`: Use the options given once, leaving the export record as it is (and unread).
 - `--no-record`: Keep no export record: a one-off export.
 - `--relayout`: When the folder or name SQL changed, move the files already exported to the new layout instead of exporting them again.
-- `--prune`: Remove the files this export record wrote for photos no longer chosen or no longer in the library. Never other files.
+- `--prune`: Remove the files this export record wrote for photos no longer chosen or no longer in the library. A hidden photo's files stay. Never other files.
 - `--force-library`: Export into a folder whose record is from another library.
 - `--report FILE`: Write a report of every photo, exported, unchanged or skipped and why: .csv or .json.
 - `--retry N`: Try an iCloud download this many times more before skipping it.
@@ -836,7 +837,7 @@ protos export-data --embeddings sceneprint --to ~/Desktop/scenes.npy
 protos compare [A] B [--only-a | --only-b | --changed | --same] [--fields F,…] [--limit N]
 ```
 
-Compare two libraries' databases, read-only: how many photos each has, which are in only one, and which differ in title, caption, favorite, hidden, date, place, keywords, albums or people. A and B are library files (name.protos) or their library.db; with B alone, A is the front window's library. Photos match by their original file's hash, else by file name and date.
+Compare two libraries' databases, read-only: how many photos each has, which are in only one, and which differ in title, caption, favorite, hidden, date, place, keywords, albums or people. A and B are library files (name.protos) or their library.db; with B alone, A is the front window's library. Photos match by their original file's hash, else by file name and date. While hidden photos are locked in Protos, photos hidden in either are left out.
 
 - `--only-a`: the photos only A has
 - `--only-b`: the photos only B has
@@ -889,12 +890,13 @@ protos queries
 ### `protos queries run`
 
 ```sh
-protos queries run NAME|ID [--limit N]
+protos queries run NAME|ID [--limit N] [--include-hidden]
 ```
 
 Run a saved query on the front window's library, read-only, as `sql` runs a statement, and print every row. NAME may be the start of one name; when it fits several, the tool lists their ids.
 
 - `--limit N, -n N`: stop after N rows
+- `--include-hidden`: read photos hidden in Apple Photos or in Protos too; refused while rows are locked
 
 Prints rows. Reads only.
 
@@ -1009,7 +1011,7 @@ Open the Run dialog for a recipe (its key, from "recipes") in the front window, 
 Prints the run's id, with --now. Changes what Protos stores.
 
 ```sh
-protos jobs start describe --now
+protos jobs start default.funny --now
 ```
 
 ### `protos jobs pause`

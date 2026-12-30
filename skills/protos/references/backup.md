@@ -50,6 +50,8 @@ In a new or reopened library, Apple Photos gives each photo a new ID. The import
 
 An import brings your answers and what they refer to: ratings, tags, captions, dates, locations, face names, album membership, model results, and the places, albums, tag groups and people behind them. It does not bring Protos's own working data, such as jobs and logs. Settings come only as items in the **Items** section.
 
+An import from another library leaves out its People albums, person albums and To Do albums, because Protos keeps its own.
+
 An import either finishes completely or changes nothing. If you cancel or an error happens, your library stays as it was. Other tasks wait until the import ends.
 
 ### Import the data

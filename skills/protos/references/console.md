@@ -25,9 +25,13 @@ The toolbar has these controls:
 | **Search Console** | Matches a message or a source. |
 | **Pause** | Stops new lines from scrolling in. The log keeps recording, and **Resume** shows the lines that arrived. |
 
+## See what to do about an error
+
+Select one error or warning. A strip under the lines says what to do, with a button such as **Try Again** or **Show in Models**. When there is no known fix, **Create Diagnostic Report…** opens a report for support. You can read all of it before you save or email it.
+
 ## Save or clear the log
 
-**Save Log…** or **File ▸ Export Log…** (⇧⌘E) saves the shown lines as a text file. **Clear** empties the Console window; the lines stay in the saved log.
+**Export Log…** in the toolbar or the File menu (⇧⌘E) saves the shown lines as a text file, with your home folder written as ~. **Clear** empties the Console window; the lines stay in the saved log.
 
 ## Choose the level the Console opens with
 

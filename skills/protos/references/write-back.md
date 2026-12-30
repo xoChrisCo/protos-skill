@@ -25,7 +25,7 @@ These changes wait to be written without a separate command:
 - Adding photos to an album from Apple Photos, or removing them. The album shows a pencil mark until you write the change.
 - An album of the photos on a page, such as the funniest ones, with **File ▸ New Album in Apple Photos…**. Hidden photos never go in, and sensitive photos and identity documents stay out unless you select **Include N sensitive photos** in the sheet.
 - An album of your own, with **File ▸ Add Album to Apple Photos…**. Hidden photos stay behind; for sensitive ones, see [Sensitive photos in albums](#sensitive-photos-in-albums).
-- A title or caption, when you save it. Info shows the value Apple Photos will get. If Info offers a suggested title, press Tab in the empty Title field to take it.
+- A title or caption, when you save it. Info shows the value Apple Photos will get. If Info offers a suggested title, click the empty Title field and press Tab to take it.
 - A rotation, as you make it with **Image ▸ Rotate Left**, **Rotate Right**, **Rotate 180°** or in [Rotated](rotated.md).
 
 ## <a id="see-the-changes-to-write"></a>See the changes that wait to be written
@@ -38,7 +38,7 @@ An up-arrow marks a photo whose change waits to be written: white on its tile, p
 
 Info lists one photo's changes under the camera details, in **Waiting for Write Changes**. Each line shows the value Apple Photos holds now and the value it gets, as the review shows them. Click a line to scroll to that field further down Info. Each field whose change waits has a pink background and a pink up-arrow; point at the arrow to see the value it had. **Review Changes…** at the end of the list opens the review. Click the section's heading to close it; it stays closed for every photo until you open it again.
 
-The status bar reads "N changes to write on N photos" while changes wait to be written. The changes are the number **Write Changes** sends, the same number the File menu, the command palette and the Photos Sync window show. The photos are those on the **Changes to Write** row, which leaves out photos hidden by the Global Filter or hidden in Apple Photos. A photo can hold several changes, and an album's own change has no photo, so the photos can be fewer. In the Sample Library you can make changes to see how this works, but they can't be written: the Sample isn't in Apple Photos, so the count reads "N changes (the Sample can't write to Apple Photos)" and Write Changes stays dimmed. To see only those photos, click it, or select **Changes to Write** under **Library ▸ Utilities**. That row shows in the sidebar while changes wait.
+The status bar reads "N changes to write on N photos" while changes wait to be written. The changes are the number **Write Changes** sends, the same number the File menu, the command palette and the Photos Sync window show. The photos are those on the **Changes to Write** row, which leaves out photos hidden by the Global Filter or hidden in Apple Photos. A photo can hold several changes, and an album's own change has no photo, so the photos can be fewer. In the Sample Library you can make changes to see how this works, but they can't be written: the Sample isn't in Apple Photos, so the count reads "N changes (the Sample can't write to Apple Photos)" and Write Changes stays dimmed. To see only those photos, click it, or select **Changes to Write** under **Library ▸ Utilities**. That row shows in the sidebar while changes wait. With a Global Filter on, "N outside the Global Filter" beside the count is the number of photos whose changes stay in Protos until the filter lets them in; click it to open the filter.
 
 To discard the changes, select the photos and choose **Image ▸ Discard Changes to Write**. Discarding a rotation that waits to be written also returns the photo in Protos to how it looked before.
 
@@ -62,7 +62,7 @@ The review sheet has these parts:
 | Top of the sheet | The title, a **System Photo Library** badge once Protos has checked the library, and how many photos it holds. The count includes hidden photos, every photo of a burst and photos in shared albums; Apple Photos keeps a few to itself, so it can be a little under the count Apple Photos shows. **Open in Photos** opens the library so you can check it first. |
 | **All**, **Group By**, **Show** and **Search Changes** | **All** selects or deselects every change. The other three narrow the list. |
 | A row for each kind of change | A checkbox, the kind, how many of its changes are selected, the photos where that number differs, and one example under **Now** and **After**. Rotations, hiding and deletions also have a pop-up that sets how they are written; see [Write or collect](#write-or-collect). Hiding and deleting have a warning mark. |
-| The changes under a kind | Click a kind's arrow to see its changes, at most 200 a kind; a kind with more ends with a row that says how many show. Grouped another way, or under **Show** or a search, one line over the list says each kind lists its first 200. Each change has a checkbox, a thumbnail, **Now**, **After** and a status. With many changes the kinds start closed, and each kind stays open or closed as you last left it. |
+| The changes under a kind | Click a kind's arrow to see its changes, at most 200 a kind; a kind with more ends with a row that says how many show. Grouped another way, or under **Show** or a search, one line over the list reads "Each kind lists its first 200 changes · search to find one". **Search Changes** also finds changes past the first 200. Each change has a checkbox, a thumbnail, **Now**, **After** and a status. With many changes the kinds start closed, and each kind stays open or closed as you last left it. |
 | **Collected in Albums** | The albums an earlier write filled, one row each, when there are any. |
 | **Include N sensitive photos** | Shows only while sensitive photos wait to go into albums; see [Sensitive photos in albums](#sensitive-photos-in-albums). |
 | Warning line | What Apple Photos cannot undo. **Details** lists what the selected changes do, and the questions Apple Photos will ask. |
@@ -95,6 +95,18 @@ Rotations, hiding and deletions each have a pop-up in their row in the review. I
 Choose **Collect in an Album** to look the photos over in Apple Photos before anything happens to them. To undo a collect, remove the photos from the album or delete the album. Albums filled by an earlier write are listed under **Collected in Albums**; select one to write its photos' changes with the next write.
 
 Nothing reaches Apple Photos, not even an album, until you click **Write**.
+
+## Delete a photo that belongs to a burst
+
+When you delete the key photo of a [burst](browsing.md#bursts), Apple Photos also moves the burst's frames that you did not pick to Recently Deleted. The review counts them, for example "1 photo and 3 more of its burst".
+
+If one of those frames has an album, a favorite, a rating or something else of yours, **Image ▸ Move N Photos to Recently Deleted** asks before it does anything. To delete those frames too, click **Move to Recently Deleted** in the alert.
+
+Some of these deletions have to be made another way:
+
+- A frame you picked stays in its burst when you delete it, so Protos removes its mark for deletion. To delete it, delete the burst in Apple Photos.
+- If a hidden frame could be deleted too, or Protos can't tell which frames would be, the deletion waits. Delete the burst in Apple Photos.
+- If the review says other photos of the burst would go too, use **Image ▸ Move N Photos to Recently Deleted** on the photo.
 
 ## What happens after a write
 
@@ -129,6 +141,6 @@ Apple Photos doesn't let other apps change photos in shared albums. A change to 
 
 ### What a rotation does to the photo
 
-Protos writes a rotation as an edit in Apple Photos, so **Revert to Original** in Apple Photos brings the original back. Rotating saves the picture again as a new full-size file, and the photo loses its HDR information and its depth data, such as Portrait mode's. A Live Photo turns its picture and its video together. A video's rotation is written by putting the video in a Videos to Rotate album in the Protos folder; rotate it there in Apple Photos. See [Albums that stand in for what Apple Photos cannot take](write-back-reference.md#albums-that-stand-in-for-what-photos-cannot-take).
+Protos writes a rotation as an edit in Apple Photos, so **Revert to Original** in Apple Photos brings the original back. Rotating saves the picture again as a new full-size file. An HDR photo keeps its HDR, unless an earlier edit already removed it. Rotating it in Apple Photos would not bring that HDR back either; **Revert to Original** does. A rotated photo loses its depth data, such as Portrait mode's. A Live Photo turns its picture and its video together. If a Live Photo would lose its HDR, Protos does not rotate it: it puts the photo in an album such as **Photos to Rotate Left** in the Protos folder, and the result says how many. Rotate it there in Apple Photos. A video's rotation is written by putting the video in a Videos to Rotate album in the Protos folder; rotate it there in Apple Photos. See [Albums that stand in for what Apple Photos cannot take](write-back-reference.md#albums-that-stand-in-for-what-photos-cannot-take).
 
 See [Privacy](privacy.md) for what Protos reads from your library and when.

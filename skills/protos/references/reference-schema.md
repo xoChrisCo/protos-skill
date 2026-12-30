@@ -19,7 +19,7 @@ The `ai_*` tables are split over 4 pages by the letter after `ai_`.
 
 - [Tables a to c](reference-schema-ai-a-c.md): 26 tables, from `ai_activity_user` to `ai_compare_run`.
 - [Tables d to f](reference-schema-ai-d-f.md): 42 tables, from `ai_data_version` to `ai_fingerprint`.
-- [Tables g to p](reference-schema-ai-g-p.md): 45 tables, from `ai_gem` to `ai_prompt`.
+- [Tables g to p](reference-schema-ai-g-p.md): 47 tables, from `ai_gem` to `ai_prompt`.
 - [Tables q to z](reference-schema-ai-q-z.md): 49 tables, from `ai_rating` to `ai_white_balance`.
 
 ## Apple's coded columns and the value_code table
@@ -202,10 +202,10 @@ How each of Apple's measures is spread over the library, worked out when Protos 
 | `measure` | TEXT | The measure: a photo column name. |
 | `low` | REAL | The lowest value. |
 | `high` | REAL | The highest value. |
-| `n` | INTEGER | How many photos have a value. |
+| `n` | INTEGER | How many photos have a value; empty while photos are left out. |
 | `p10` | REAL | The threshold for the bottom tenth, stepping over ties. |
 | `p90` | REAL | The threshold for the top tenth, stepping over ties. |
-| `histogram` | TEXT | 24 comma-separated bucket counts from low to high. |
+| `histogram` | TEXT | 24 comma-separated bucket counts from low to high; empty while photos are left out. |
 
 ## The meta table
 
@@ -461,9 +461,9 @@ One row per photo with friendly columns: the view the command-line tool's --wher
 | `duration` | – | A video's length in seconds. |
 | `edited` | – | 1 when edited in Photos. |
 | `edited_at` | – | When it was last edited in Photos, UTC, or NULL. |
-| `aesthetics` | REAL | Apple's aesthetic score, 0 to 1. |
-| `curation` | REAL | Apple's curation score, 0 to 1. |
-| `iconic` | REAL | Apple's iconic score, 0 to 1. |
+| `aesthetics` | REAL | Apple's aesthetic score, 0 to 100. |
+| `curation` | REAL | Apple's curation score, 0 to 100. |
+| `iconic` | REAL | Apple's iconic score, 0 to 100; −1 or −2 when it gave none. |
 | `in_library` | – | 1 for a photo the library shows: not trashed, hidden or only in an iCloud link. |
 | `live` | – | 1 for a Live Photo. |
 | `portrait` | – | 1 for a Portrait-mode photo. |

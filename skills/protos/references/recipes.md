@@ -93,7 +93,7 @@ Choosing **Run** on the Rotation Check recipe opens its own sheet, **Run Rotatio
 
 ## The Recipes table
 
-To see a table of recipes, click **Recipes** or one section. To sort the table, click a column heading. The columns that matter most are **Recipe**, **Read**, **Time** and **State**.
+To see a table of recipes, click **Recipes** or one section. The page reads "Reading your recipes…" until the whole list is there. To sort the table, click a column heading. The columns that matter most are **Recipe**, **Read**, **Time** and **State**.
 
 The table starts with six columns: **Recipe**, **Section**, **Read**, **Time**, **AI Album** and **State**. To show or hide the others, Control-click a column heading, or choose **View ▸ Columns**. **Recipe** always shows.
 

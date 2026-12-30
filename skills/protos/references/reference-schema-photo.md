@@ -74,8 +74,8 @@ One row per asset in Apple Photos, trashed, hidden and cloud-shared ones include
 | `file_size` | – | The original file's size in bytes; NULL when unknown. | bytes |
 | `cloud_guid` | – | Apple Photos' iCloud identifier for the photo; it stays the same in another library where the uuid does not. | – |
 | `original_hash` | – | Apple Photos' stable hash of the original file; exact copies share it. | – |
-| `tz_offset` | – | Seconds east of UTC where it was taken. | s |
-| `tz_name` | – | The time zone where it was taken, such as Europe/Oslo or GMT+0200. | – |
+| `tz_offset` | – | Seconds east of UTC where it was taken, on its date; this Mac's when Apple Photos knows no time zone for it. | s |
+| `tz_name` | – | The time zone where it was taken, such as Europe/Oslo or GMT+0200; empty when Apple Photos knows none. | – |
 | `location_accuracy` | – | Horizontal GPS accuracy in meters, where one was recorded. | m |
 | `white_balance` | – | EXIF white balance: 0 auto, 1 manual. A few carry EXIF light-source codes (2, 3, 9, 10, 11). Never Kelvin. | – |
 | `altitude` | – | Meters above sea level, where recorded. | m |

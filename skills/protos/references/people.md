@@ -85,9 +85,9 @@ Apple Photos has no way to take face names from another app, so Protos cannot wr
 
 A person album holds the photos where the person is named in Apple Photos, or named or approved in Protos. A face with only a suggested name is not included. A face you declined for the person, or marked Stranger or Not a Face, leaves its photo out.
 
-1. Name or approve the faces in Protos.
+1. Name or approve the faces in Protos. The first one starts an album for everyone named in Apple Photos too, and a notice says how many photos wait. **Edit ▸ Undo** takes them all back.
 2. Choose **File ▸ Write Changes to Apple Photos…**.
-3. Check the People group in the review. It shows the albums each photo goes into.
+3. Check the **Person Albums** group in the review. It shows the albums each photo goes into, for example In “Anna”.
 4. Click **Write**. Apple Photos then has one album per person.
 
 In **Settings ▸ People**, the **Albums in Apple Photos** switch turns person albums off, and the **Album** column keeps or drops one person. If you delete a person's album in Apple Photos, Protos turns that person's album off and does not make it again. If you delete the whole People folder in Apple Photos, the **Albums in Apple Photos** switch turns off. If you delete a person album, its photos stay in your library. Protos never touches your own albums.

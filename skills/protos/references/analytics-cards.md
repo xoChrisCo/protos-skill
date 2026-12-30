@@ -162,7 +162,7 @@ Content shows what is in your photos: the scene labels Apple Photos gives them a
 | Words through the Years | The words of each year, larger for more photos. Step or play through the years. |
 | Text in Photos | Photos with text Apple Photos read, per year. |
 | Top OCR Words | Words found in the text of two or more of these photos, three letters or longer, with names left out. |
-| What Your Library Answers To | How many photos are likely to show each word, judged from their embeddings, such as the activities your AI Albums found. |
+| What Your Library Answers To | How many photos are likely to show each word, judged by how they look, such as the activities your AI Albums found. |
 
 A chosen label's page has these cards, in the sections **When**, **Where**, **How Good** and **Who and Gear**:
 
@@ -187,12 +187,12 @@ While **Measure Colors** runs, each card fills in as the task goes and says "Bas
 
 The Color cards follow the filter. The figures at the top give the share of photos with measured colors, their average colorfulness, and the most colorful and the grayest years. To open a year's photos, click the year. Under the figures, **Most Colorful** shows the most vivid photos, one from each burst or set of similar shots.
 
-### Typical, Standout and Without Beige
+### <a id="typical-standout-and-without-beige"></a>Typical, Standout and Exclude
 
 While the Color page shows, the Filter Bar has two more controls:
 
 - **Typical** and **Standout** decide which color stands for a day, a month or a photo on Your Life in Color, Year Rings and Color Wheel. **Standout**, the default, picks the color that sets it apart from the rest of your photos, so a beach day shows turquoise and a forest walk green. **Typical** picks the largest strong color, which is often skin, wood or warm indoor light.
-- **Without Beige** passes over the beige in each photo to its next color. A photo with only beige then shows no color.
+- **Exclude** leaves out the colors you pick, and each day, month or photo shows its next color. A photo with only excluded colors shows none. On the Color Wheel in **Typical**, which shows each photo's average color, such photos are left out. **Beige & Brown** is skin, wood and warm indoor light, which lead most days.
 
 ### Color cards
 
@@ -325,7 +325,7 @@ Data Quality shows how much of the library passes each Data Quality check, and w
 
 | Card | What it shows |
 |---|---|
-| Progress by Tool | How much of the whole library each Tool has settled, one row per Tool in the sidebar's order. Not Applicable counts as settled. Click a row to open its Tool. |
+| Progress by Tool | How much each Tool has settled, one row per Tool in the sidebar's order. Not Applicable counts as settled. Click a row to open its Tool. |
 | Enrich Your Library | The recipes and enrichments not run yet, or run on part of the library, each with what it unlocks, how long the rest would take and a button that runs it. |
 | Missing Dates | Photos with a missing or doubtful date, by the year they were added. |
 | Missing Locations | Photos without a location, by the year they were taken. |

@@ -21,7 +21,7 @@ On the first launch, Protos shows a window called **Choose a Photos Library**. I
 
 1. Select the library you want. A library on an external drive works if the drive is connected.
 2. Optional: if your library is not listed, click **Other Library…** and choose a `.photoslibrary` file.
-3. Protos opens the last library you used. To see this window each time you open Protos instead, select **Ask which library to open each time**.
+3. Optional: to see this window each time you open Protos, select **Ask which library to open each time**. Otherwise Protos opens the last library you used.
 4. Click **Choose Library**. Protos makes a database for the library and starts importing its metadata.
 
 Protos imports nothing until you click **Choose Library**. It works on its own copy and changes nothing in Apple Photos until you write changes back with **File ▸ Write Changes to Apple Photos…**. See [Write Changes to Apple Photos](write-back.md).
