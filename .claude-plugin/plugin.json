@@ -1,5 +1,6 @@
 {
   "name": "protos",
+  "version": "1.0.0",
   "description": "The help for Protos, the Mac app for Apple Photos libraries, as a skill: how-to answers, SQL, filter conditions and protos commands.",
   "author": {
     "name": "Protos",
