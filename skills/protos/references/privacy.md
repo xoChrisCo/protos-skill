@@ -48,12 +48,14 @@ A model server is the one case where photos leave Protos. Model servers run on y
 
 | Use | Service | When | What it receives |
 |---|---|---|---|
-| Model downloads | Hugging Face | Only when you run the task | Which file to fetch |
+| Model sizes | Hugging Face | Each time Protos opens | The names of the models Protos offers |
+| The **Search by Meaning** model, about 750 MB | Hugging Face | When you click **Start Using Protos** on the first screen, unless you untick it there | Which files to fetch |
+| Other model downloads | Hugging Face | When you start a download, or a task that needs the model | Which files to fetch |
 | Originals kept in iCloud | Apple, through Apple Photos | When you open a photo whose original is only in iCloud, and Protos asks Apple Photos to download it | Nothing from Protos |
 | Originals for enrichments | Apple, through Apple Photos | When an enrichment needs an original only in iCloud (Photo File Info, Video Media Info), unless you turn its download switch off | Nothing from Protos |
 | Maps and place search | Apple Maps | As you use a map or a place search | The area a map shows, and the text of a place search |
 | Addresses for suggested places | Apple Maps | Only after you turn it on in **Settings ▸ Places** | Each place's coordinates, never photos |
-| A model server | Ollama, LM Studio or another server you connect | When you run a recipe on its models | The photos and metadata of the recipes you run |
+| Recipes on a model server | Ollama, LM Studio or another server you connect | When you run a recipe on its models | The photos and metadata of the recipes you run |
 
 ## Related pages
 

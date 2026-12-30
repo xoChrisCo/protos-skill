@@ -24,7 +24,7 @@ anything you remember about the app.
 - Write back covers star ratings, favorites, hiding, keywords, Assign Tags as keywords (opt-in), titles and captions, dates and locations, albums, rotations and deletes. A delete moves the photo to Recently Deleted in Apple Photos, where it can be recovered. Only the System Photo Library can be written. Hides and deletes ask again in Apple Photos.
 - Photos are not uploaded; the one exception is a model server on another computer, which you have to allow. There is no account and no telemetry. Protos uses the network for model downloads, map tiles and similar lookups.
 - A model server (Ollama, LM Studio or another) runs on this Mac. A server on another computer works only after you turn on "Allow a server on another computer" in Settings ▸ Integrations.
-- Until you buy Protos, it is free and works on a sample of 1,000 of your photos, with every feature. Counts, charts, searches and exports then cover the sample, not the library. Protos ▸ Unlock Protos… unlocks every photo.
+- Until you buy Protos, it is free and works on a sample of 1,000 of your photos, with every feature except the Global Filter. Counts, charts, searches and exports then cover the sample, not the library. Protos ▸ Unlock Protos… unlocks every photo and the Global Filter.
 - SQL belongs to Data Studio. Models, recipes and enrichments belong to AI Studio. Settings holds defaults and limits, not actions.
 
 ## Answering a question

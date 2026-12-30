@@ -113,7 +113,7 @@ The **Global Filter** leaves photos out of the whole app: the grid, albums, coun
 
 *Picture: The Global Filter in Settings, General: the condition that hides photos from the whole app, and how many photos it leaves out.*
 
-In the free version, Protos works on a sample of 1 000 photos picked at random from across your library (whole days at a time, so photos taken together stay together). The Global Filter applies within that sample: it can only leave out photos the sample holds. To lift the sample, unlock Protos from **Settings ▸ General ▸ Purchase** or with **Unlock All Photos…** in the strip at the top of each tab. Nothing else changes, and the Global Filter then applies to the whole library. See [Buying Protos](license.md).
+In the free version the Global Filter is locked to a sample of 1 000 photos. **Settings ▸ General** reads "In the free version the Global Filter is locked to 1 000 photos; unlock Protos to use it." To use it, unlock Protos from **Settings ▸ General ▸ Purchase** or with **Unlock All Photos…** in the strip at the top of each tab. See [Buying Protos](license.md).
 
 1. Open **Settings ▸ General** and find **Global Filter**.
 2. Type a SQL condition after the grayed "SELECT * FROM photo WHERE", for example `year > 1994`, or `photo.sensitive < 7` for a score. To include every photo, leave the field empty.

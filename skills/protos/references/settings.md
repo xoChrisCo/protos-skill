@@ -20,7 +20,7 @@ The General pane shows your purchase, and sets which library opens, where a copy
 |---|---|
 | **Purchase** | Shows whether your Mac is unlocked. While it is not, **Unlock Protos…** opens the unlock window. See [Buying Protos](license.md). |
 | **Library** | Shows the Photos library in use, with its location, a **System Photo Library** badge and a **Show in Finder** button. To read another library, choose **File ▸ Open Apple Photos Library…**. Its **Copy of Data** row sets where Protos keeps a copy of your data; see [Back Up and Move Your Protos Data](backup.md). See [Library rows](#library-rows). |
-| **Global Filter** | Hides photos from the whole app, for example everything before 1995. To set it, type a condition such as `year > 1994`, or `photo.sensitive < 7` for an AI Album's score, and click **Apply**; the library then reopens. See [Scores in a condition](filters.md#scores-in-a-condition). See [Hide photos from the whole app](filters.md#hide-photos-from-the-whole-app-with-the-global-filter). |
+| **Global Filter** | Hides photos from the whole app, for example everything before 1995, once you have bought Protos. To set it, type a condition such as `year > 1994`, or `photo.sensitive < 7` for an AI Album's score, and click **Apply**; the library then reopens. See [Scores in a condition](filters.md#scores-in-a-condition). See [Hide photos from the whole app](filters.md#hide-photos-from-the-whole-app-with-the-global-filter). |
 | **Privacy** | Has **Locked Rows**. With it on, Protos asks for Touch ID or your password before it opens the Library rows of **Hidden in Protos**, Identity Documents and Sensitive Photos. It locks those rows, not the photos everywhere; see [Locked Rows](privacy.md#locked-rows). |
 | **Formats** | Sets **Measurement System** (System, Metric or Imperial), **First Day of Week** and **Time Format** (System, 12-Hour or 24-Hour). System follows Language & Region in System Settings. |
 | **Answers** | Has **Sounds**: one sound when you approve or choose, and another when you decline. |
@@ -206,7 +206,7 @@ The Integrations pane lists the outside services Protos reaches and the keys the
 
 | Row | What it does |
 |---|---|
-| **Services** | Apple Maps, Hugging Face and a Model Server, each with what it is for and what it receives. Protos uses them only when you run a task, look at a map or ask for a download. |
+| **Services** | Apple Maps, Hugging Face and a Model Server, each with what it is for and what it receives. For when Protos contacts each, see [What uses the network](privacy.md#what-uses-the-network). |
 | **Model Server** | Connects Ollama, LM Studio or another model server, so recipes can run on models you already have. To connect, type its address and click **Connect**. To forget it, click **Disconnect**. A server on another computer needs **Allow a server on another computer**. See [Use a model you already have in Ollama or LM Studio](models.md#use-a-model-you-already-have-in-ollama-or-lm-studio) and [What a model server receives](models.md#what-a-model-server-receives). |
 | **Location History** | Shows the Google Maps Timeline export you imported, with its span and points. **Remove Location History…** deletes the points from your Mac. See [Import your Google location history](places.md#import-your-google-location-history). |
 

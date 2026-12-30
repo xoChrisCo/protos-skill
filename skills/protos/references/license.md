@@ -8,12 +8,13 @@ Until you buy Protos, it is free and works on a sample of 1 000 of your photos.
 
 ## What the free version does
 
-Every feature works in the free version, on a sample of 1 000 photos. The sample is whole days picked at random from across your library, not the best or the latest photos. It stays the same when you quit, reopen or update the library. Because the sample holds whole days, duplicates taken on the same day are both in it, so Duplicates still works.
+The free version works on a sample of 1 000 photos and has every feature except the Global Filter, which is locked to that sample until you buy Protos. The sample is whole days picked at random from across your library, not the best or the latest photos. It stays the same when you quit, reopen or update the library. Because the sample holds whole days, duplicates taken on the same day are both in it, so Duplicates still works.
 
 Library, Analytics, AI Studio and Data Studio use only the photos in the sample. In the free version:
 
 - Trips and albums hold fewer photos until you unlock.
 - Hidden photos and Recently Deleted are empty.
+- The [Global Filter](filters.md#hide-photos-from-the-whole-app-with-the-global-filter) is locked to the sample. **Settings ▸ General** reads "In the free version the Global Filter is locked to 1 000 photos; unlock Protos to use it."
 - Results for photos outside the sample are kept, and appear when you unlock. Nothing Protos computed is lost.
 
 While you use the free version, a strip across the top of every tab reads "Showing a sample of 1 000 of 48 200 photos", with your own photo count. The strip has an **Unlock All Photos…** button, and an × that hides the strip until Protos opens again. After you hide it, the status bar reads "Sample of 1 000 of 48 200 photos".

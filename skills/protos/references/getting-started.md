@@ -44,11 +44,11 @@ While the import runs, the window shows:
 
 The first import is the slowest, because it reads every photo, so a large library takes a while. You can leave the window open and do something else.
 
-When the import is done, the window says "Protos is ready", and the recipes you selected start. To open your library, click **Start Using Protos**. The recipes keep running in Background Tasks.
+When the import is done, the window says "Protos is ready". To open your library, click **Start Using Protos**. The recipes you selected run in Background Tasks. If the Search by Meaning model, about 750 MB, is not on your Mac yet, it downloads after that click, not before.
 
 To see the tour again later, choose **Help ▸ Feature Tour**.
 
-Until you unlock Protos, every part of the app works on a sample of 1 000 photos. The sample is whole days picked at random from across your library, the same ones each time. A strip across the top of the window says how many photos you are seeing. See [Buying Protos](license.md).
+Until you unlock Protos, the app works on a sample of 1 000 photos, with every feature except the Global Filter. The sample is whole days picked at random from across your library, the same ones each time. A strip across the top of the window says how many photos you are seeing. See [Buying Protos](license.md).
 
 ### Stop or restart the import
 
