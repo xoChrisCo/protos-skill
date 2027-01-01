@@ -60,6 +60,18 @@ Choose **File ▸ Close Database** (⇧⌘W). Protos closes the database's windo
 
 While a task runs, **Close Database** is dimmed. Wait for the task to finish, or stop it in Background Tasks.
 
+## If a database's drive is disconnected
+
+If the drive that holds the open database goes away, Protos closes the database. A notice says that the database "Is Not Connected". Changes you make now are not saved until the database opens again, so don't quit.
+
+Connect the drive again, and Protos opens the database and saves the changes. If it can't, the notice says why. If the drive is still connected, click **Reopen** in the notice.
+
+Protos also closes an open database that you move or rename in Finder. Put it back where it was, and Protos opens it again.
+
+## If a database is damaged
+
+The **Choose a Photos Library** window says so when Protos opens. Choose the library anyway, then click **Make New Database**. The new database starts without your ratings, tags, names and other Protos data. The damaged one stays where it is. To bring your data back from a copy, see [Restore from a copy](backup.md#restore-from-a-copy).
+
 ## Find the database in Finder
 
 Choose **File ▸ Show Database in Finder**. The command is also in the menu of the Protos icon in the Dock.

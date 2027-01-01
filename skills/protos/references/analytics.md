@@ -99,6 +99,7 @@ Each card has a **⋯** menu. The menu shows only the items that apply to that c
 | **How This Is Computed** | Opens a popover with the card's own explanation, what the card leaves out and whether you edited it. After the card's query has been edited, the popover has **Reset to Default**. |
 | **Open in Data Studio** | Opens the card's query in Data Studio, selected under Analytics in its sidebar, with your filters and the page's settings written in. |
 | **Copy Data**, **Export as PNG…**, **Export as CSV…**, **Export as JSON…** | Take the card's result out of Protos. |
+| **Remove Card** | Takes a card that you added off the page. **Edit ▸ Undo** puts it back. |
 
 A pencil beside the card's title marks a card whose query was edited in [Data Studio](shipped-queries.md#change-a-shipped-query). To bring the original back, click **Reset to Default** in **How This Is Computed**.
 

@@ -57,6 +57,8 @@ A download never leaves less than 2 GB free. If queued downloads need more room 
 
 The program that runs the models is part of Protos itself, so a model needs only its download. The check after the download confirms that the model loads and answers on this Mac. If it fails, the message reads "<Model> didn't pass its check on this Mac". Choose **Check Again** in the card's **⋯** menu, or **Try Again** where the message appears.
 
+If LM Studio or the Hugging Face cache on your Mac already holds the model, you can use those files instead of downloading it. Choose **Use a Copy You Already Have…** in the card's **⋯** menu, then the model's folder. The copy must be complete and the same version that Protos uses. The files stay where they are, and the menu shows **Stop Using** in place of **Delete…**. To look for several models at once, choose **Find Models in a Folder…** in **Settings ▸ Models**.
+
 ## The main button on a model's card
 
 The main button on a downloaded model's card depends on the model:

@@ -166,3 +166,10 @@ An export never overwrites a file that it did not write. Two names count as the 
 - **Same name twice:** applies when two photos in the same export get one name. Choose **Keep the first name, number the rest (2), (3)…** or **Keep the first name, number the rest -2, -3…**.
 
 A photo's files share one name and one number: a Live Photo and its video, a RAW and JPEG pair, or an original and its edit.
+
+## Export to the same folder again
+
+When you export to a folder again, Protos writes only the photos that are new or changed since the last export there. The notice then says how many were "unchanged since the last export", or "Nothing New to Export" when it wrote none. A photo also counts as changed when you export it with other settings. Two checkboxes under **Advanced Options** decide this, and both are on by default:
+
+- **Only New and Changed Photos:** turn it off to write every photo again.
+- **Remember Settings in the Folder:** keeps the settings and a record of the exported photos in a hidden folder in the destination. If you turn it off for a new folder, Protos keeps no record there. By default, the next export then writes every photo a second time, with a number after the name.

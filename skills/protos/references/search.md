@@ -42,7 +42,7 @@ You can also run **Embed Photos** from **AI Studio ▸ Recipes**. See [Embed and
 
 With search by meaning on, each photo found gets a confidence:
 
-- The **Meaning** slider, in the search's part of the Filter Bar, sets how sure Protos must be of a photo it finds by meaning. It starts at 50 %. Photos that match your words stay at every setting.
+- The **Meaning** slider, in the search's part of the Filter Bar, sets how sure Protos must be of a photo it finds by meaning. It starts at 50 %. Photos that match your words stay at every setting. By meaning alone, a search finds at most the 2 000 closest photos.
 - **Filter ▸ Search Confidence** has the shortcuts **Any Confidence**, **50 % or More**, **70 % or More** and **90 % or More**.
 - Info's **Search Match** line says why a photo is in the result, for example "Very likely, matches "dog" and looks like "dog"". The levels are Very likely (90 % and up), Likely (70 to 90), Possible (50 to 70) and Unlikely.
 

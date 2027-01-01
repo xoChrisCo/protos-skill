@@ -171,6 +171,7 @@ The tool ends with one of these codes, so a script can check what happened:
 | 0 | The command worked. |
 | 1 | The command failed. The message says why and what to do. |
 | 2 | The tool did not understand the command or its options. |
+| 3 | `protos edit` has sent a change that is still being saved. Don't run it again; `protos changes` lists the change once it is saved. |
 | 69 | The tool could not reach the app, or this copy of the app can't do what you asked. |
 | 77 | A macOS permission is missing, or the app waits for an answer on screen. |
 | 78 | Something must be set up first; the message gives the commands and the place in the app. |

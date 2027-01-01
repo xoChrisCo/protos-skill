@@ -28,10 +28,12 @@ The list on the left has these parts:
 | Running | The tasks running now. |
 | Queue | Tasks that are waiting, in the order they will start. While the queue is paused, its first row says so. |
 | Paused | Tasks you paused one by one. Shown while there is one. |
-| Idle Tasks | What **Run When Idle** works on. A task that is running is under Running. |
+| Idle Tasks | What **Run When Idle** works on. These tasks start when your Mac is on power and has had no keyboard, mouse or trackpad input for 3 minutes. To start them without the 3-minute wait, turn on **Run Now**. Your Mac must still be on power. The switch stays on until you turn it off or quit. A task that is running is under Running. |
 | Finished | Tasks that finished, were stopped or failed, newest first. They stay listed after you quit. |
 
 Each row shows the task's name and a line such as "312 of 1 204 faces · 2.1 faces/s · 9 min left". To see a task's detail, click its row: progress, speed, the time left, facts about the task and its log.
+
+If a recipe run says "Waiting for free disk space", less than 1 GB is free on the disk that holds your library's database. The run goes on by itself once 2 GB is free.
 
 A failed task shows its error. To start it again, select it and click **Try Again** at the bottom of its detail. The button is dimmed for a task that failed before you last quit Protos. A failed recipe run offers **Retry** in its detail instead. A finished recipe run offers **Show Report**. Other tasks offer a next step, such as **Show in Library** or **Show in Settings**.
 

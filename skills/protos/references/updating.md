@@ -46,7 +46,7 @@ The command is dimmed in three cases:
 
 ### The library's drive is not connected
 
-If the library's drive is not connected, Protos still opens from the imported metadata. It shows a notice that ends in "Is Not Connected" after the library's name, with the date of the import. The notice goes away when the drive is back.
+If the library's drive is not connected, Protos still opens from the imported metadata. It shows a notice that ends in "Is Not Connected" after the library's name, with the date of the import. The notice goes away when the drive is back. If the drive that holds the database is disconnected, see [If a database's drive is disconnected](sessions.md#if-a-databases-drive-is-disconnected).
 
 ### <a id="the-update-stops-and-says-to-try-again"></a>The update waits or fails
 

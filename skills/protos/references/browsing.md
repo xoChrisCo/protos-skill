@@ -71,6 +71,7 @@ When you open a photo, Protos first shows the small copy it has on disk, then as
 - "Original": the full original.
 - "Downloading original 42 %": the original is on its way. A download that takes more than half a second also shows a "Downloading Original" label in the corner of the picture.
 - "Smaller copy, original not available": the download failed. "Original Not Available" shows on the picture for three seconds.
+- "Smaller copy, not in the System Photo Library": the original is not on this Mac, and only the System Photo Library downloads from iCloud.
 
 The download goes through Apple Photos and uses your network. Moving to another photo cancels it.
 

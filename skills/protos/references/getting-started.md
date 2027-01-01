@@ -13,7 +13,7 @@ Protos is a Mac app for macOS 27 on Macs with Apple silicon.
 1. Install Protos from the Mac App Store.
 2. Open Protos.
 
-Protos asks for access to your Photos library the first time it needs to read it. Allow it. If you don't, choose the library again, and Protos opens a panel where you can give access to it.
+Protos asks for access to your Photos library the first time it needs to read it. Allow access to the whole library. If you don't, give Protos full access in **System Settings ▸ Privacy & Security ▸ Photos**, then choose the library again. If your library is outside your Pictures folder, Protos asks in a panel instead: click **Allow** there.
 
 ## Choose a Photos library
 
@@ -52,7 +52,7 @@ Until you unlock Protos, the app works on a sample of 1 000 photos, with every 
 
 ### Stop or restart the import
 
-- To stop the import, click **Stop Importing…**. If the import has run for more than 30 seconds, Protos first asks "Stop Importing?", with **Keep Importing** and **Stop Importing**. If you stop a first import, Protos deletes what it read so far.
+- To stop the import, click **Stop Importing…**. If the import has run for more than 30 seconds, Protos first asks "Stop Importing?", with **Keep Importing** and **Stop Importing**. If you stop a first import, Protos deletes what it read so far. It then quits, or goes back to the library you had open before.
 - If you picked the wrong library, click **Choose Another Library…** in the same window. Protos stops this import, deletes what it read so far, and opens the library you pick.
 - If the import fails, the window offers **Import Again**, **Choose Another Library…** and **Close Window**.
 
