@@ -83,7 +83,7 @@ The Places pane holds two settings, then every place in one outline: the names A
 
 | Setting | What it does |
 |---|---|
-| **Look Up Addresses with Apple Maps** | Names suggested places in **No Location** and **Wrong Location**, and a map you lock in the **No Location** bar when none of your places is inside it. It also shows the town of each of your own places in this pane. Protos sends Apple their coordinates (for a map, its center), never photos. The names in **Places to Name** come from Apple Photos. Off until you turn it on, and dimmed until **Use Apple Maps** is on in **Settings ▸ General**. |
+| **Look Up Addresses with Apple Maps** | Names suggested places in **No Location** and **Wrong Location**, and a map you lock in the **No Location** bar when you gave it no name and none of your places is inside it. It also shows the town of each of your own places in this pane. Protos sends Apple their coordinates (for a map, its center), never photos. The names in **Places to Name** come from Apple Photos. Off until you turn it on, and dimmed until **Use Apple Maps** is on in **Settings ▸ General**. |
 | **New Place Radius** | How far from its pin a new place of yours reaches. Each place can change its own radius later. |
 
 ## People
