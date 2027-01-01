@@ -55,6 +55,7 @@ A model server is the one case where photos leave Protos. Model servers run on y
 | Originals for enrichments | Apple, through Apple Photos | When an enrichment needs an original only in iCloud (Photo File Info, Video Media Info), unless you turn its download switch off | Nothing from Protos |
 | Maps and place search | Apple Maps | As you use a map or a place search, only after you turn on **Use Apple Maps**; Protos asks at the first map | The area a map shows, and the text of a place search |
 | Place names and addresses | Apple Maps | Only after you turn on **Use Apple Maps** in **Settings ▸ General** and **Look Up Addresses with Apple Maps** in **Settings ▸ Places** | The coordinates of suggested places and, when you open **Settings ▸ Places**, of your own places; and the center of a map you lock or save in the **No Location** bar, if you gave it no name and none of your places is inside it. Never photos |
+| Opening a place in Maps | Apple's Maps app | When you click **Open in Maps** on a photo's map or choose **Show in Maps** in **Settings ▸ Places**, even with **Use Apple Maps** off | The coordinates of that one place, and its name if it has one. Never photos |
 | Recipes on a model server | Ollama, LM Studio or another server you connect | When you run a recipe on its models | The photos and metadata of the recipes you run |
 | Buying Protos | App Store | To show the price, buy Protos or restore a purchase | Nothing about your photos |
 
