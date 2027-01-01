@@ -33,7 +33,7 @@ An AI Album opens in an order that fits its recipe:
 - Other albums open with the newest photos first.
 - A recipe that describes each photo, such as Kids' Art, shows the photos it found something in. The photos it called Not applicable sit in a last group, **Not Applicable**, closed; click its header to open it and correct one. The sidebar count leaves them out.
 
-A sort or grouping you choose stays until the album opens again. See [How Recipe Scores Are Shown](recipe-display.md).
+A sort or grouping you choose stays until you start or end a review, or the album opens again. See [How Recipe Scores Are Shown](recipe-display.md).
 
 ## <a id="review"></a>Review an AI Album
 

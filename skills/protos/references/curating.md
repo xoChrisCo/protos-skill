@@ -133,7 +133,7 @@ The guess starts from where the photo's Overall Aesthetics score sits in your li
 - What you like: with at least 20 favorites and high ratings, Protos learns on your Mac what you like to photograph, and blends that with Overall Aesthetics. It does this only if what it learned predicts your favorites better than Overall Aesthetics does.
 - How you rate: after 20 ratings across at least 3 different stars, the suggestions follow the way you hand out stars.
 - Rank in Pairs: a photo with at least 3 comparisons in a ranking about looks moves up or down by as much as one star.
-- Favorites: a favorite is never suggested below 4.0.
+- Favorites: a photo that is a favorite in Apple Photos gets at least 4.0. One you make a favorite in Protos counts after you write changes.
 
 Protos does not learn from stars you accepted from a suggestion. What it learns stays with this library. **Update Suggestions** in the bar learns again once there are 25 new answers.
 

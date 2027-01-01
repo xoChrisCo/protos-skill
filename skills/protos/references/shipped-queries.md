@@ -8,7 +8,7 @@ Besides your own queries in **My Queries**, Data Studio's sidebar has four group
 
 *Picture: Data Studio with a query in the editor and, in the sidebar, the queries that come with Protos, grouped under Recipes and the other headings.*
 
-- **Examples** are ready-made queries to learn from. Changing one changes nothing else in the app.
+- **Examples** are ready-made queries to learn from. Changing one changes nothing else in the app, except **Photos with People**: the Candid or Posed and Style recipes start on its photos.
 - **Library Sidebar** holds the SQL behind the Library sidebar's rows.
 - **Analytics** holds the SQL behind the built-in Analytics cards.
 - **Recipes** holds the queries each AI Studio recipe uses, and one query for each recipe's answers, such as "Photos by Funny Score".

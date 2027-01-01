@@ -105,11 +105,11 @@ An AI Album's score reads as `photo.` followed by the album's name in the sideba
 
 - A recipe with steps, such as Sensitive Photos (steps 0 to 8), compares in steps. `photo.sensitive_step >= 7` keeps what the album shows at steps 7 and 8, because it uses the album's own edges.
 - A plain score compares on 0 to 100: `photo.funny >= 80`.
-- Every score reads in SQL as the app shows it, 0 to 100: a range that reads 80–100 on Overall Aesthetics is `photo.aesthetics >= 80` in SQL. Don't multiply a score by 100.
+- Every score reads in SQL as the app shows it. Most run from 0 to 100, and some of Apple's go below 0, such as Noise, from −100 to 0; see [Apple's quality scores](glossary.md#apples-quality-scores). A range that reads 80–100 on Overall Aesthetics is `photo.aesthetics >= 80` in SQL. Don't multiply a score by 100.
 
 ## Hide photos from the whole app with the Global Filter
 
-The **Global Filter** leaves photos out of the whole app: the grid, albums, counts, maps, Analytics, exports and Data Studio. Use it for a rule such as "only photos after 1994". An album, person or place whose photos are all left out says so, and **Show Global Filter in Settings** opens the filter.
+The **Global Filter** leaves photos out of the whole app: the grid, albums, counts, maps, Analytics, exports and Data Studio. Changes you made to those photos are not written to Apple Photos until the filter lets the photos in again. Use it for a rule such as "only photos after 1994". An album, person or place whose photos are all left out says so, and **Show Global Filter in Settings** opens the filter.
 
 *Picture: The Global Filter in Settings, General: the condition that hides photos from the whole app, and how many photos it keeps.*
 

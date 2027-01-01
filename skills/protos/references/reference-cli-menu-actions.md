@@ -1,6 +1,6 @@
 # Menu Actions on the Command Line
 
-> Every Protos menu item as a command of the protos command-line tool.
+> Almost every Protos menu item as a command of the protos command-line tool.
 
 Applies to Protos 1.0.
 

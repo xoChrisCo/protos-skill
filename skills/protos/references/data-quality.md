@@ -167,14 +167,15 @@ Choose **View ▸ Group By**, or Group By in the toolbar's Sort pull-down. The c
 |---|---|
 | Unnamed Faces | Suggested Name, Similar Faces, Day, None |
 | No Location, Wrong Location | Suggested Place, Day, None |
-| No Date, Wrong Date | Suggested Year, Day in Apple Photos, None |
+| No Date, Wrong Date | Suggested Year, Day in Apple Photos, None, and App when the Check on Wrong Date is **From File** |
 | No Camera | Suggested Camera, Day, None |
 | Rotated | Suggested Rotation, Day, None |
+| No Preview | Cause, Day, None |
 | Clutter | Day, None |
 | Clutter ▸ Screenshots | None, Day, and Screenshot Kind once that recipe has run |
 | Clutter ▸ Low Resolution | Suggestion, Day, None |
 
-Most fixes open grouped by their own suggestions. Most Clutter fixes open on None, and the Received Photos fixes on App. A problem row opens on None, except Rotated, which opens on Suggested Rotation. Protos remembers your choice for each row.
+Most fixes open grouped by their own suggestions. Most Clutter fixes open on None, and the Received Photos fixes on App. A problem row opens on None, except Rotated, which opens on Suggested Rotation, and No Preview, which opens on Cause. Wrong Date opens on App when its Check is **From File**. Protos remembers your choice for each row.
 
 ## Right-click a Data Quality row
 

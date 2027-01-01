@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Clutter lists pictures in your library that are not photographs you took to keep: screenshots of any size, screen recordings, receipts, documents and handwriting, visual notes, graphics and memes, copies a chat app made, accidental shots and very small pictures. It is the **Data Quality ▸ Clutter** row in the Library sidebar. ID cards and passports are never listed.
+Clutter lists pictures in your library that are not photographs you took to keep: screenshots of any size, screen recordings, receipts, documents and handwriting, visual notes, graphics and memes, copies a chat app made, accidental shots and very small pictures. It is the **Data Quality ▸ Clutter** row in the Library sidebar. ID cards and passports that Apple Photos recognized are left out.
 
 *Picture: The Data Quality problem for clutter: small and low-resolution pictures such as screenshots and receipts, with the fixes that sort them in the sidebar.*
 

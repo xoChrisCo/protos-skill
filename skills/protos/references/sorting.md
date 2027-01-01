@@ -42,7 +42,7 @@ Reviews, Tools and Faces keep their own order, so **Advanced Sort…** is dimmed
 
 ## Save a sort
 
-A saved sort is a custom sort that you keep as an item in the Sort menu. Saved sorts work in every library, and you can keep 10 of them.
+A saved sort is a custom sort that you keep as an item in the Sort menu. Saved sorts show in every library, and you can keep 10 of them. A saved sort is dimmed in a library that does not have the score its first level sorts by.
 
 1. Set up the sort in the Filter Builder's Sort row. See [Sort by several levels](#sort-by-several-levels).
 2. Click **Save to Sort Menu…** under the last level.

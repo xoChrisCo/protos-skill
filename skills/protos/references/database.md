@@ -81,6 +81,6 @@ The size on the **Database** page adds library.db and library.db-wal. It does no
 
 ## Related pages
 
-- [Database Schema](reference-schema.md) lists every table and column, with the `ai_*` tables on four further pages linked from it.
+- [Database Schema](reference-schema.md) lists most tables and their columns, with the `ai_*` tables on four further pages linked from it.
 - [Libraries and Databases](sessions.md) explains the `.protos` database that holds library.db, and how to open and switch databases.
 - [Privacy and Your Data](privacy.md) says what stays on your Mac.

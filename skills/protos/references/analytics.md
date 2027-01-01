@@ -66,7 +66,7 @@ Analytics has no page for an album. To see Analytics for one album, use the albu
 1. In the Library, open the album.
 2. Choose **Go ▸ Show in Analytics**, or right-click the album's sidebar row and choose **Show in Analytics**.
 
-Analytics opens on the page you used last, with the album in the Filter Bar as its starting point. The cards then count only the album's photos, except those on Usage and Overview's library card, and **Albums by Size** is hidden. The window subtitle gives the album's name and count, such as "Trips · 1 204 photos". While other filters narrow the album, it reads "312 of 1 204 photos".
+Analytics opens on the page you used last, with the album in the Filter Bar as its starting point. The cards then count only the album's photos, and **Albums by Size** is hidden. These still count the whole library: the cards on Usage, Overview's library card and Waiting to Sync, and Data Quality's Progress by Tool and Enrich Your Library. The window subtitle gives the album's name and count, such as "Trips · 1 204 photos". While other filters narrow the album, it reads "312 of 1 204 photos".
 
 To count the whole library again, choose **All Photos** in the album's pop-up in the Filter Bar, or click **Show All Photos**. **Clear Filters** removes the other filters and keeps the album.
 

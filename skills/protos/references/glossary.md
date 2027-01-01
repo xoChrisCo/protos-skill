@@ -35,7 +35,7 @@ This glossary defines Protos's terms and the quality scores Apple Photos compute
 
 ## Apple's quality scores
 
-Apple Photos computes these scores and does not show them. Protos copies them into the `photo` table, so the Column is also the name to use in SQL. Better means which end of the scale is the good one. The Values are 0 to 100, as Protos shows them and SQL stores them.
+Apple Photos computes these scores and does not show them. Protos copies them into the `photo` table, so the Column is also the name to use in SQL. Better means which end of the scale is the good one. The Values are as Protos shows them and SQL stores them. Many run from 0 to 100, and some go below 0.
 
 | Score | What it measures | Column | Better | Values |
 |---|---|---|---|---|

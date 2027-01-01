@@ -62,7 +62,7 @@ In the Recipes table, right-click a row and choose **Run** followed by the recip
 - When the run needs something first, such as a model to download or a choice about photos in iCloud, the item ends in "…" and opens the Run dialog instead.
 - To open the Run dialog anyway, hold Option.
 
-The Run menu has **Run** with the recipe's name, **Run…** and **Open Recipe** for the selected row. An embedding recipe runs from its page (**Run All Steps**), and a trained AI Album trains rather than runs, so their rows have no **Run**.
+The Run menu has **Run** with the recipe's name, **Run…** and **Open Recipe** for the selected row. An embedding recipe runs from its page (**Run All Steps**), and a trained AI Album trains rather than runs, so their rows have no **Run**. Smile, Crying Face and Silly Face have none either: a run of **Embed Faces** scores them.
 
 ### Run a recipe on the photos a filter finds
 

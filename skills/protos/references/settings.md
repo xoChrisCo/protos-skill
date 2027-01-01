@@ -69,7 +69,7 @@ The Search pane sets the Library's search field.
 | Setting | What it does |
 |---|---|
 | **Delay** | How long the grid waits after you stop typing before it searches again, from 0 to 1 000 ms. At 0 the grid searches on every keystroke, which is slow on a large library. |
-| **Keep Search History** | How long searches stay on your Mac. **Clear Search History…** removes every search and search album kept on your Mac. |
+| **Keep Search History** | How long searches stay on your Mac. **Clear Search History…** removes every search and search album of the library in the front window. Other libraries keep theirs. |
 
 Defaults: [Settings Options](reference-settings.md#options-in-search).
 

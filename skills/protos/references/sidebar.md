@@ -40,7 +40,7 @@ By default, the sidebar has these sections, from the top. All Photos and Rating 
 | Places | Places, a category from Apple Photos | [Places and the Map](places.md) |
 | Shape | Photos by the ratio of width to height | [Shape](#shape) |
 | Sources | The app that brought each photo in | [Sources](#sources) |
-| Temporary Albums | Your last 100 searches and photo lists, kept until you save them as albums | [Temporary Albums](albums.md#temporary-albums) |
+| Temporary Albums | Your last 100 searches and photo lists, until you save them as albums. **Keep Search History** in **Settings ▸ Search** can remove searches earlier | [Temporary Albums](albums.md#temporary-albums) |
 | Trips | The trips Apple Photos found | [Trips](#trips) |
 | Utilities | Favorites, Hidden in Protos, Changes to Write and other lists | [Utilities](#utilities) |
 
@@ -92,7 +92,7 @@ The **Camera** section lists what the camera recorded. It shows only when some p
 - **Flash Fired**.
 - **ISO**, **Focal Length**, **Aperture** and **Shutter Speed**. You can narrow each of these to a range, like the score rows. See [Narrow a score to a range](scores-and-colors.md#narrow-a-score-to-a-range).
 
-Photos with no camera model are in **Data Quality ▸ No Camera**. See [Cameras](cameras.md).
+Photos with no camera model are in **Data Quality ▸ No Camera**, except photos you received. See [Cameras](cameras.md).
 
 ### <a id="media-types"></a>Media Types
 

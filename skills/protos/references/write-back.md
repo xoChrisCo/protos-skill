@@ -70,7 +70,7 @@ The review sheet has these parts:
 | Warning line | What Apple Photos cannot undo. **Details** lists what the selected changes do, and the questions Apple Photos will ask. |
 | Footer | The **?** button for this page, **Revert Unselected**, and how many changes and photos are selected. |
 
-Deselecting a kind's row leaves out every change of that kind. Some changes start deselected or cannot be selected:
+Deselecting a kind's row leaves out every change of that kind, except those behind **Changes to hidden photos**, which has its own checkbox. Some changes start deselected or cannot be selected:
 
 - A change that Apple Photos has changed since you made it starts deselected.
 - A change you deselected in an earlier write starts deselected, unless it changes one of your albums. A change that came back from a [copy of your Protos data](backup.md#restore-from-a-copy) starts deselected too.

@@ -277,13 +277,13 @@ each under "Get started".
 
 ### Reference
 
-- [Features](references/features.md): Every Protos feature, by part of the app: browsing and search, Apple Photos' quality scores, data quality fixes, local AI, analytics, SQL and the command line. Large (123 KB): search it.
+- [Features](references/features.md): Every Protos feature, by part of the app: browsing and search, Apple Photos' quality scores, data quality fixes, local AI, analytics, SQL and the command line. Large (124 KB): search it.
 - [Glossary](references/glossary.md): The meaning of Protos's terms and of Apple's quality scores.
 - [Menu Commands and Shortcuts](references/reference-commands.md): Every Protos menu command, its keyboard shortcut and its action id. Large (49 KB): search it.
 - [Settings Options](references/reference-settings.md): Every Protos setting with its key and default value.
 - [AppleScript Commands](references/reference-scripting.md): Every AppleScript command of Protos, with its parameters.
 - [Command-Line Commands](references/reference-cli.md): Every command of the protos command-line tool, how to call it, and the database it reads. Large (50 KB): search it.
-- [Menu Actions on the Command Line](references/reference-cli-menu-actions.md): Every Protos menu item as a command of the protos command-line tool. Large (28 KB): search it.
+- [Menu Actions on the Command Line](references/reference-cli-menu-actions.md): Almost every Protos menu item as a command of the protos command-line tool. Large (28 KB): search it.
 - [Database Schema](references/reference-schema.md): The tables and columns copied from Apple Photos in Protos's library.db, and the value_code table. Large (31 KB): search it.
 - [Database Schema: the photo table](references/reference-schema-photo.md): The columns of the photo table in Protos's library.db.
 - [Database Schema: the face table](references/reference-schema-face.md): The columns of the face table in Protos's library.db.

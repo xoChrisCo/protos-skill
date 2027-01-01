@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-This page lists every command of the `protos` command-line tool, as the tool's own reference gives it. The [Command-Line Tool](cli.md) page shows how to install it and how to use it. Every menu item is a command too: see [Menu Actions on the Command Line](reference-cli-menu-actions.md).
+This page lists every command of the `protos` command-line tool, as the tool's own reference gives it. The [Command-Line Tool](cli.md) page shows how to install it and how to use it. Almost every menu item is a command too: see [Menu Actions on the Command Line](reference-cli-menu-actions.md).
 
 `protos` runs Protos's functions from a shell or a script. It works on the front library window of the running app and starts the app when it is not running, waiting up to two minutes for its window to load. Everything it changes, it changes in Protos's own store (ratings, tags, albums, settings, the run queue), as the app's menus do. Only `protos write` (the staged changes) and `protos import` (new files) reach the Photos library, and each asks first.
 

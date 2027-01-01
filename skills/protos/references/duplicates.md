@@ -44,7 +44,7 @@ Click **+** in the filter bar to narrow the groups. On Duplicates the menu opens
 - **Missing Metadata** shows groups where one copy has a detail that another lacks.
 - **Large Groups** shows groups of three copies or more.
 
-A listed group shows all its copies. Most filters list a group only when two of its copies match. One is enough for **Image Likeness**, **Metadata Likeness**, **Different Metadata**, **Missing Metadata** and the rows under **Duplicates** in the sidebar.
+A listed group also shows its copies that do not match, but never hidden ones or ones the Global Filter leaves out. Copies you marked for deletion in favor of one you kept are left out while at least two others remain. Most filters list a group only when two of its copies match. One is enough for **Image Likeness**, **Metadata Likeness**, **Different Metadata**, **Missing Metadata** and the rows under **Duplicates** in the sidebar.
 
 Bursts and other shots of the same moment are not copies. To go through them, use [Similar Shots](curating.md#similar-shots) in Curation.
 

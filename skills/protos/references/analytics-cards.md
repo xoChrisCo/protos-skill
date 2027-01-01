@@ -324,7 +324,7 @@ Data Quality shows the share of photos that pass every check together, how many 
 
 | Card | What it shows |
 |---|---|
-| Progress by Tool | How much each Tool with work left has settled, one row per Tool in the sidebar's order. Finished Tools and those with nothing to do share one line at the bottom; Rank in Pairs, Assign Picks and Assign Tags are left out. Not Applicable counts as settled. Click a row to open its Tool. |
+| Progress by Tool | How much each Tool with work left has settled, one row per Tool in the sidebar's order. Finished Tools and those with nothing to do share one line at the bottom; Similar Shots, Rank in Pairs, Assign Albums, Assign Tags and Match Imported Photos are left out. Not Applicable counts as settled. Click a row to open its Tool. |
 | Enrich Your Library | The recipes and enrichments not run yet, or run on part of the library, each with a button that runs it or **Set Up…**. Some also say what they unlock and how long the rest would take. |
 | Missing Dates | Photos with a missing or doubtful date, by the year they were added. |
 | Missing Locations | Photos without a location, by the year they were taken. |

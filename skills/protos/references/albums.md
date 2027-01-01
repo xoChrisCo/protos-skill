@@ -8,7 +8,7 @@ An album is a named set of photos. Albums are in the **Albums** section of the L
 
 *Picture: An album open in the Library, its photos in the grid and the album selected in the Albums section of the sidebar.*
 
-Changes you make to an album from Apple Photos wait in **Changes to Write** until you write changes to Apple Photos. An album you make in Protos goes to Apple Photos only when you choose **Add to Apple Photos…**. See [Change an album from Apple Photos](#change-an-album-from-apple-photos).
+Changes you make to an album from Apple Photos wait in **Changes to Write** until you write changes to Apple Photos. An album you make in Protos goes to Apple Photos only when you choose **Add to Apple Photos…**, or when you make it with **File ▸ New Album in Apple Photos…**. See [Change an album from Apple Photos](#change-an-album-from-apple-photos).
 
 ## Make an album
 
@@ -67,7 +67,7 @@ Open an album or Smart Album of your own, select a photo and choose **Image ▸ 
 
 ### Show a photo in All Photos
 
-Choose **File ▸ Show in All Photos**, or right-click a photo and choose **Show in All Photos**. Protos leaves the album, clears the search and filters, and selects the photo in All Photos. **Edit ▸ Undo** takes you back in one step.
+Choose **File ▸ Show in All Photos**, or right-click a photo and choose **Show in All Photos**. Protos leaves the album, clears the search and filters, and selects the photo in All Photos. Locked filters stay, and Protos asks first if they hide the photo. **Edit ▸ Undo** takes you back in one step.
 
 ## Make an album match the filters
 
@@ -109,6 +109,6 @@ You cannot edit an Apple Photos Smart Album. To get one you can edit, choose **D
 
 ## <a id="temporary-albums"></a>Temporary Albums
 
-**Temporary Albums** in the sidebar lists the albums that Protos opened for you without saving them: a photo card in Analytics, or an Advanced Search, can open as such an album. Protos keeps the last 100. Each time you open one, its search runs again.
+**Temporary Albums** in the sidebar lists the albums that Protos opened for you without saving them: a photo card in Analytics, or an Advanced Search, can open as such an album. Protos keeps the last 100. **Keep Search History** in **Settings ▸ Search** also decides how long an Advanced Search stays: with Never it is not kept, and with For a Month or For a Year it goes when you have not opened it for that long. **Clear Search History…** removes the Advanced Searches, not the albums from Analytics. Each time you open a temporary album, its search runs again.
 
 To keep a temporary album, open it and choose **File ▸ Save Album…** (⌘S). It becomes a Smart Album with the same filters and order.

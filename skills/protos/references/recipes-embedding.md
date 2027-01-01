@@ -45,7 +45,7 @@ Outfits reads what each named person wears and how their hair is: the main garme
 | Fact | Detail |
 |---|---|
 | Where you see it | **Analytics ▸ Person**, which shows what a person wears and how it changes over the years |
-| Needs | The SigLIP 2 Base or EmbeddingGemma 2 model downloaded, and a birth date for each person (**Settings ▸ People**). It reads every face of a person aged 3 or older that has room for the body below it, alone or with others. |
+| Needs | The SigLIP 2 Base or EmbeddingGemma 2 model downloaded, and a birth date for each person (**Settings ▸ People**). It reads the face of every person aged 3 or older, alone or with others, if the face fills at least 4 % of the photo's longer side and has room for the body below it. |
 | Reads | The upper body around the face, cropped from the Apple Photos preview |
 | Accuracy | On faces it was not trained on, it named the main garment right 75 % of the time for a person alone and 66 % with others. It reads about 440 faces a second. |
 

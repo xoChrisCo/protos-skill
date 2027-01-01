@@ -58,7 +58,7 @@ These stop with exit code 69:
 Every command starts with `protos`, then the command's words, then its options:
 
 - `protos count`, `protos sql "SELECT …"`, `protos jobs start RECIPE`: the tool's own commands.
-- `protos MENU ACTION [VALUE]`: any menu item, named by its action's words, such as `protos view zoom-in` or `protos image rating 4`. The words don't always match the menu: **Go ▸ Next Photo** is `protos image next-photo`. It does what choosing the menu item does. See [Menu Actions on the Command Line](reference-cli-menu-actions.md).
+- `protos MENU ACTION [VALUE]`: a menu item, named by its action's words, such as `protos view zoom-in` or `protos image rating 4`. Standard items, such as **Undo**, **Paste** and **Select All**, have no command. The words don't always match the menu: **Go ▸ Next Photo** is `protos image next-photo`. It does what choosing the menu item does. See [Menu Actions on the Command Line](reference-cli-menu-actions.md).
 
 `protos help COMMAND` explains one command, and `protos help COMMAND TOPIC` one of its topics, such as `protos help sql tables`.
 
@@ -116,7 +116,7 @@ protos write --dry-run
 protos write
 ```
 
-`--dry-run` prints each kind of change with how many it would write. Hides and deletions are written only when `protos write --only` names them. While [Locked Rows](privacy.md#locked-rows) keeps hidden photos locked, `protos write` leaves out every change to them, hiding included; write those in the app. In a script, pass `--yes` with `--expected N`, where `N` is the sum of the `to_write` column that `--dry-run` prints; Protos still asks once in its window, so someone must be at the Mac. See [Write Changes to Apple Photos](write-back.md).
+`--dry-run` prints each kind of change with how many it would write. Hides and deletions are written only when `protos write --only` names them, or when `--from-album` names the album that collects them. While [Locked Rows](privacy.md#locked-rows) keeps hidden photos locked, `protos write` leaves out every change to them, hiding included; write those in the app. In a script, pass `--yes` with `--expected N`, where `N` is the sum of the `to_write` column that `--dry-run` prints; Protos still asks once in its window, so someone must be at the Mac. See [Write Changes to Apple Photos](write-back.md).
 
 ### Import into Apple Photos
 
@@ -184,7 +184,7 @@ AppleScript can run the same commands; see [Scripting and Automation](automation
 
 ## In the app
 
-Every menu item of Protos is also a command (`protos MENU ACTION`). Each of the tool's own commands, and where to do the same in the app:
+Almost every menu item of Protos is also a command (`protos MENU ACTION`). Each of the tool's own commands, and where to do the same in the app:
 
 | Command | In the app |
 |---|---|
@@ -259,6 +259,6 @@ Every menu item of Protos is also a command (`protos MENU ACTION`). Each of the 
 
 ## Every command
 
-Every command, with its options and examples, is on [Command-Line Commands](reference-cli.md). Every menu item as a command is on [Menu Actions on the Command Line](reference-cli-menu-actions.md).
+Every command, with its options and examples, is on [Command-Line Commands](reference-cli.md). The menu items as commands are on [Menu Actions on the Command Line](reference-cli-menu-actions.md).
 
 **Context for an AI assistant**: [brief-cli.md](brief-cli.md)

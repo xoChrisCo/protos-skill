@@ -48,7 +48,7 @@ To sort the grid, or group photos under headings, see [Sort and Group Photos](so
 | Add or remove one photo | ⌘-click it. |
 | Select a range | ⇧-click a photo. To extend the selection, press ⇧ with an arrow key. |
 | Select the photos in an area | Drag from empty space. Each photo the rectangle covers lights up as you drag. |
-| Select every photo in the result | Choose **Edit ▸ Select All** (⌘A). |
+| Select every photo in the result | Choose **Edit ▸ Select All** (⌘A). Photos in folded groups are left out. |
 | Clear the selection | Choose **Edit ▸ Deselect All** (⇧⌘A), or click the empty space around a photo that is smaller than its tile, without holding ⌘ or ⇧. |
 | Select a group, or the next group | In a grouped grid, choose **Edit ▸ Select Group** or **Select Next Group** (⌥↓). |
 
