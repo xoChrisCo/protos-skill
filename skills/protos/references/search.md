@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Search finds photos by words. After a one-time setup, it also finds them by meaning. The search field is at the end of the Library toolbar; to jump into it, press ⌘F (**Edit ▸ Find…**). Search narrows the grid like a filter, and other filters can stay on. Searching runs on your Mac, and your photos are not uploaded.
+Search finds photos by words. After a one-time setup, it also finds them by meaning. The search field is at the end of the Library toolbar; to jump into it, press ⌘F (**Edit ▸ Find ▸ Find…**). Search narrows the grid like a filter, and other filters can stay on. Searching runs on your Mac, and your photos are not uploaded.
 
 *Picture: The Library after a search for beach: the Filter Bar shows the search and how many photos it found, and the grid shows them.*
 

@@ -107,7 +107,7 @@ The table starts with six columns: **Recipe**, **Section**, **Read**, **Time**, 
 | Time | How long the rest takes |
 | Last Run | When the recipe last ran, or "Never" |
 | Run When Idle | A switch. When it is on, the recipe works through your older photos while your Mac is on power and you are not using it. Recipes take turns of about 30 minutes, and those with **Run on Import** on go first. |
-| Run on Import | A switch. When it is on, the recipe reads the photos that are new since the last update. By default, most recipes wait until your Mac is idle and on power; change that with **Prepare** in **Settings ▸ Processing**. Some recipes start with it on, such as Estimated Age, Old Prints and Fingerprints. |
+| Run on Import | A switch. When it is on, the recipe reads the photos that are new since the last update. By default, most recipes wait until your Mac is idle and on power; change that with **Prepare** in **Settings ▸ Background Tasks**. Some recipes start with it on, such as Estimated Age, Old Prints and Fingerprints. |
 | AI Album | The recipe's album. To open the album in the Library, click it. |
 | Accuracy | How often the recipe's answers match yours: the share you approved when you reviewed a run |
 | Reliability | For a trained AI Album: how well it ranks the photos you put in the album above those you left out, on photos it never trained on. It reads Reliable, Fairly reliable or Not reliable yet. |

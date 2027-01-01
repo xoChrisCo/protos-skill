@@ -116,7 +116,7 @@ protos write --dry-run
 protos write
 ```
 
-`--dry-run` prints each kind of change with how many it would write. Hides and deletions are written only when `protos write --only` names them. In a script, pass `--yes` with `--expected N`, where `N` is the sum of the `to_write` column that `--dry-run` prints; Protos still asks once in its window, so someone must be at the Mac. See [Write Changes to Apple Photos](write-back.md).
+`--dry-run` prints each kind of change with how many it would write. Hides and deletions are written only when `protos write --only` names them. While [Locked Rows](privacy.md#locked-rows) keeps hidden photos locked, `protos write` leaves out every change to them, hiding included; write those in the app. In a script, pass `--yes` with `--expected N`, where `N` is the sum of the `to_write` column that `--dry-run` prints; Protos still asks once in its window, so someone must be at the Mac. See [Write Changes to Apple Photos](write-back.md).
 
 ### Import into Apple Photos
 

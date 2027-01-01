@@ -20,7 +20,7 @@ Cull, Assign Ratings, Assign Tags and Assign Albums share these keys. The other 
 |---|---|
 | 1 to 9 | Puts the selected photos in slot 1 to 9, counted from the left. Each slot shows its key in its corner. |
 | X | Answers Not Applicable. Use it for photos the tool should not judge, such as screenshots. |
-| S | Skips the photo and moves on. |
+| S | Skips the photo and moves on. In Cull and Assign Ratings, which have no Skip, it shows the next photo. |
 | Space | Opens the photo in the window, in place of the grid. |
 | Return | Takes the suggested answer, in Cull and Assign Ratings. |
 
@@ -32,7 +32,7 @@ In Assign Ratings and Captions, your answers get rows of their own under the too
 
 ### Skipped photos
 
-A photo you skip leaves the list. **Skipped: Hidden** in the bar, or **Image ▸ Skipped ▸ Hidden**, is the default and also sets aside the photos you move past in the grid with the arrow keys when you answer one further on. **Show Skipped Photos** and **Unskip All Photos** bring skipped photos back. Both are in the **Tool** menu while a tool is open.
+A photo you skip leaves the list. Cull and Assign Ratings have no Skip, so a photo you pass stays in the list until you answer it. In Assign Tags, Assign Albums and Captions, **Skipped: Hidden** in the bar, or **Image ▸ Skipped ▸ Hidden**, is the default and also sets aside the photos you move past in the grid with the arrow keys when you answer one further on. **Show Skipped Photos** and **Unskip All Photos** bring skipped photos back. Both are in the **Tool** menu while a tool is open.
 
 ### Progress
 
@@ -122,7 +122,7 @@ Use **Assign Ratings** to give many photos a star rating. It has **Approve** and
 - **Decline**, or press N, says the suggestion is wrong, so it is not offered again; see [What Approve and Decline do](data-quality.md#what-approve-and-decline-do). **Tool ▸ Decline Suggestion** does the same, and **Edit ▸ Undo** brings the suggestion back.
 - 1 to 5 gives the photo that many stars instead.
 
-To see only unrated photos, turn on **Hide Rated Photos**. A rating waits in **Changes to Write** and becomes the photo's star rating in Apple Photos when you write changes. See [Star ratings](write-back-reference.md#star-ratings). To rate photos by dragging or by key outside this tool, see [Rating](sidebar.md#rating).
+**Tool ▸ Hide Rated Photos** is on at first, so the list has only unrated photos. To see rated ones too, turn it off. A rating waits in **Changes to Write** and becomes the photo's star rating in Apple Photos when you write changes. See [Star ratings](write-back-reference.md#star-ratings). To rate photos by dragging or by key outside this tool, see [Rating](sidebar.md#rating).
 
 ### How Suggested Rating is worked out
 

@@ -22,7 +22,7 @@ The recipe runs on photos that have no location. **Ask ▸ Only New** skips phot
 
 ### Approve or decline the guesses
 
-Open **Data Quality ▸ No Location ▸ Suggested Places**. Suggested Places lists guesses from 80 % at first; you can move the Confidence range. Each photo's chip reads Very Likely (90 % or more), Likely (70 to 90 %) or Possible. See [Suggested Places](locations.md#suggested-places).
+Open **Data Quality ▸ No Location ▸ Suggested Places**. Suggested Places lists guesses from 80 % at first; you can move the Confidence range. Each photo's chip shows the place's name and how sure the guess is, such as "Paris 92 %". Its tooltip says Very likely (90 % or more), Likely (70 to 90 %) or Possible. See [Suggested Places](locations.md#suggested-places).
 
 - To give the photo the place, click **Approve** or press Y.
 - To refuse it, click **Decline** or press N.

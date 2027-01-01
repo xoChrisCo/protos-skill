@@ -64,6 +64,7 @@ The review sheet has these parts:
 | **All**, **Group By**, **Show** and **Search Changes** | **All** selects or deselects the changes that can be written, leaving out those with a newer value in Apple Photos; under **Show** or a search, only the lines shown. **Show** and **Search Changes** narrow the list, and **Group By** regroups it. |
 | A row for each kind of change | A checkbox, the kind, how many of its changes are selected, the photos where that number differs, and one example under **Now** and **After**. Rotations, hiding and deletions also have a pop-up that sets how they are written; see [Write or collect](#write-or-collect). Hiding and deleting have a warning mark. |
 | The changes under a kind | Click a kind's arrow to see its changes, at most 200 a kind; a kind with more ends with a row that says how many show. Grouped another way, or under **Show** or a search, one line over the list reads "Each kind lists its first 200 changes · search to find one". **Search Changes** also finds changes past the first 200. Each change has a checkbox, a thumbnail, **Now**, **After** and a status. With many changes the kinds start closed, and each kind stays open or closed as you last left it. |
+| **Changes to hidden photos** | One row in place of the changes to photos you hid, in Protos or in Apple Photos, while [Locked Rows](privacy.md#locked-rows) keeps them locked. Hiding a photo is one of these changes. The row is selected at first. To see the changes, click **View Changes** and use Touch ID or your password. If a hidden photo is set to move to Recently Deleted, its changes wait until you view them. |
 | **Collected in Albums** | The albums an earlier write filled, one row each, when there are any. |
 | **Include N sensitive photos** | Shows only while sensitive photos wait to go into albums; see [Sensitive photos in albums](#sensitive-photos-in-albums). |
 | Warning line | What Apple Photos cannot undo. **Details** lists what the selected changes do, and the questions Apple Photos will ask. |
@@ -72,6 +73,7 @@ The review sheet has these parts:
 Deselecting a kind's row leaves out every change of that kind. Some changes start deselected or cannot be selected:
 
 - A change that Apple Photos has changed since you made it starts deselected.
+- A change you deselected in an earlier write starts deselected, unless it changes one of your albums. A change that came back from a [copy of your Protos data](backup.md#restore-from-a-copy) starts deselected too.
 - A change that is already done, or whose photo is gone, cannot be selected.
 - A change to a photo from a shared album cannot be selected. Its row reads **Can't Be Written**.
 
@@ -88,7 +90,7 @@ Photos you hid, in Apple Photos or in Protos, never go into an album, and one th
 
 ## Write or collect
 
-Rotations, hiding and deletions each have a pop-up in their row in the review. It sets what **Write** does with that kind of change:
+Rotations, hiding and deletions each have a pop-up in their row in the review. If you see no row for hiding, click **View Changes** first. It sets what **Write** does with that kind of change:
 
 - **Rotate in Photos**, **Hide in Photos** or **Delete in Photos**: Protos rotates the photos, hides them or moves them to Recently Deleted in Apple Photos.
 - **Collect in an Album**: Protos leaves the photos as they are and adds them to an album in the **Protos** folder in Apple Photos. You make the change there yourself.

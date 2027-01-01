@@ -169,7 +169,7 @@ The **Utilities** section has these rows:
 
 | Row | What it lists |
 |---|---|
-| Favorites | Photos you marked as a favorite in Apple Photos |
+| Favorites | Your favorites in Apple Photos, with the changes you made in Protos that wait to be written |
 | Hidden in Protos | Photos you hid in Protos. Apple Photos still shows them until you write the hide. |
 | Changes to Write | Photos with changes waiting to be written to Apple Photos. See [Write Changes to Apple Photos](write-back.md). |
 | Captured by Me | Photos and videos you took yourself, as Apple Photos counts them |

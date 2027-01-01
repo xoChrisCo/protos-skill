@@ -32,7 +32,7 @@ Keys that you add, such as a model server's, are kept in your macOS keychain. Pr
 
 ## Locked Rows
 
-**Settings ▸ General ▸ Locked Rows** asks for Touch ID or your password before the Library rows for **Hidden in Protos**, Identity Documents (ID cards and passports) and Sensitive Photos show their photos. The reports and comparisons of Sensitive Photos runs in AI Studio are locked with them, and so are the Smart Albums that use Identity Documents or Sensitive Photos. The [Command Palette](command-palette.md) also leaves those photos out of its results until you unlock them.
+**Settings ▸ General ▸ Locked Rows** asks for Touch ID or your password before the Library rows for **Hidden in Protos**, Identity Documents (ID cards and passports) and Sensitive Photos show their photos. The reports and comparisons of Sensitive Photos runs in AI Studio are locked with them, and so are the Smart Albums that use Identity Documents or Sensitive Photos. The [Command Palette](command-palette.md) also leaves those photos out of its results until you unlock them. [Write Changes](write-back.md#what-the-review-sheet-shows) shows one row in place of the changes to hidden photos.
 
 The lock covers those places, not every place a photo can appear. The photos of Identity Documents and Sensitive Photos still show in **All Photos**, in search, in People, in exports and in queries you write.
 

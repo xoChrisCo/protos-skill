@@ -65,7 +65,7 @@ Each fix suggests places for the photos in No Location; approve the ones that ar
 3. Select a group.
 4. To give its photos the place, click **Approve**, or press Y. If the place is wrong, click **Decline**, or press N.
 
-A suggestion within 1 km of a saved place joins that place, and approving it assigns the saved place. A declined place is not suggested again for that photo, and the photo shows its next best place at once. Each photo's chip shows the place's name, with a ? after it below 90 %. Its tooltip says Very likely (90 % or more), Likely (70 to 90 %) or Possible.
+A suggestion within 1 km of a saved place joins that place, and approving it assigns the saved place. A declined place is not suggested again for that photo, and the photo shows its next best place at once. Each photo's chip shows the place's name and how sure the guess is, such as "Paris 92 %". Its tooltip says Very likely (90 % or more), Likely (70 to 90 %) or Possible. A place from Location History, or from your answer for a photo nearby, shows no percentage, only a ? below 90 %.
 
 ### Location History
 

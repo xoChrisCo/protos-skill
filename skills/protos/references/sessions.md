@@ -68,7 +68,7 @@ Choose **File ▸ Show Database in Finder**. The command is also in the menu of 
 
 ## Move settings and saved queries to another database
 
-Settings and saved queries belong to one database. To bring them into another database, export them with **File ▸ Export ▸ Export Protos Data…** and import them there with **File ▸ Import ▸ Protos Data or Database…**. See [Export your Protos data to a file](backup.md#export-your-protos-data-to-a-file) and [Import Protos data into this library](backup.md#import-data).
+Most settings, and your saved queries, belong to one database. To bring them into another database, export them with **File ▸ Export ▸ Export Protos Data…** and import them there with **File ▸ Import ▸ Protos Data or Database…**. See [Export your Protos data to a file](backup.md#export-your-protos-data-to-a-file) and [Import Protos data into this library](backup.md#import-data).
 
 ## Related pages
 
