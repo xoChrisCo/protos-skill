@@ -18,7 +18,7 @@ The bar has these parts:
 | A filter | Shows its name, its value and a running count. To change it, click it; a score opens its histogram. To remove it, click its −. |
 | + | Adds a filter. See [Add a filter](#add-a-filter). |
 | Pencil | Opens the Filter Builder. It appears once a filter is applied. See [Combine filters in the Filter Builder](#combine-filters-in-the-filter-builder). |
-| Clear Filters | Removes every filter and keeps the album or query you started from. |
+| Clear Filters | Removes every filter and keeps the album or query you started from. In an album with no filter added, it shows All Photos instead. |
 
 If a result is empty, the grid names the filter that emptied it and offers to remove that filter.
 

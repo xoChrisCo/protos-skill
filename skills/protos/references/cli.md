@@ -35,9 +35,9 @@ The first command makes macOS ask whether your terminal may control Protos, and 
 When a command lacks something, such as a model or stored results, it stops and prints the cause, `Run:` with the exact commands, and `Or in Protos:` with the place in the app:
 
 ```text
-✗ protos: Outfits is not ready to run: Download Outfit S first.
+✗ protos: Outfits is not ready to run: Download SigLIP 2 Base first.
   Run:           1. protos models download <model id>
-                 2. protos jobs start outfits --now
+                 2. protos jobs start default.outfits --now
   Or in Protos:  AI Studio ▸ Recipes ▸ Outfits ▸ Run
 ```
 
@@ -154,7 +154,7 @@ protos sync ~/Pictures/Protos/Laptop.protos
 | `protos jobs start RECIPE --now` | Queues a recipe run. Without `--now`, it opens the Run dialog. |
 | `protos models download ID` | Downloads a model. |
 | `protos queries run NAME` | Runs a saved query from Data Studio. |
-| `protos tables import FILE` | Makes a table from a file. |
+| `protos tables import FILE` | Makes a table from a file. With Protos from the Mac App Store, the file must be in your Pictures folder. |
 
 ## Use protos in scripts
 

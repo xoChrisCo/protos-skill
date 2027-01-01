@@ -368,7 +368,7 @@ Analytics charts your library on 16 pages with 188 built-in cards. Choose **Go �
 
 ## <a id="profile-any-column"></a>Data Studio
 
-Data Studio runs SQL on your library's database. Choose **Go ▸ Data Studio** (⌘4) to open it on its **Database** page.
+Data Studio runs SQL on your library's database. Choose **Go ▸ Data Studio** (⌘4) to open it. The first time, it shows its **Database** page.
 
 | Feature | What it does | Help page |
 |---|---|---|
@@ -408,7 +408,7 @@ Scripts and commands act on the front library window of the running app. They ch
 | Install the tool | Installs with Homebrew (`brew install xochrisco/protos/protos`), which puts `protos` on your PATH. The tool needs the app: it drives Protos through Apple events, starts it if it is not running, and waits up to two minutes for its window. The first command makes macOS ask whether your terminal may control Protos. | [Install the tool](cli.md#install-the-tool) |
 | Every menu item as a command | Runs any menu item as `protos MENU ACTION [VALUE]`, such as `protos view zoom-in`, with the same result as choosing it. `protos actions` lists them, and `protos choices ACTION` lists the values an item takes. | [Menu Actions on the Command Line](reference-cli-menu-actions.md) |
 | Output and exit codes | Prints a table, JSON (`-o json`) or CSV (`-o csv`), or writes it to a file with `--to`. The exit code is 0 for success, 1 for a failure, 2 for a command it did not understand, 69 when the app cannot be reached, 77 for a missing macOS permission, 78 when something must be set up first, and 130 for Control-C. | [Read the exit code](cli.md#read-the-exit-code) |
-| Read-only SQL from a shell | Runs one read-only SQL statement on the front library with `protos sql`, as Data Studio does, and runs saved queries with `protos queries run`. Both leave out hidden photos unless you add `--include-hidden`. | [Run SQL and read Analytics](cli.md#run-sql-and-read-analytics) |
+| Read-only SQL from a shell | Runs one read-only SQL statement on the front library with `protos sql`, as Data Studio does, and runs saved queries with `protos queries run`. Both leave out hidden photos unless you add `--include-hidden` or the statement reads the table `ai_user_tag`. | [Run SQL and read Analytics](cli.md#run-sql-and-read-analytics) |
 | AppleScript | Has five commands in the Protos Suite: `count photos`, `apply filter`, `get setting`, `export` and `run command line`. Open the dictionary in Script Editor with **File ▸ Open Dictionary…**. The first time, macOS asks whether the app that runs the script may control Protos. | [Control Protos with AppleScript](automation.md#control-protos-with-applescript) |
 | Copy Context for AI | **Help ▸ Copy Context for AI** copies what an AI chat needs to know to write SQL for your library. `protos help --llm` prints a brief for writing scripts. The purple wand beside some text fields has its own **Copy Context for AI** for that field. | [Let an AI assistant write the script](automation.md#let-an-ai-assistant-write-the-script) |
 | Help for AI assistants | Gives an assistant the facts about Protos: [/ai](https://protos.photos/ai.md) is a page to hand to any assistant, and [/protos.skill](https://protos.photos/protos.skill) is one file for Claude that holds the help, the database schema and the command-line reference, so it can answer how-to questions and write SQL, filter conditions and `protos` commands. | [Scripting and Automation](automation.md) |

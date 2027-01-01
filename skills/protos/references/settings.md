@@ -193,7 +193,7 @@ The Background Tasks pane sets when Protos prepares pages automatically and how 
 | **Run at once** | How many tasks run together, from 1 to 4. Tasks split the Mac's CPU cores between them, so more at once rarely finishes sooner. |
 | **Retry** | If a model's answer can't be read, Protos asks again, from Off to 5 times. |
 | **Stop waiting** | If a model says nothing for 15 or 30 seconds, or 1, 2 or 5 minutes (or Never), Protos restarts it, and the photo it was on counts as failed. A background model that has been silent for half the limit first gets normal priority, because a busy Mac can starve background work, and its silence is counted again from that point. Only a model still silent after that is restarted. Loading a model doesn't count. |
-| **Resume** | What tasks that a crash interrupted do when the app opens: On resumes them, Ask offers to, Off leaves them waiting. Tasks running when you quit always carry on. |
+| **Resume** | What tasks that a crash interrupted do when the app opens: On resumes them, Ask offers to, Off leaves them waiting. If a recipe that asks a model was running when you quit, its run always carries on when you open Protos again. So does an enrichment you started, unless it runs on all photos again. An export, an import or an update from Apple Photos stops when you quit, so start it again. |
 | **Keep Awake** | Stops the Mac sleeping when idle while a task runs. The display still sleeps. |
 
 Defaults: [Settings Options](reference-settings.md#options-in-background-tasks).

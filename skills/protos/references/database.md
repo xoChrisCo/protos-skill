@@ -38,7 +38,7 @@ Choose **File ▸ Library Info** to open a small window about the front library.
 
 ## See what takes space and clean up
 
-The **Database** row is the first row in Data Studio's sidebar, and its page is the one Data Studio opens on. To open it, choose **Query ▸ Show Database**, or click **Show in Data Studio** in **File ▸ Library Info**. The page has these parts, from the top:
+The **Database** row is the first row in Data Studio's sidebar, and Data Studio opens on its page the first time, or if you left it there. To open it, choose **Query ▸ Show Database**, or click **Show in Data Studio** in **File ▸ Library Info**. The page has these parts, from the top:
 
 - The intro card gives the size of library.db, its table and row counts, and when it was last updated. The file line under it shows the path, the journal mode and **Show in Finder**. See [The two extra files beside library.db](#the-two-extra-files-beside-librarydb).
 - **Write SQL** takes a question and writes the query for you. **Start With** offers six example queries. **Recent** and **My Queries** list your last runs and your saved queries. See [Data Studio](data-studio.md).

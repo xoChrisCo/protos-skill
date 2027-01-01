@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Data Studio runs SQL queries on your library's database, for questions the Library's filters cannot express, such as "the sharpest photo of each year". To open it, choose **Go ▸ Data Studio** or press ⌘4. It opens on its **Database** page, with **Write SQL**, **Start With** and **Recent**; see [See what takes space and clean up](database.md#see-what-takes-space-and-clean-up). You write the question in SQL, the language for asking a database, or have an AI Helper write it for you. The answer comes back as a table, and you can open its photos in the Library or turn it into a chart in Analytics.
+Data Studio runs SQL queries on your library's database, for questions the Library's filters cannot express, such as "the sharpest photo of each year". To open it, choose **Go ▸ Data Studio** or press ⌘4. The first time, or if you left it there, it opens on its **Database** page, with **Write SQL**, **Start With** and **Recent**; see [See what takes space and clean up](database.md#see-what-takes-space-and-clean-up). You write the question in SQL, the language for asking a database, or have an AI Helper write it for you. The answer comes back as a table, and you can open its photos in the Library or turn it into a chart in Analytics.
 
 *Picture: Data Studio with a short SQL query in the editor, counting photos by year, and its rows in the table under it.*
 
@@ -29,7 +29,7 @@ The grid shows the first 2 000 rows of a result. A column named `thumbnail`, or
 
 ## Include hidden photos
 
-A query leaves out photos you hid in Apple Photos or in Protos. To read them too, select **Include Hidden Photos** above the result, or choose **Query ▸ Include Hidden Photos**. Protos may ask for Touch ID or your password, then runs the query again.
+A query leaves out photos you hid in Apple Photos or in Protos. To read them too, select **Include Hidden Photos** above the result, or choose **Query ▸ Include Hidden Photos**. Protos may ask for Touch ID or your password, then runs the query again. A query that reads the table `ai_user_tag` turns it on by itself.
 
 It turns off when you quit, and when hidden photos lock again. A result that has them is then covered until you turn it back on.
 

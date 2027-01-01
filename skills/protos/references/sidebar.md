@@ -65,7 +65,7 @@ To rate photos from the sidebar:
 
 Each drop is one step for **Edit ▸ Undo**.
 
-You can also rate the selected photos with the keyboard. Press 1 to 5 to give a rating and 0 to clear it. Press ⌘⌫ to mark a photo for deletion, or to unmark it. **Image ▸ Rating** has the same commands.
+You can also rate the selected photos with the keyboard. Press 1 to 5 to give a rating and 0 to clear it. Press ⌘⌫ to mark a photo for deletion, or to unmark it. **Image ▸ Rating** has the same ratings, and **Image ▸ Mark for Deletion** marks or unmarks the photo.
 
 A rating reaches Apple Photos when you write changes; see [Star ratings](write-back-reference.md#star-ratings). Marked for Deletion deletes nothing. It is a mark you can filter on.
 
