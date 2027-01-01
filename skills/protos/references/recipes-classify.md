@@ -56,7 +56,7 @@ Subject or Bystander says what part each named person plays in a photo: its Subj
 
 For each named person, Protos draws a red box on their face and asks the model about that person. The model sees the whole photo with the red box, with nothing cropped or dimmed. Subject means the photo is of them, alone or as one of the people it is of. Companion means they are with the subject and in the picture, but not what it is of. Bystander means they are in the frame by chance. A photo counts as Subject when anyone in it is its subject, so group photos have several subjects.
 
-A face is Not Applicable when the person in the red box cannot be made out. The recipe runs best on Qwen3.5 27B, which needs about 17 GB of memory. On a Mac that can't hold that model, Qwen3-VL 4B keeps nearly every subject, but finds a third of the bystanders instead of two thirds.
+A face is Not Applicable when the person in the red box cannot be made out. The recipe runs best on Qwen3.5 27B, which needs about 18 GB of memory. On a Mac that can't hold that model, Qwen3-VL 4B keeps nearly every subject, but finds a third of the bystanders instead of two thirds.
 
 ## <a id="in-sql"></a>Where the answers are stored
 

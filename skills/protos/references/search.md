@@ -54,7 +54,7 @@ The **Make keywords for better search** recipe in AI Studio writes a caption and
 
 The keywords include specific names such as "golden retriever", and broader words above them such as "dog", "pet" and "animal", so a search for "animal" finds the photo. They also include synonyms like "couch" for "sofa", activities, counts like "group of five", and the setting and style.
 
-The recipe takes about 2 seconds a photo, so 10 000 photos take about 6 hours. It runs in the background, and search uses the keywords finished so far.
+The recipe takes about 2 seconds a photo on an M5 Max, so 10 000 photos take about 6 hours. On a smaller chip it can take several times longer. It runs in the background, and search uses the keywords finished so far.
 
 Info's **Search Keywords** section lists a photo's keywords by kind. To search for a keyword, click it. A photo found only by a keyword says so in Search Match, for example "has the search keyword 'golden retriever'".
 

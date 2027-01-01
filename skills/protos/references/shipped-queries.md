@@ -41,7 +41,7 @@ The **Examples** group, and the recipes' queries, by what they find:
 
 ### What Needs Fixing looks for
 
-**Needs Fixing** goes by Apple's own scores, and a photo needs to fail only one of three cut-offs to show up. Each cut-off catches about the worst 1 % of photos on that score:
+**Needs Fixing** goes by Apple's own scores, and a photo needs to fail only one of three cut-offs to show up. How many photos each cut-off catches depends on your library. The cut-offs are fixed, and meant to catch only the worst photos on each score:
 
 - Crooked: `camera_tilt` below −15.
 - Dark and badly exposed: `low_light` above 80 and `exposure` below 30.

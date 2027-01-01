@@ -40,7 +40,7 @@ Make keywords for better search gives every photo 30 to 60 keywords and a one-li
 
 Each keyword also adds its everyday synonyms and the broader words above it (golden retriever: dog, domestic animal, animal), so a search for "pet" or "food" finds the photo. Search uses what the run has finished so far, so results improve while it runs. See [Search](search.md).
 
-The recipe is slow: it takes about 2 seconds a photo, so a large library takes days. It runs in the background. Keywords describe only what is visible, with no people's names and no guessed feelings.
+The recipe is slow: it takes about 2 seconds a photo on an M5 Max, so a large library takes days. On a smaller chip it can take several times longer. It runs in the background. Keywords describe only what is visible, with no people's names and no guessed feelings.
 
 In a test of 30 searches on 499 photos, word search and meaning search together found 236 of 297 relevant photos, and 258 with these keywords added.
 
@@ -62,7 +62,7 @@ Style describes the outfit of the main person in a photo: the outfit in a senten
 
 The style is one of 17, each with a short look the model reads: Casual, Smart Casual, Business, Formal / Black Tie, Streetwear, Athleisure, Sporty, Outdoor, Bohemian, Vintage, Minimalist, Preppy, Alternative, Traditional / National, Uniform / Workwear, Swimwear and Loungewear. Runs before this list wrote the style in their own words; Protos maps each of those answers to the nearest entry, by the words it uses or else by meaning, and keeps the original text. So older photos show a list entry with no new run, and you can correct one in Review.
 
-It reads photos Apple found people in (the query **Photos with People**). It takes about 2 seconds a photo. The model writes the outfit sentence first, because judgments such as palette and season come out better once the description is written.
+It reads photos Apple found people in (the query **Photos with People**). It takes a few seconds a photo on an M5 Max. On a smaller chip it can take several times longer. The model writes the outfit sentence first, because judgments such as palette and season come out better once the description is written.
 
 ### <a id="stereotype"></a>Stereotype
 

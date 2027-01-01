@@ -19,7 +19,7 @@ Estimated Age estimates an age from each face and compares it with the person's 
 | Where you see it | **Analytics ▸ Person ▸ Estimated Age**, and the `estimated_age` tag on each photo in a query |
 | Needs | The SigLIP 2 Base model downloaded (EmbeddingGemma 2 or So400m also work), and a birth date for each person, set in **Settings ▸ People** |
 | Reads | Each named person's face, cropped at twice the face's size from the Apple Photos preview |
-| Accuracy | In a test on 6 000 faces of 20 people, one person's estimates spread by about 5 years around their usual gap. It found 82 % of the faces under 18. It reads about 70 000 faces in about 4 minutes. |
+| Accuracy | In a test on 6 000 faces of 20 people, one person's estimates spread by about 5 years around their usual gap. It found 82 % of the faces under 18. It reads about 70 000 faces in about 4 minutes on an M5 Max. On a smaller chip it can take several times longer. |
 
 The difference between the two is the gap that Analytics charts. Protos compares the crop with descriptions such as "a face of a 30 year old person" for every age from 0 to 100. The estimate is the average of those ages, weighted by how well each fits, and is shown in whole years. The real age comes from the birth date and the date taken, so you do not answer anything. Read a person's trend rather than one photo, because make-up, light or a filter can shift one estimate by years.
 
@@ -30,7 +30,7 @@ Odd Moments finds the photos where a person was caught in an unusual moment: mid
 | Fact | Detail |
 |---|---|
 | Where you see it | **Analytics ▸ Person ▸ Odd Moments**, which shows each person's most unusual few |
-| Needs | The SigLIP 2 So400m or Base model downloaded, and a birth date for each person (**Settings ▸ People**). It reads people who were 3 or older that day and whose face fills at least 5 % of the photo. |
+| Needs | The SigLIP 2 So400m or Base model downloaded, and a birth date for each person (**Settings ▸ People**). It reads people who were 3 or older that day and whose face fills at least 5 % of the photo's longer side. |
 | Reads | Each person's head and shoulders, cropped from the Apple Photos preview, with the SigLIP 2 So400m model, or the smaller SigLIP 2 Base when So400m is not downloaded. A run keeps the size it started on. |
 | Accuracy | On people it never learned from, about half of each person's four highest-scoring faces were judged Odd or Very Odd by a person. |
 
@@ -47,7 +47,7 @@ Outfits reads what each named person wears and how their hair is: the main garme
 | Where you see it | **Analytics ▸ Person**, which shows what a person wears and how it changes over the years |
 | Needs | The SigLIP 2 Base or EmbeddingGemma 2 model downloaded, and a birth date for each person (**Settings ▸ People**). It reads the face of every person aged 3 or older, alone or with others, if the face fills at least 4 % of the photo's longer side and has room for the body below it. |
 | Reads | The upper body around the face, cropped from the Apple Photos preview |
-| Accuracy | On faces it was not trained on, it named the main garment right 75 % of the time for a person alone and 66 % with others. It reads about 440 faces a second. |
+| Accuracy | On faces it was not trained on, it named the main garment right 75 % of the time for a person alone and 66 % with others. It reads about 440 faces a second on an M5 Max. A smaller chip can be several times slower. |
 
 A face whose clothes cannot be seen is Not Applicable. Babies and toddlers are left out, because their clothes say little.
 
@@ -62,7 +62,7 @@ Smile scores how big the smile is on each face, shown for example as "3.2 · Big
 | Fact | Detail |
 |---|---|
 | Where you see it | **Library ▸ People ▸ Smile** and **Info ▸ AI Model Scores** |
-| Needs | **Embed Faces**, and a birth date for each person, which you set in **Settings ▸ People**. Faces under 4.5 % of the photo are skipped, because they are too small to read an expression. |
+| Needs | **Embed Faces**, and a birth date for each person, which you set in **Settings ▸ People**. Faces under 4.5 % of the photo's longer side are skipped, because they are too small to read an expression. |
 | Reads | Each face's embedding from **Embed Faces** (SigLIP 2 on the tight face crop) |
 | Accuracy | On 39 faces answered by hand, Smile scored 85 % within one step of the answer. |
 
@@ -85,7 +85,7 @@ Crying Face scores how likely each face shows crying, from 0 to 100 %.
 | Fact | Detail |
 |---|---|
 | Where you see it | **Library ▸ People ▸ Crying Face** and **Info ▸ AI Model Scores** |
-| Needs | **Embed Faces**, and a birth date for each person, which you set in **Settings ▸ People**. Faces under 4.5 % of the photo are skipped. |
+| Needs | **Embed Faces**, and a birth date for each person, which you set in **Settings ▸ People**. Faces under 4.5 % of the photo's longer side are skipped. |
 | Reads | Each face's embedding from **Embed Faces** |
 | Accuracy | In a test on 204 faces answered by hand, 5 of its top 10 faces were crying. |
 
@@ -98,7 +98,7 @@ Silly Face scores how likely each face is a face pulled on purpose, from 0 to 10
 | Fact | Detail |
 |---|---|
 | Where you see it | **Library ▸ People ▸ Silly Face** and **Info ▸ AI Model Scores** |
-| Needs | **Embed Faces**, and a birth date for each person, which you set in **Settings ▸ People**. Faces under 4.5 % of the photo are skipped. |
+| Needs | **Embed Faces**, and a birth date for each person, which you set in **Settings ▸ People**. Faces under 4.5 % of the photo's longer side are skipped. |
 | Reads | Each face's embedding from **Embed Faces** |
 | Accuracy | In a test on 204 faces answered by hand, all of its top 10 faces were silly faces. |
 
