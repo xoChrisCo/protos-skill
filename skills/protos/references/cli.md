@@ -51,7 +51,7 @@ These stop with exit code 69:
 - `import`: import in Apple Photos with **File ▸ Import…** instead.
 - `export --prune`: run it without `--prune`, and the old files stay where they are.
 
-`export` into a folder you have never chosen in the app stops with exit code 78. Export there once from the app, then run the command again.
+`export` into a folder you have never chosen in the app stops with exit code 78. Export a photo there once from the app, with **Remember Settings in the Folder** off under **Advanced Options**, then run the command again.
 
 ### Write a command
 
@@ -140,7 +140,7 @@ See [Export Photos](export.md) for the same function in the app.
 
 ### Compare and sync two libraries
 
-`protos compare [A] B` compares the databases of two libraries and changes nothing. `protos sync A.protos` brings library A's Protos data into the front window's library; it prints the plan until you add `--yes`, and changes what Protos stores, not Apple Photos:
+`protos compare [A] B` compares the databases of two libraries and changes nothing. `protos sync A.protos` brings library A's Protos data into the front window's library; it prints the plan until you add `--yes`. Protos then asks in its own window, and stops if nobody answers within 5 minutes. It changes what Protos stores, not Apple Photos:
 
 ```sh
 protos sync ~/Pictures/Protos/Laptop.protos

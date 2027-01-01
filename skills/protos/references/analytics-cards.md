@@ -167,12 +167,12 @@ A chosen label's page has these cards, in the sections **When**, **Where**, **Ho
 
 | Card | What it shows |
 |---|---|
-| Over the Years | The label's share of each year's photos. The dashed line is its share of every year's. |
+| Over the Years | The label's share of each year's photos. The dashed line is its share over all the years it appears in. |
 | Every Day | Photos with the label per day, one row a year, as on Time. |
 | Where, by Area | Photos with the label per area of about 10 km, brighter for more. |
 | Photos per Country | Photos with the label in each country, most first. |
 | Cities | Photos with the label in each city, most first. |
-| Best … by Year | The share of each year's scored photos with the label in your top 10 % for the score you choose. The dashed line is 10 %, an average year. |
+| Best … by Year | The share of each year's scored photos with the label in your top 10 % for the score you choose. The dashed line is 10 %, an average year. Years with fewer than 30 scored photos are left out. |
 | People | The named people in the label's photos most often. With none, the card says "No named people in its photos". |
 | Cameras over Time | Each year's photos with the label by camera: that year's most used, the rest as Other. |
 
@@ -203,11 +203,11 @@ Clicking a card opens the photos behind it in the Library:
 | Year Rings | The months around a circle, one ring per year with the oldest in the middle, each month in its color. | A month opens its photos. |
 | Light | How bright your photos are by hour of day and by month. Three records sit under the plots: **Brightest Week**, **Most Colorful Day** and **Darkest Month**. Each record needs at least 20 photos. | A point or a record opens its photos. |
 | Dominant Hue | Photos counted by their main hue. Choose **Wheel** for one wheel, or **By Year** for a curve per year. | A slice or a curve opens the photos of that hue. |
-| Colorfulness | How vivid photos are, from 0 (gray) to 100 (vivid), as an average by year and as a spread of all photos. | A year or a band opens its photos. |
+| Colorfulness | How vivid photos are, from 0 (gray) to 100 (vivid), as an average by year and as a spread of all photos. The average leaves out years with fewer than 20 photos. | A year or a band opens its photos. |
 | Dominant Palette | Real colors from your photos, each as wide as its share and sorted by hue. Grays, black and white sit in a thin line under each row. **Show** picks **Year**, **Place** or **Over Time**. | A color opens the photos of that year or country that have it. |
 | What People Wear | Clothing colors on named people, which the Outfits recipe in AI Studio reads. Choose **Everyone**, or **One Person by Year** and pick the person. Until Outfits has run, the card says **Outfits Hasn't Run** and offers to run it. See [Recipes](recipes.md). | A color opens those photos. |
 | Places in Color | The palette of each place. Choose **Countries** for the countries with the most photos, or **Trips** for the largest trips. | A color opens that place's photos that have it. |
-| Red, Green and Blue | The average of each channel across your photos. **By Year** shows it per year; **Balance** shows how each photo splits between red, green and blue. By Year starts at the first year after which no gap is longer than two years, so a few early scans do not stretch the lines. | A year, or a point on Balance, opens its photos. |
+| Red, Green and Blue | The average of each channel across your photos. **By Year** shows it for each year with 20 photos or more; **Balance** shows how each photo splits between red, green and blue. By Year starts at the first year after which no gap is longer than two years, so a few early scans do not stretch the lines. | A year, or a point on Balance, opens its photos. |
 | Color Wheel | Photos as dots at their hue around the wheel, at most 60 000; gray photos have none. Toward the center a dot is grayer (**Standout**) or darker (**Typical**); toward the edge it is more vivid or brighter. | Drag around a slice to open the photos of those hues. |
 | Photos by Color | A grid with hue across and brightness down. Each cell shows the photo whose average color is closest to the cell's color. | A cell opens that photo. |
 | Warmth and White Balance | How blue-cool or amber-warm your photos are, by year, by hour and for your cameras with the most photos. | A year, an hour or a camera opens its photos. |
@@ -231,7 +231,7 @@ Camera shows one camera. It opens when you choose a camera on Gear.
 
 | Card | What it shows |
 |---|---|
-| Photos over the Years | Each month's photos from this camera and from every other camera. Relative shows its share. |
+| Photos over the Years | Each month's photos from this camera, beside all the photos not from it. Relative shows its share. |
 | Firsts and Lasts | Gaps, streaks and the busiest day in its photos. |
 | Best … Among Your Cameras | The share of each camera's scored photos in your top 10 % for the score you choose, for cameras with 50 scored photos or more. |
 | Kinds of Photo | Photos and videos from this camera, by kind. A photo can be several kinds. |
@@ -248,7 +248,7 @@ Camera shows one camera. It opens when you choose a camera on Gear.
 | Where, by Area | Photos per area of about 10 km, brighter for more. |
 | Photos per Country | Its photos in each country, most first. |
 | Cities | Its photos in each city, most first. |
-| Best … by Year | The share of each year's scored photos in your top 10 % for the score you choose. The dashed line is 10 %, an average year. |
+| Best … by Year | The share of each year's scored photos in your top 10 % for the score you choose. The dashed line is 10 %, an average year. Years with fewer than 30 scored photos are left out. |
 | Faults over Time | The share of each year's photos that are Blurry or Badly Exposed, or have closed eyes. Years with under 20 photos are left out. |
 
 ## Lens
@@ -272,7 +272,7 @@ Lens shows one lens. It opens when you choose a lens on Gear. Its cards are Came
 | Where, by Area | Photos per area of about 10 km, brighter for more. |
 | Photos per Country | Its photos in each country, most first. |
 | Cities | Its photos in each city, most first. |
-| Best … by Year | The share of each year's scored photos in your top 10 % for the score you choose. The dashed line is 10 %, an average year. |
+| Best … by Year | The share of each year's scored photos in your top 10 % for the score you choose. The dashed line is 10 %, an average year. Years with fewer than 30 scored photos are left out. |
 | Faults over Time | The share of each year's photos that are Blurry or Badly Exposed, or have closed eyes. Years with under 20 photos are left out. |
 
 ## <a id="read-the-sources-and-videos-pages"></a>Sources
@@ -357,14 +357,14 @@ Search shows one search from Usage, with its matching photos at the top. It open
 
 | Card | What it shows |
 |---|---|
-| Matches over the Years | The search's share of each year's photos. The dashed line is its share of every year's. |
+| Matches over the Years | The search's share of each year's photos. The dashed line is its share over all the years it appears in. |
 | Top Scene Labels | What Apple Photos names in its photos, by number of photos. |
 | Words in Its Photos | Words found in the text of two or more of its photos, three letters or longer, with names left out. It is hidden when fewer than three words are found. |
 | Every Day | Its photos per day, one row a year, as on Time. |
 | Where, by Area | Its photos per area of about 10 km, brighter for more. |
 | Photos per Country | Its photos in each country, most first. |
 | Cities | Its photos in each city, most first. |
-| Best … by Year | The share of each year's scored photos among its photos in your top 10 % for the score you choose. The dashed line is 10 %, an average year. |
+| Best … by Year | The share of each year's scored photos among its photos in your top 10 % for the score you choose. The dashed line is 10 %, an average year. Years with fewer than 30 scored photos are left out. |
 | People | The named people in its photos most often. With none, the card says "No named people in its photos". |
 | Cameras over Time | Each year's photos among its photos by camera: that year's most used, the rest as Other. |
 

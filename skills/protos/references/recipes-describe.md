@@ -8,7 +8,7 @@ A Describe recipe writes short text about each photo, or each face, in named fie
 
 ## How a Describe recipe answers
 
-The model fills in one field at a time, such as a caption or a year, and each field has its own instruction. You see the answers in Info, in the recipe's AI Album, and in filters and search. A photo the recipe does not apply to is Not Applicable. To run a recipe, see [Run a recipe](recipes.md#run-a-recipe).
+The model fills in one field at a time, such as a caption or a year, and each field has its own instruction. You see the answers in Info and in the recipe's AI Album, and you can filter by its tags and captions. Search looks for your words only in the answers of **Suggested Title** and **Make keywords for better search**. With **Include Synonyms and Narrower Words** on, a broad word can also match a recipe's tags. A photo the recipe does not apply to is Not Applicable. To run a recipe, see [Run a recipe](recipes.md#run-a-recipe).
 
 ## Activities
 
@@ -80,7 +80,7 @@ Suggest Tags proposes tags for the photos you select, and you approve or decline
 4. Start the run.
 5. Review the answers. To approve a photo's tags, press Y. To decline them, press N.
 
-Protos keeps approved suggestions, and you can search and export them. Approving them does not write them to Apple Photos.
+Protos keeps approved suggestions. You can filter by them and export them, but search does not look for your words in them. Approving them does not write them to Apple Photos.
 
 ### Limit tag suggestions to your keywords
 

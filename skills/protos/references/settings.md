@@ -102,7 +102,7 @@ To set a person's dates, see [Set a person's birth and death dates](people.md#se
 
 You can also change the name Protos shows for a person. Resetting display names brings back the names from Apple Photos.
 
-**Albums in Apple Photos** keeps an album for each named person. Its **Album** column keeps or drops one person's album. See [People and Faces](people.md#write-person-albums-to-apple-photos).
+**Albums in Apple Photos** keeps an album for each named person. Its **Album** column keeps or drops one person's album. An album you turn off is deleted from Apple Photos the next time you write changes, and its photos stay. See [People and Faces](people.md#write-person-albums-to-apple-photos).
 
 **Me** chooses which person is you, so an AI Helper reads "me" in a question such as "photos of only me" as that person. **Me** is dimmed until you have named people in Apple Photos.
 
@@ -152,7 +152,7 @@ Defaults: [Settings Options](reference-settings.md#options-in-models).
 
 ## Processing
 
-The Processing pane lets Protos read your photos while your Mac is idle, and new photos as they arrive. The work runs only while Protos is open and shows in Background Tasks. Idle work stops while you use your Mac; reading new photos can go on. Nothing downloads automatically.
+The Processing pane lets Protos read your photos while your Mac is idle, and new photos after an update. The work runs only while Protos is open and shows in Background Tasks. Idle work stops while you use your Mac; reading new photos can go on. Nothing downloads automatically.
 
 *Picture: The Processing pane of Settings: the models that embed new photos and faces, the Run When Idle switch, and each recipe's Run When Idle and Run on Import switches* Processing sets which models embed new photos and which recipes run on import and while your Mac is idle.
 
@@ -164,7 +164,7 @@ The Processing pane lets Protos read your photos while your Mac is idle, and new
 | Switch | What it does |
 |---|---|
 | **Run When Idle** | Reads the older photos in the recipe's Recommended Library Filter while your Mac is idle, in turns of about 30 minutes. |
-| **Run on Import** | Reads new photos as they arrive. With only Run When Idle on, new photos wait for the next idle time. |
+| **Run on Import** | Reads the photos that are new since the last update. With **Prepare** on **When the Mac is idle and on power** (the default), most recipes wait until your Mac is idle. With **While you use Protos**, they start at once. With only Run When Idle on, new photos wait for the next idle time. |
 
 The recipes that read embeddings start with both switches on, including the face recipes Estimated Age, Odd Moments and Outfits. The other recipes start with both off, except Fingerprints and Photo File Info, which start with **Run on Import** on. **Restore Defaults** puts every switch back to that. A warning under a recipe says why it cannot run yet, with a button that fixes it, such as **Embed With** or **Show in AI Studio**. When **Prepare** in [Background Tasks](#background-tasks) is **Only when you ask**, nothing runs automatically. The same switches are in [the Recipes table](recipes.md#the-recipes-table).
 
@@ -252,7 +252,7 @@ Each library keeps its own settings inside its .protos package, such as the Glob
 
 Use **Export Settings…** and **Import Settings…** only to copy settings to another library or to keep a copy.
 
-To export, click **Export Settings…**. Protos writes the settings in its settings files to one JSON file. Not included are **Use Apple Maps**, **Locked Rows**, **Hide in Analytics**, **Look Up Addresses with Apple Maps**, **New Place Radius**, **Exported Images**, **Me**, **Albums in Apple Photos**, and the models and **Copy of Data** folders.
+To export, click **Export Settings…**. Protos writes the settings in its settings files to one JSON file. Not included are **Use Apple Maps**, **Locked Rows**, **Hide in Analytics**, **Look Up Addresses with Apple Maps**, **New Place Radius**, **Exported Images**, **Me**, **Albums in Apple Photos**, **Thumbnails**, **Library to Open**, and the models and **Copy of Data** folders.
 
 To import:
 

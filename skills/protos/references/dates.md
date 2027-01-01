@@ -89,7 +89,7 @@ The Life Dates check and the Ages and Life Dates clue need birth and death dates
 
 **Camera Clock** finds a camera, other than a phone, whose clock was off for a whole import (all the photos you brought in together). It matches that camera's photos to phone photos that look nearly the same and were taken within two days. If most pairs agree on one shift of 15 minutes or more, it suggests that shift for every photo of the import. It leaves out a photo whose date no longer matches the date in its file, because someone or something has already changed it. A reason reads like "Nikon Z6's clock ran 45 min behind for 240 photos".
 
-Approving or declining one photo covers the whole import. Approve sets each photo's date to its corrected minute, in one undo step named "Shift Clock for 240 Photos".
+Approving or declining one photo covers all the photos that camera has in the import. Hidden photos, photos a Global Filter leaves out and photos you gave a date are not changed. Approve sets each photo's date to its corrected minute, in one undo step named "Shift Clock for 240 Photos".
 
 ### Photo of a Photo
 

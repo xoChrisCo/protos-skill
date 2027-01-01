@@ -118,7 +118,7 @@ These options are not in a Settings pane. Most are changed on an enrichment's or
 
 | Option | Meaning | Values | Key | Default |
 |---|---|---|---|---|
-| Console Level | The level the Console shows when the app opens; Protos records every level whatever you choose. | One of: Errors, Info, Debug | `advanced.console_level` | `info` |
+| Console Level | The level the Console shows when the app opens; Protos records every level whatever you choose. | One of: Errors, Warnings, Info, Debug | `advanced.console_level` | `info` |
 
 ## Options set from View ▸ Compare Details
 

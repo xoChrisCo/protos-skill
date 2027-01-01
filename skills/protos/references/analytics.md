@@ -120,7 +120,7 @@ To return to the page as you left it, do one of these:
 
 Protos remembers the format you chose last. In JSON, each card also carries the SQL it ran and the filter it ran under.
 
-To move your cards to another library, use **File ▸ Export Page Cards…** or **File ▸ Export All Analytics Cards…**. These commands save the cards and their queries, not the numbers.
+**File ▸ Export Page Cards…** and **File ▸ Export All Analytics Cards…** save the cards and their queries in a JSON file, not the numbers. Protos cannot read that file back. To take the cards you added to another library, use [Export Protos Data](backup.md).
 
 ## Make a PDF report
 

@@ -71,4 +71,4 @@ Two enrichments read original files, and can first download one that is only in 
 - **Video Media Info** has **Download missing videos from iCloud**, on by default. Protos shows the total size and asks before it downloads.
 - **Photo File Info** has **Download photos with no camera from iCloud**, on by default, and **Also download photos with a camera**, off by default.
 
-When a switch is off, the enrichment reads only the originals already on your Mac. Apple Photos keeps the originals it downloads, and frees the space when your Mac runs short.
+When a switch is off, the enrichment reads only the originals already on your Mac. With the switch off, choose **Remaining Photos** under **Run On**, or **Remaining Videos** for Video Media Info. If you run on all of them again, Protos replaces the earlier result of an original that is now only in iCloud with an empty one. Apple Photos keeps the originals it downloads, and frees the space when your Mac runs short.

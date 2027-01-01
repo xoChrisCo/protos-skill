@@ -36,7 +36,7 @@ The **View** menu has seven layouts:
 - **as Faces** (⌃⌘4) shows every face in the photos that the sidebar and the Filter Bar choose.
 - **as Map** (⌃⌘5) shows the photos on a map. See [Places and the Map](places.md).
 
-While a Curation or Data Quality tool is open, **as Years** and **as Months** are dimmed. To use them, close the tool first.
+While a Curation or Data Quality tool is open, **as Years**, **as Months**, **as Faces** and **as Map** are dimmed. To use them, close the tool first.
 
 To sort the grid, or group photos under headings, see [Sort and Group Photos](sorting.md).
 

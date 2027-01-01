@@ -91,7 +91,7 @@ Your Apple Photos albums, Smart Albums and folders come into Protos when it open
 
 A folder holds albums and opens or closes. It is not a set of photos.
 
-An album you delete in Apple Photos stays in Protos if you changed it in Protos. It is marked "Deleted in Apple Photos; kept here and will not sync". If you renamed an album in both places, your name stays and waits in **Changes to Write**: writing it keeps your name, and **Revert Change** takes the one from Apple Photos.
+An album you delete in Apple Photos also goes from Protos at the next update, even one you made in Protos and added to Apple Photos. It stays only if a change you made to it still waits to be written. Then it is marked "Deleted in Apple Photos; kept here and will not sync". If you renamed an album in both places, your name stays and waits in **Changes to Write**: writing it keeps your name, and **Revert Change** takes the one from Apple Photos.
 
 ### Change an album from Apple Photos
 

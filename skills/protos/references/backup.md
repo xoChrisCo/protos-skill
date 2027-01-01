@@ -19,7 +19,7 @@ To bring the file into another library, see [Import Protos data into this librar
 
 ## Back up your Protos data
 
-Protos keeps a copy of your Protos data outside your Photos library, so you can restore it if you start a new database for the library. It leaves out Training Sets, Evals and their results, past searches, imported location history and Fine-Tune's weights. The copy is set in **Settings ▸ General ▸ Copy of Data**.
+Protos keeps a copy of your Protos data outside your Photos library, so you can restore it if you start a new database for the library. It leaves out Training Sets, Evals and their results, past searches, imported location history, Fine-Tune's weights and the list in **Changes Written to Apple Photos**. So after a restore you can't undo an earlier write. The copy is set in **Settings ▸ General ▸ Copy of Data**.
 
 **Keep a copy of Protos data in** is on at first. The copies stay on your Mac, in a Protos folder in Documents. In the Mac App Store version, that is the Documents folder inside Protos's own container, not the one you see in Finder; the **Copy of Data** row shows the path. To keep them somewhere else too, such as iCloud Drive or an external drive:
 
@@ -50,7 +50,7 @@ In a new or reopened library, Apple Photos gives each photo a new ID. The import
 
 An import brings your answers and what they refer to: ratings, tags, captions, dates, locations, face names, album membership, model results, and the places, albums, tag groups and people behind them. It does not bring Protos's own working data, such as jobs and logs. Settings come only as items in the **Items** section.
 
-An import from another library leaves out its People albums, person albums and To Do albums, because Protos keeps its own.
+An import from another library leaves out its People albums, person albums and To Do albums, because Protos keeps its own. It leaves out AI Albums that learned from your photos too.
 
 The photo data is imported all at once or not at all: if you cancel or an error happens, it stays as it was. The items in the **Items** section are added first, and they stay. Other tasks wait until the import ends.
 

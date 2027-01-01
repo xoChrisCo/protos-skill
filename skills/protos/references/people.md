@@ -91,7 +91,7 @@ A person album holds the photos where the person is named in Apple Photos, or na
 3. Check the **Person Albums** group in the review. It shows the albums each photo goes into, for example In “Anna”.
 4. Click **Write N Changes**. Apple Photos then has one album per person.
 
-In **Settings ▸ People**, the **Albums in Apple Photos** switch turns person albums off, and the **Album** column keeps or drops one person. If you delete a person's album in Apple Photos, Protos turns that person's album off and does not make it again. If you delete the whole People folder in Apple Photos, the **Albums in Apple Photos** switch turns off. If you delete a person album, its photos stay in your library. Protos never touches your own albums.
+In **Settings ▸ People**, the **Albums in Apple Photos** switch turns person albums off, and the **Album** column keeps or drops one person. The next time you write changes, Protos deletes the albums you turned off from Apple Photos. Their photos stay. If you delete a person's album in Apple Photos, Protos turns that person's album off and does not make it again. If you delete the whole People folder in Apple Photos, the **Albums in Apple Photos** switch turns off. If you delete a person album, its photos stay in your library. Protos never touches your own albums.
 
 Person albums go one way, from Protos to Apple Photos: changes you make to them in Apple Photos are left alone and do not come back to Protos. When you rename a person in Protos, the next write renames their album.
 

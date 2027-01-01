@@ -47,7 +47,7 @@ The **Database** row is the first row in Data Studio's sidebar, and its page is 
 
 ### Delete old recipe runs
 
-The **Old Recipe Runs** row shows how many earlier runs of your recipes are still stored, and the space they take. Each time you run a recipe again, the older results stay.
+The **Old Recipe Runs** row shows how many earlier runs of your recipes are still stored, and the space they take. When you run a recipe again, the older results stay. Protos keeps the newest 10 runs of each recipe, and older ones that are in use or in a comparison.
 
 1. Click **Delete Old Runs…**.
 2. Deselect any recipe whose old runs you want to keep.

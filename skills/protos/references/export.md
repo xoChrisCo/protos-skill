@@ -32,7 +32,7 @@ These options in the sheet decide what goes into the files:
 
 A video that Apple Photos does not hand over within 10 minutes is skipped, with that reason. **Stop** works while Protos waits. A photo removed from the library since you chose it is skipped too, with the reason "No longer in the library", or "No longer in Photos" if you deleted it and haven't updated since.
 
-Protos remembers your choices. Exported JPEG, TIFF and PNG files always carry your rating. Videos don't, and unmodified originals carry it only in the XMP sidecar.
+Protos remembers your choices. Exported JPEG, TIFF and PNG files always carry your rating. Videos don't, and unmodified originals carry it only in a sidecar file, XMP or JSON.
 
 To hand photos to another app instead, choose **File ▸ Share**.
 
@@ -123,7 +123,7 @@ Some parts take more than one click:
 
 ## Shorten names that are too long
 
-macOS limits a file name to 255 bytes, which is 255 plain letters. **When a Name Is Too Long**, under **Advanced Options** in the Export Photos sheet, sets how Protos shortens a name that goes over. With **Make names from:** set to **SQL**, names are not shortened.
+macOS limits a file name to 255 bytes, which is 255 plain letters. **When a Name Is Too Long**, under **Advanced Options** in the Export Photos sheet, sets how Protos shortens a name that goes over. With **Make names from:** set to **SQL**, that setting does not apply, and Protos cuts a name at 200 bytes.
 
 **Longest name:** counts bytes, not letters, and includes the extension. It starts at 249, which leaves room for a number such as "(2)". Letters such as é take 2 bytes, Chinese characters 3 and emoji 4, so names with them reach the limit sooner.
 

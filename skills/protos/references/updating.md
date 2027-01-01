@@ -26,7 +26,7 @@ Choose **File ▸ Update from Apple Photos**. The command has no keyboard shortc
 
 A notice shows the step running now, such as "People and Faces · step 3 of 8 · 42 %". The update runs as a task, and Background Tasks (⌘9) shows the list of steps and the time left. When it finishes, the grid, the Analytics charts and the lists show the new state of your library.
 
-An update replaces only the metadata that came from Apple Photos. Everything Protos computed and everything you did in Protos stays, including model results and the albums you made in Protos. The exception is a face that Apple Photos has found anew or dropped: Protos works it out again, and a notice says if a name you gave is set aside until the face is found.
+An update replaces only the metadata that came from Apple Photos. Everything Protos computed and everything you did in Protos stays, including model results and the albums you made in Protos. An album you added to Apple Photos and then deleted there goes from Protos too, unless a change to it still waits to be written. Another exception is a face that Apple Photos has found anew or dropped: Protos works it out again, and a notice says if a name you gave is set aside until the face is found.
 
 An update changes nothing in your Photos library. Protos changes the library only when you write changes back with **File ▸ Write Changes to Apple Photos…**. See [Write Changes to Apple Photos](write-back.md). The [command-line tool](cli.md)'s `import` command also adds files to Apple Photos.
 

@@ -65,7 +65,6 @@ You can also start from the **No Location** bar in Data Quality: click an empty 
 | **Icon** | One of the 24 icons in the grid. |
 | Search field and map | Search for a place or address and click a result to put the pin there, or click the map. |
 | **Radius** | Set it with the pop-up or the slider, from 25 m to 5 km. A new place starts at the **New Place Radius** from **Settings ▸ Places**, 250 m unless you change it. A count beside it shows how many photos fall inside. The sheet you open from the **No Location** bar has no **Radius**. |
-| **Add to the No Location bar** | Shows when you started from the bar. Select it to add the place to the bar. |
 
 ### Edit a place of your own
 

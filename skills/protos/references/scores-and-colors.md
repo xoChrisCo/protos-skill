@@ -24,7 +24,7 @@ On a yes-or-no score from an AI run, the **⋯** menu by the histogram offers **
 
 To hide the histogram, click the selected row again. The range stays applied while the histogram is hidden, and a "Show Histogram" row under the score row brings it back.
 
-A plain click on a score row also sorts the grid by that score, highest first, and starts at the top. To choose another order, use **View ▸ Sort By**. See [Sort the grid](sorting.md#sort-the-grid).
+A plain click on a score row also sorts the grid by that score, highest first, and starts at the top. **Low Light**, **Blurry** and **Badly Exposed** start with the lowest, hue rows start at red, and **White Balance** starts with the photos farthest from neutral. To choose another order, use **View ▸ Sort By**. See [Sort the grid](sorting.md#sort-the-grid).
 
 ### Open the full histogram
 

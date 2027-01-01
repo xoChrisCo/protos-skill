@@ -68,7 +68,7 @@ To choose another mark, point at a photo and use the three buttons in its corner
 
 To mark many photos at once, click **Auto Mark** in the bar, or **Keep Best** in a group's header. Both follow your keeper rules and never change a photo you have already decided. **Clear Marks** takes the marks off again. The bar says how many copies are to delete and their size, and how many are not decided. A group where you marked photos but kept none waits until you keep one. Marks you have not saved are gone when you quit Protos.
 
-The last copy in a group can't be marked, and neither can a copy that **Never Mark** protects.
+These buttons can't mark the last copy in a group, or a copy that **Never Mark** protects.
 
 Between the copies you see how alike they are, each compared with the best copy; see [How the scores work](#likeness-scores). Under each copy you see its file name, size and file size. A copy that a chat app made has a chip that names the app, such as "From WhatsApp".
 
@@ -152,9 +152,9 @@ Below the rules, **The Kept Copy Takes Over** says what the keeper gets from the
 
 To choose otherwise for one group, use [**Show Details**](#choose-what-the-kept-photo-takes).
 
-**Never Mark Photos You Kept**, also on, covers a photo you kept in Cull and a photo you kept as the keeper of another group. Such a copy shows a lock badge. It can still be the keeper, but the rules and **Approve Group** skip it when they mark copies. To mark it yourself, select it and press ⌘⌫. It does not count in the extra size of a group or in the marked total.
+**Never Mark Photos You Kept**, also on, covers a photo you kept in Cull and a photo you kept as the keeper of another group. Such a copy shows a lock badge. It can still be the keeper, but the rules and **Approve Group** skip it when they mark copies. A locked copy does not count in the extra size of a group or in the marked total. To mark it yourself, move to it with ← or → and press ⌘⌫. Don't click it first: in **Groups**, a click keeps that copy and marks the others for deletion.
 
-Each group keeps the copy the rules choose, and Protos marks the other copies for deletion. Choices you made in those groups are replaced. **Edit ▸ Undo Apply Keeper Rules** takes the whole step back. Protos remembers the list, and the crown marks the copy the rules choose.
+In the groups the rules answer, the copy they choose is kept, and Protos marks the other copies for deletion. Choices you made in those groups are replaced. Groups you skipped or marked **Not Duplicates** stay as they are, and a copy you kept before stays kept while **Never Mark Photos You Kept** is on. **Edit ▸ Undo Apply Keeper Rules** takes the whole step back. Protos remembers the list, and the crown marks the copy the rules choose.
 
 ## Go through one group at a time
 
@@ -195,7 +195,7 @@ Other keys: N marks the new copy Not Duplicates, S skips the group, Return keeps
 
 ## Mark photos that are not duplicates
 
-Press N, or click **Not Duplicates**, when the photos in a group are not copies of each other. The whole group leaves the list, and none of its photos is marked for deletion. In the sidebar, they move from **Not Decided** to **Not a Duplicate**. To take out only one photo that is not a copy, mark it **Not a Duplicate**. The copies you keep are listed under **Duplicates ▸ Kept**, and the ones you marked under **Marked for Deletion**.
+Press N, or click **Not Duplicates**, when the photos in a group are not copies of each other. The whole group leaves the list, and this marks none of its photos for deletion. A photo you had already marked stays marked. In the sidebar, the photos move from **Not Decided** to **Not a Duplicate**. To take out only one photo that is not a copy, mark it **Not a Duplicate**, decide the other copies, and press Return. The copies you keep are listed under **Duplicates ▸ Kept**, and the ones you marked under **Marked for Deletion**.
 
 ## <a id="when-one-copy-may-be-edited"></a>Choose between copies when one may be edited
 

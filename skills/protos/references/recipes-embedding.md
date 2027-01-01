@@ -62,7 +62,7 @@ Smile scores how big the smile is on each face, shown for example as "3.2 · Big
 | Fact | Detail |
 |---|---|
 | Where you see it | **Library ▸ People ▸ Smile** and **Info ▸ AI Model Scores** |
-| Needs | **Embed Faces**. Faces under 4.5 % of the photo are skipped, because they are too small to read an expression. |
+| Needs | **Embed Faces**, and a birth date for each person, which you set in **Settings ▸ People**. Faces under 4.5 % of the photo are skipped, because they are too small to read an expression. |
 | Reads | Each face's embedding from **Embed Faces** (SigLIP 2 on the tight face crop) |
 | Accuracy | On 39 faces answered by hand, Smile scored 85 % within one step of the answer. |
 
@@ -85,7 +85,7 @@ Crying Face scores how likely each face shows crying, from 0 to 100 %.
 | Fact | Detail |
 |---|---|
 | Where you see it | **Library ▸ People ▸ Crying Face** and **Info ▸ AI Model Scores** |
-| Needs | **Embed Faces**. Faces under 4.5 % of the photo are skipped. |
+| Needs | **Embed Faces**, and a birth date for each person, which you set in **Settings ▸ People**. Faces under 4.5 % of the photo are skipped. |
 | Reads | Each face's embedding from **Embed Faces** |
 | Accuracy | In a test on 204 faces answered by hand, 5 of its top 10 faces were crying. |
 
@@ -98,7 +98,7 @@ Silly Face scores how likely each face is a face pulled on purpose, from 0 to 10
 | Fact | Detail |
 |---|---|
 | Where you see it | **Library ▸ People ▸ Silly Face** and **Info ▸ AI Model Scores** |
-| Needs | **Embed Faces**. Faces under 4.5 % of the photo are skipped. |
+| Needs | **Embed Faces**, and a birth date for each person, which you set in **Settings ▸ People**. Faces under 4.5 % of the photo are skipped. |
 | Reads | Each face's embedding from **Embed Faces** |
 | Accuracy | In a test on 204 faces answered by hand, all of its top 10 faces were silly faces. |
 

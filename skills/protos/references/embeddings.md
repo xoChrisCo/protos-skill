@@ -22,8 +22,8 @@ The work has two parts. Embedding looks at every photo. It can take a long time 
 |---|---|---|
 | Embed Photos | The whole photo | Search by meaning, Sensitive Photos, Place Guess |
 | Embed Rotated Photos | The photo turned a quarter, half and three-quarter turn | Rotation Check, which says which way is up |
-| Embed Faces | Each face, with a little room around the head | Estimated Age, a child check for Sensitive Photos, and the expression scores |
-| Embed Head and Shoulders | Each face with the shoulders | Odd Moments, and Hair, an optional feature you select under **Used By** |
+| Embed Faces | Each face of a person with a birth date, with a little room around the head | Estimated Age, a child check for Sensitive Photos, and the expression scores |
+| Embed Head and Shoulders | The face and shoulders of each named person with a birth date who was 3 or older, when the face is large enough | Odd Moments, and Hair, an optional feature you select under **Used By** |
 | Embed Full Body | The whole person | Outfits: garment, dressed up, color, accessories, hair |
 
 Some Data Quality fixes also read Embed Photos: From Chat Apps, Screenshots, Graphics and Memes, Camera Look, and the Landmarks clue inside Best Guess under No Location. Same Event, a fix in Unnamed Faces, also reads Embed Full Body.

@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-A recipe asks an AI model the same question about each photo, such as "how memorable is this?", and keeps the answers so you can sort, filter and search by them. Recipes are in **AI Studio ▸ Recipes**. The recipes are built in; you do not write your own. Protos keeps the answers, never Apple Photos. Recipes run on models on your Mac; if you connect a model server, the recipes you run on its models send photos to that server. See [Models](models.md).
+A recipe asks an AI model the same question about each photo, such as "how memorable is this?", and keeps the answers so you can use them in the Library. Recipes are in **AI Studio ▸ Recipes**. The recipes are built in; you do not write your own. Protos keeps the answers, never Apple Photos. Recipes run on models on your Mac; if you connect a model server, the recipes you run on its models send photos to that server. See [Models](models.md).
 
 *Picture: AI Studio's Recipes table: each recipe with the model it runs on and how far it has run on the library.*
 
@@ -41,7 +41,7 @@ A section with no recipes is left out. **Recipes** and each section show a count
 6. Optional: under **Options**, type a **Run Name**.
 7. Click **Run**. The run starts as a task in **Window ▸ Background Tasks** (⌘9).
 
-When another task is running, the button reads **Add to Queue**, and the run starts when the others finish. When the answers already exist and nothing needs asking, the button reads **Copy Answers**, which reuses them for this run.
+When another task is running, the button reads **Add to Queue**. Your run still goes to the top and starts at once. If no more tasks can run at the same time, one of the running tasks goes back to waiting. When the answers already exist and nothing needs asking, the button reads **Copy Answers**, which reuses them for this run.
 
 After the run starts:
 
@@ -107,7 +107,7 @@ The table starts with six columns: **Recipe**, **Section**, **Read**, **Time**, 
 | Time | How long the rest takes |
 | Last Run | When the recipe last ran, or "Never" |
 | Run When Idle | A switch. When it is on, the recipe works through your older photos while your Mac is on power and you are not using it. Recipes take turns of about 30 minutes, and those with **Run on Import** on go first. |
-| Run on Import | A switch. When it is on, the recipe reads new photos as they arrive. Some recipes start with it on, such as Estimated Age, Old Prints and Fingerprints. |
+| Run on Import | A switch. When it is on, the recipe reads the photos that are new since the last update. By default, most recipes wait until your Mac is idle and on power; change that with **Prepare** in **Settings ▸ Processing**. Some recipes start with it on, such as Estimated Age, Old Prints and Fingerprints. |
 | AI Album | The recipe's album. To open the album in the Library, click it. |
 | Accuracy | How often the recipe's answers match yours: the share you approved when you reviewed a run |
 | Reliability | For a trained AI Album: how well it ranks the photos you put in the album above those you left out, on photos it never trained on. It reads Reliable, Fairly reliable or Not reliable yet. |

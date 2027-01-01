@@ -20,9 +20,9 @@ Each word matches the start of a word. "birth" finds "birthday", but "day" does 
 
 Protos leaves out common words such as "the", "on" and "with", so "dog on the beach" searches for "dog" and "beach". To search for an exact phrase, put it in quotation marks. Protos then looks for those words together, in that order.
 
-A search finds the photos that match every word. To find photos that match any of the words, choose **Match Any Word** under **Filter ▸ Search By**; photos with more of the words come first. To go back, choose **Match Every Word** there. When few photos match every word, a line under the grid offers **Match Any Word** with the number of photos it finds.
+A search finds the photos that match every word. The words must match in the same kind of text: a photo with one word only among its labels and the other only in your caption is not found. To find photos that match any of the words, choose **Match Any Word** under **Filter ▸ Search By**; photos with more of the words come first. To go back, choose **Match Every Word** there. When few photos match every word, a line under the grid offers **Match Any Word** with the number of photos it finds.
 
-The results are sorted by how well each photo matches, with **Most Relevant First**. This sort applies only while you search. When you clear the search, your earlier sort comes back.
+The results are sorted by how well each photo matches, with **Most Relevant First**. A search for a landmark is sorted **Nearest First** instead. These sorts apply only while you search. When you clear the search, your earlier sort comes back.
 
 The search shows in the Filter Bar, where a click on it opens a menu of search settings. To edit the text, type in the search field.
 
@@ -42,7 +42,7 @@ You can also run **Embed Photos** from **AI Studio ▸ Recipes**. See [Embed and
 
 With search by meaning on, each photo found gets a confidence:
 
-- The **Meaning** slider, in the search's part of the Filter Bar, sets the lowest confidence a photo needs. It starts at 50 %.
+- The **Meaning** slider, in the search's part of the Filter Bar, sets how sure Protos must be of a photo it finds by meaning. It starts at 50 %. Photos that match your words stay at every setting.
 - **Filter ▸ Search Confidence** has the shortcuts **Any Confidence**, **50 % or More**, **70 % or More** and **90 % or More**.
 - Info's **Search Match** line says why a photo is in the result, for example "Very likely, matches "dog" and looks like "dog"". The levels are Very likely (90 % and up), Likely (70 to 90), Possible (50 to 70) and Unlikely.
 
@@ -60,7 +60,7 @@ Info's **Search Keywords** section lists a photo's keywords by kind. To search f
 
 ## Search with synonyms and narrower words
 
-With **Filter ▸ Include Synonyms and Narrower Words** on, a broad word also finds the photos labeled with narrower ones: "nature" also finds forest, beach and plant. Protos adds these words from its own list of broad words, such as nature, animals, pets, food and drinks, and the Filter Bar lists the first of them in the search. The extra words match whole labels, AI tags, your tags and keywords, never text inside a title or caption.
+With **Filter ▸ Include Synonyms and Narrower Words** on, a broad word also finds the photos labeled with narrower ones: "nature" also finds forest, beach and plant. Protos adds these words from its own list of broad words, such as nature, animals, pets, food and drinks, and the Filter Bar lists the first of them in the search. The extra words match labels, AI tags, your tags and keywords, never the titles and captions you wrote. They can also match words in the captions Apple Photos makes, in speech, and in text it has read in a picture.
 
 This is on by default, for every search in the app. To turn it off, choose **Filter ▸ Include Synonyms and Narrower Words**, and choose it again to turn it back on.
 
@@ -78,7 +78,7 @@ Apple Photos reads text in pictures, such as a whiteboard, a sign or a receipt. 
 
 Info's **Text** section lists the lines Apple Photos read. With the photo open in the viewer, point at a line in Info, and Protos outlines it on the picture. To outline every line, choose **View ▸ Photo Overlays ▸ Show Text Outlines**. To copy the text, use **Copy Text** in the Command Palette (⌘K).
 
-Apple Photos has read the text in only part of a library. The **Read Text** recipe in AI Studio reads it for the rest, and keeps headings, lists and tables. See [Read Text](recipes-describe.md#read-text).
+Apple Photos has read the text in only part of a library. The **Read Text** recipe in AI Studio writes out the text in a picture, with its headings, lists and tables, for you to read and copy in Info. Search does not look in that text. See [Read Text](recipes-describe.md#read-text).
 
 ## Search with words and filters together
 

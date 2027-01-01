@@ -14,9 +14,9 @@ Click a row, and the grid shows only the photos that match it. A plain click mak
 
 *Picture: The About popover of the Favorites row in the sidebar, opened from its info button: what the row shows and where its photos come from.*
 
-To combine rows, ⌘-click them. "Favorites" and "Closed Eyes" together show the photos that are both. Rows in use are bold and have a ⊖. To take a row out again, ⌘-click it or click its ⊖.
+To combine rows, ⌘-click them. "Favorites" and "Closed Eyes" together show the photos that are both. A second camera shows photos from either one, and a second place or rating replaces the first. Rows in use are bold and have a ⊖. To take a row out again, ⌘-click it or click its ⊖.
 
-A row's count is the number of photos a plain click on that row would show. **All Photos** always shows the whole library.
+A row's count is the number of photos a plain click on that row would show. **All Photos** shows the whole library, except photos you hid and what a search, the years, the Global Filter or your choice of Personal or Shared Library leaves out.
 
 ## Sidebar sections
 
@@ -44,7 +44,7 @@ By default, the sidebar has these sections, from the top. All Photos and Rating 
 | Trips | The trips Apple Photos found | [Trips](#trips) |
 | Utilities | Favorites, Hidden in Protos, Changes to Write and other lists | [Utilities](#utilities) |
 
-Some sections show only when they have something in them. Camera needs photos with a camera model, Added By needs a Shared Library, and Trips needs trips that Apple Photos found.
+Some sections show only when they have something in them. Camera needs photos with a camera model, Added By needs a Shared Library, and Trips needs trips that Apple Photos found. To see a section even when it is empty, turn off **Hide When Empty** for it in **Settings ▸ Library Sidebar**.
 
 When you first open Protos, only **Pinned** is open, and the other sections are closed. To open or close a section, click its chevron. A long section shows its first rows and a "Show N More" row.
 

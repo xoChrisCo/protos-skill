@@ -41,7 +41,7 @@ Info lists one photo's changes under the camera details, in **Waiting for Write 
 
 The status bar reads "N changes to write on N photos" while changes wait to be written. The changes are the number **Write Changes** sends, the same number the File menu, the command palette and the Photos Sync window show. The photos are those on the **Changes to Write** row, which leaves out photos hidden by the Global Filter or hidden in Apple Photos. A photo can hold several changes, and an album's own change has no photo, so the photos can be fewer. In the Sample Library you can make changes to see how this works, but they can't be written: the Sample isn't in Apple Photos, so the count reads "N changes (the Sample can't write to Apple Photos)" and Write Changes stays dimmed. To see only those photos, click it, or select **Changes to Write** under **Library ▸ Utilities**. That row shows in the sidebar while changes wait. With a Global Filter on, "N outside the Global Filter" beside the count is the number of photos whose changes stay in Protos until the filter lets them in; click it to open the filter.
 
-To discard the changes, select the photos and choose **Image ▸ Discard Changes to Write**. Photos you added to or removed from an album stay; the album's **Revert Album** takes those back. Discarding a rotation that waits to be written also returns the photo in Protos to how it looked before.
+To discard the changes, select the photos and choose **Image ▸ Discard Changes to Write**. A rating, caption, date, place or deletion mark you gave stays in Protos. Only the change that waits for Apple Photos goes. Photos you added to or removed from an album stay; the album's **Revert Album** takes those back. Discarding a rotation that waits to be written also returns the photo in Protos to how it looked before.
 
 ## Review the changes and write them
 
@@ -93,7 +93,7 @@ Rotations, hiding and deletions each have a pop-up in their row in the review. I
 - **Rotate in Photos**, **Hide in Photos** or **Delete in Photos**: Protos rotates the photos, hides them or moves them to Recently Deleted in Apple Photos.
 - **Collect in an Album**: Protos leaves the photos as they are and adds them to an album in the **Protos** folder in Apple Photos. You make the change there yourself.
 
-Choose **Collect in an Album** to look the photos over in Apple Photos before anything happens to them. To undo a collect, remove the photos from the album or delete the album. Albums filled by an earlier write are listed under **Collected in Albums**; select one to write its photos' changes with the next write.
+Choose **Collect in an Album** to look the photos over in Apple Photos before anything happens to them. To undo a collect, remove the photos from the album in Apple Photos or delete the album there, then choose **File ▸ Update from Apple Photos**. Until you update, Protos still counts the photos as collected, and writes their changes if you select the album. Albums filled by an earlier write are listed under **Collected in Albums**; select one to write its photos' changes with the next write.
 
 Nothing reaches Apple Photos, not even an album, until you click **Write**.
 

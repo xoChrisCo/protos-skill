@@ -23,7 +23,7 @@ Choose **View ▸ Sort By**, or use the Sort pull-down menu in the toolbar. The 
 
 To go back to the default order, choose **Reset Sort**.
 
-A plain click on a score row in the sidebar also sorts the grid by that score, highest first, so the best photos are at the top. Only **Blurry** and **Badly Exposed** start with the lowest. Choosing an order from **View ▸ Sort By** replaces that order. See [Narrow a score to a range](scores-and-colors.md#narrow-a-score-to-a-range).
+A plain click on a score row in the sidebar also sorts the grid by that score, highest first, so the best photos are at the top. **Low Light**, **Blurry** and **Badly Exposed** start with the lowest, hue rows start at red, and **White Balance** starts with the photos farthest from neutral. Choosing an order from **View ▸ Sort By** replaces that order. See [Narrow a score to a range](scores-and-colors.md#narrow-a-score-to-a-range).
 
 ## Sort by several levels
 

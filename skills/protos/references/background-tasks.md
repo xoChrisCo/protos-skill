@@ -75,7 +75,7 @@ A recipe run keeps its place when a model is checked again or the app is updated
 
 When the model itself was updated, Protos goes on by itself with a new run on the model you have now. The answers so far stay with the first run, and the new run asks about the remaining photos. A notice gives the reason, for example "Continued as Run 4: the model was updated".
 
-A run on a model server stops when the server's model changed. It shows as failed, with an error that reads "<model> changed in <server>. Start a new run to use the model as it is now.", with both names filled in. Its detail offers **Start New Run…** in place of **Retry**, because retrying would fail the same way. To start a new run:
+A run on a model server stops when the server's model changed. It shows as failed, with an error that reads "<model> changed in <server>. Start a new run to use the model as it is now.", with both names filled in. Its detail offers **Start New Run…** in place of **Retry**. To start a new run:
 
 1. Select the failed run in the Finished list.
 2. Click **Start New Run…**. The old run ends and keeps the answers it already made, and the Run dialog opens for the same recipe or model.

@@ -118,7 +118,8 @@ Commands that only read: `protos status`, `count`, `sql`, `query`, `info`,
 `about`, `analytics`, `albums`, `problems`, `changes`, `libraries`, `help`,
 `version`. `protos sql` refuses a statement that writes. Do not add `--to PATH`
 to any of them unless the person asked for a file: it replaces the file at that
-path without asking.
+path without asking. Do not add `--add-to-album` unless the person asked for it:
+it puts the photos in an album in Protos.
 
 In Claude Code this skill pre-approves `protos status`, `count`, `sql`, `query`,
 `info`, `about`, `changes`, `help` and `version`, so they run without a
@@ -177,10 +178,11 @@ They change the person's files, settings or Protos data, or take long:
 
 Exit codes: 0 done; 1 failed, and the message says why; 2 the tool did not
 understand the command; 69 the app could not be reached, or this copy cannot
-do it (Protos from the Mac App Store refuses `--library`, `import`, and
-`export` into a folder never chosen in the app); 77 a macOS permission is
+do it (Protos from the Mac App Store refuses `--library`, `import` and
+`export --prune`); 77 a macOS permission is
 missing or the app waits for an answer on screen; 78 something must be set up
-first, and the message gives the commands; 130 it was interrupted with
+first, such as `export` into a folder never chosen in the app, and the message
+gives the commands; 130 it was interrupted with
 Control-C. [cli.md](references/cli.md) covers
 each under "Get started".
 
@@ -230,7 +232,7 @@ each under "Get started".
 ### Analytics
 
 - [Analytics](references/analytics.md): Charts and counts for the photos your filter shows: the pages, how to use their cards, export their data, make a PDF report and compare two people, places or periods.
-- [Analytics Cards](references/analytics-cards.md): Every card on each of the 16 Analytics pages, and what each one shows, page by page in the order of the sidebar. Large (31 KB): search it.
+- [Analytics Cards](references/analytics-cards.md): Every card on each of the 16 Analytics pages, and what each one shows, page by page in the order of the sidebar. Large (32 KB): search it.
 
 ### AI Studio
 
@@ -275,7 +277,7 @@ each under "Get started".
 
 ### Reference
 
-- [Features](references/features.md): Every Protos feature, by part of the app: browsing and search, Apple Photos' quality scores, data quality fixes, local AI, analytics, SQL and the command line. Large (122 KB): search it.
+- [Features](references/features.md): Every Protos feature, by part of the app: browsing and search, Apple Photos' quality scores, data quality fixes, local AI, analytics, SQL and the command line. Large (123 KB): search it.
 - [Glossary](references/glossary.md): The meaning of Protos's terms and of Apple's quality scores.
 - [Menu Commands and Shortcuts](references/reference-commands.md): Every Protos menu command, its keyboard shortcut and its action id. Large (49 KB): search it.
 - [Settings Options](references/reference-settings.md): Every Protos setting with its key and default value.
