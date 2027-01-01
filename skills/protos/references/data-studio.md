@@ -161,7 +161,7 @@ You can change values in the `ai_*` tables, which hold what Protos computes and 
 
 1. Run a query that selects the columns you want to change, together with the table's key.
 2. Click **Edit** at the end of the grid's strip, or choose **Query ▸ Edit Results**.
-3. Double-click a cell, or press Return, and type. Return saves the cell's value and moves down.
+3. Double-click a cell, or press Return, and type. Return keeps what you typed and moves down.
 4. Click **Save** (⌘S). Your changes are written to the table. To drop them instead, click **Discard**.
 
 Some cells are locked: a value the query computes, a value from Apple Photos' read-only copy, or a value in a table that Protos keeps itself. A locked cell gives its reason. **Edit Results** is dimmed when no column in the result can be edited.

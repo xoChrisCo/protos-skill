@@ -83,7 +83,7 @@ The Places pane holds two settings, then every place in one outline: the names A
 
 | Setting | What it does |
 |---|---|
-| **Look Up Addresses with Apple Maps** | Names the spots in Places to Name that have only coordinates. Protos sends Apple each spot's coordinates, never photos. Off until you turn it on, and dimmed until **Use Apple Maps** is on in **Settings ▸ General**. |
+| **Look Up Addresses with Apple Maps** | Names suggested places in **No Location** and **Wrong Location**, and a map you lock in the **No Location** bar when none of your places is inside it. It also shows the town of each of your own places in this pane. Protos sends Apple their coordinates (for a map, its center), never photos. The names in **Places to Name** come from Apple Photos. Off until you turn it on, and dimmed until **Use Apple Maps** is on in **Settings ▸ General**. |
 | **New Place Radius** | How far from its pin a new place of yours reaches. Each place can change its own radius later. |
 
 ## People
@@ -146,7 +146,7 @@ The Models pane sets where model files are kept and which model the AI Helpers u
 |---|---|
 | **Weights** | Shows the models folder, with **Show in Finder**, and whether it is in your backups. |
 | **AI Helpers** | Sets the model that writes SQL queries, filters and Global Filter conditions from a description, and how often a failed answer is tried again. See [AI Helpers](ai-helpers.md). |
-| **Downloaded Models** | Lists every model with files on disk: its name, kind, status, load policy and size. The status reads **Checking…** while Protos checks a model on this Mac, **Check Failed** if it did not pass, and **Not Checked** before the check has run. To check a model again, verify its files, download it again or delete it, select the model; **Check Again** is in the same menu. |
+| **Downloaded Models** | Lists every model with files on disk: its name, kind, status, load policy and size. The status reads **Checking…** while Protos checks a model on this Mac, **Check Failed** if it did not pass, and **Not Checked** before the check has run. To check a model again, verify its files, download it again or delete it, select the model and open the **⋯** menu. |
 
 Defaults: [Settings Options](reference-settings.md#options-in-models).
 

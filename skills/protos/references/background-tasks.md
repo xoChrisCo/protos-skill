@@ -26,7 +26,7 @@ The list on the left has these parts:
 |---|---|
 | Now Running | One row that always shows the task running now. When that task ends and another starts, the row and its detail show the new task. |
 | Running | The tasks running now. |
-| Queue | Tasks that are waiting, in the order they will start. While the queue is paused, its first row says so. |
+| Queue | Tasks that are waiting. Protos starts them from the top, but a task that can't start yet lets one below it go first. While the queue is paused, its first row says so. |
 | Paused | Tasks you paused one by one. Shown while there is one. |
 | Idle Tasks | What [**Run When Idle**](recipes.md#the-recipes-table) works on. These tasks start when your Mac is on power and has had no keyboard, mouse or trackpad input for 3 minutes. To start them without the 3-minute wait, turn on **Run Now**. Your Mac must still be on power. The switch stays on until you turn it off or quit. A task that is running is under Running. |
 | Finished | Tasks that finished, were stopped or failed, newest first. They stay listed after you quit. |

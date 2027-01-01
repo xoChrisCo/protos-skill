@@ -55,6 +55,7 @@ A saved sort is a custom sort that you keep as an item in the Sort menu. Saved s
 - The sort is one plain order.
 - The first level works only in the current place.
 - You already have 10 saved sorts.
+- A level is dimmed because its field no longer exists.
 
 ### Use a saved sort
 

@@ -64,7 +64,7 @@ These keys work in every fix:
 | Y | Approves the selected photos. |
 | N | Declines the selected photos. |
 | S | Skips a photo. |
-| X | Marks the photos not applicable; in Clutter and Received Photos it keeps them, and in Rotated it does nothing. See [Mark a photo as not applicable](#mark-a-photo-as-not-applicable). |
+| X | Marks the photos not applicable; in Clutter and Received Photos it keeps them, and in Rotated and No Camera it does nothing. See [Mark a photo as not applicable](#mark-a-photo-as-not-applicable). |
 | Space | Opens the photo in the window, with the answer bar under it. |
 
 ### See skipped and declined photos
@@ -121,7 +121,7 @@ The status bar counts the results that are out of date; see [Refresh results tha
 
 ## Mark a photo as not applicable
 
-Press X when the question does not fit the photo, such as a screenshot that needs no location. The photo leaves that fix. Outside Clutter and Received Photos, Protos offers no other guess and records no decline. In Clutter and Received Photos, keeping a photo counts as your answer to the fix's suggestion. Protos never marks a photo not applicable by itself.
+Press X when the question does not fit the photo, such as a screenshot that needs no location. In No Camera, click **Not from a Camera** instead. The photo leaves that fix. Outside Clutter and Received Photos, Protos offers no other guess and records no decline. In Clutter and Received Photos, keeping a photo counts as your answer to the fix's suggestion. Protos never marks a photo not applicable by itself.
 
 The answer button has its own name in some problems. Once you mark a photo, the problem gets a row that lists those photos, next to its **Approved** and **Declined** rows:
 

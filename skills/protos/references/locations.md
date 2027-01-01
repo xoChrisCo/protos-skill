@@ -40,7 +40,7 @@ A map in the **No Location** bar takes photos for places you have not saved. Dro
 2. Frame an area in the map.
 3. Click the padlock (**Lock Map**) to keep that area.
 
-Protos names the map after your saved place nearest its center. With **Use Apple Maps** on in **Settings ▸ General**, it can use the Apple Maps name there. Otherwise the name is Map.
+Protos names the map after your saved place nearest its center. With **Use Apple Maps** on in **Settings ▸ General** and **Look Up Addresses with Apple Maps** on in **Settings ▸ Places**, it can use the Apple Maps name there. Otherwise the name is Map.
 
 ## Fixes under No Location
 
@@ -75,7 +75,7 @@ A suggestion within 1 km of a saved place joins that place, and approving it ass
 2. Pick the file you exported from Google.
 3. Open **Location History** under No Location.
 
-Protos looks for a stay that covers the photo's time, or else the points on either side within 6 hours. It ignores readings that are not precise enough (worse than 500 m). The history stays on your Mac, and Protos makes the matches again after each import. See [Import your Google location history](places.md#import-your-google-location-history).
+Protos looks for a stay that covers the photo's time, or else the points on either side. If you stayed in one place, they can be up to 6 hours apart; if you were moving, up to 30 minutes. One point is enough if it is within 15 minutes. It ignores readings that are not precise enough (worse than 500 m). The history stays on your Mac, and Protos makes the matches again after each import. See [Import your Google location history](places.md#import-your-google-location-history).
 
 ## Refresh and update the suggestions
 

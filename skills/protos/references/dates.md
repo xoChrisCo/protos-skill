@@ -101,7 +101,7 @@ Approving or declining one photo covers all the photos that camera has in the im
    - To mark it as a picture of a picture, click **Approve**, or press Y. The bar's **Photo of a Photo** answer button, or the 6 key, does the same. The date stays, and the date checks stop.
    - If the photo is not a copy, click **Decline**, or press N.
 
-Protos first guesses from the picture itself. After you answer 20 photos, at least 3 of them copies and 3 not, your answers set how sure it is. With 50 or more photos from a scanner, it also learns what your scanner's photos look like, and uses whichever is higher: the guess from the picture or the match with your scans.
+Protos first guesses from the picture itself. After you answer 20 photos, at least 3 of them copies and 3 not, your answers set how sure it is. With 50 or more photos from a scanner, it also learns what your scanner's photos look like, and uses whichever is higher: the guess from the picture or the match with your scans. Once you put a fine-tuned version in use, that version decides instead.
 
 To refit the model on your own answers, right-click **Wrong Date** and choose **Fine-Tune Photo of a Photo…**.
 

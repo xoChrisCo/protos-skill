@@ -152,7 +152,7 @@ When you compare two people, Person adds these cards:
 
 ## Content
 
-Content shows what is in your photos: the scene labels Apple Photos gives them and the text it reads in them. To open one label's page, choose the label.
+Content shows what is in your photos: the scene labels Apple Photos gives them and the text it reads in them. To open one label's page, choose the label at the top of the page, or right-click a label in **Top Scene Labels** and choose **Show Label Page**.
 
 | Card | What it shows |
 |---|---|

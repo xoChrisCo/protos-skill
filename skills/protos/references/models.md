@@ -40,7 +40,7 @@ To open a model's page, click the model in the sidebar, or double-click its row.
 
 | Section | What it shows |
 |---|---|
-| **Memory** | The memory available now, out of your Mac's total, with **In Memory** and **Unload All**, which frees every loaded model. |
+| **Memory** | The memory available now, out of your Mac's total, with **In Memory** and **Unload All**, which frees every loaded model. A model in use is freed when its run ends. |
 | **Storage** | The disk and what the models take of it, with **Downloaded**, the count of downloaded models. **Manage in Settings…** opens **Settings ▸ Models**. |
 | **What This Mac Can Run** | Which models fit and how fast they will be. See [Model Speed on This Mac](model-speed.md). |
 | **Model Server** | Shown once you connect a server or Protos finds one running. |

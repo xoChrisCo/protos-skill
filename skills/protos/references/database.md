@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-library.db is the SQLite file where Protos keeps everything it knows about your photos. It sits inside the library's database, the file that **File ▸ Open Protos Database…** opens, and you read it in [Data Studio](data-studio.md) (**Go ▸ Data Studio**). library.db holds the metadata copied from your Photos library and everything Protos computes or you add.
+library.db is the SQLite file where Protos keeps everything it knows about your photos. It sits inside the library's database, the file that **File ▸ Open Protos Database…** opens, and you read it in [Data Studio](data-studio.md) (**Go ▸ Data Studio**). library.db holds the metadata copied from your Photos library, what Protos computes and what you add to your photos. Your saved queries, Analytics cards and most settings are in other files in the same database.
 
 ## <a id="what-is-in-the-database"></a>What is in library.db
 

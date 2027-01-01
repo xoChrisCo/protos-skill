@@ -19,7 +19,7 @@ For how Approve, Decline and Best Guess work, see [How Data Quality Works](data-
 3. Answer each photo in one of these ways:
    - If the camera is right, click **Approve**, or press Y. Protos records the camera the fix suggests.
    - If the camera is wrong, click **Decline**, or press N.
-   - If no camera took the photo, such as a screenshot, click the **Not from a Camera** answer button, or press X.
+   - If no camera took the photo, such as a screenshot, click the **Not from a Camera** answer button.
 
 **Not from a Camera** tells Protos that no camera took the photo, and it does not count as a decline. Info then shows **Not from a Camera**.
 

@@ -49,7 +49,7 @@ Overall Aesthetics, Curation, Iconic, Composition, Lighting, Interesting Subject
 
 You can narrow each of these rows to a range. See [Narrow a score to a range](#narrow-a-score-to-a-range).
 
-The section also holds **Blurry**, **Badly Exposed**, **Closed Eyes** and **Timing**. To find photos that are blurry or out of focus, click **Blurry**. When you click Blurry or Badly Exposed, the grid shows every photo, worst first.
+The section also holds **Blurry**, **Badly Exposed** and **Timing**, three more of the 32 measures, and **Closed Eyes**. To find photos that are blurry or out of focus, click **Blurry**. When you click Blurry or Badly Exposed, the grid shows every photo, worst first.
 
 Apple does not document what most of the scores mean, and the names are Apple's. To learn what a score means, look at its histogram, which shows how your library spreads over the score, and sort by the score to see its highest and lowest photos. Info shows the same scores for one photo, and where that photo stands in the library.
 
@@ -63,7 +63,7 @@ Until the first measuring run finishes, the rows are dimmed and their tooltips s
 
 You can narrow every row except **Dominant Colors** to a range. See [Narrow a score to a range](#narrow-a-score-to-a-range).
 
-**Dominant Colors** opens a grid of swatches instead. Click the colors you want. The **Covering** pop-up menu sets how much of the photo your colors must fill together: Any Amount, At Least a Third, Half or Three Quarters. A photo that splits more evenly between your colors sorts higher.
+**Dominant Colors** opens a grid of swatches instead. Click the colors you want. The **Covering** pop-up menu sets how much of the photo your colors must fill together: Any Amount, At Least a Third, At Least Half or At Least Three Quarters. A photo that splits more evenly between your colors sorts higher.
 
 ### <a id="white-balance"></a>White Balance
 

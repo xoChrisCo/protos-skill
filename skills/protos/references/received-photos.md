@@ -26,7 +26,7 @@ For how Approve, Decline and Best Guess work, see [How Data Quality Works](data-
 
 These fixes belong to the Received Photos problem. Clutter has fixes of its own for other pictures, such as Graphics and Memes. See [Clutter](clutter.md).
 
-A fix lists a photo with a chip that shows how sure the fix is. The first time you open a fix for a library, its row shows a dashed circle and reads "Finding suggestions for the first time", and the fix runs by itself.
+A fix lists a photo with a chip that shows how sure the fix is. The first time a fix's row shows for a library, the fix runs by itself, and the row shows a spinner until it is done.
 
 ### Copy of Yours
 

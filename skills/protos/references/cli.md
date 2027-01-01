@@ -41,7 +41,7 @@ When a command lacks something, such as a model or stored results, it stops and 
   Or in Protos:  AI Studio ▸ Recipes ▸ Outfits ▸ Run
 ```
 
-Run the commands it gives, then run your command again. Only the app can make the first AI Album, choose a models folder and add an enrichment's key; for the last two, the block names the place in Protos.
+Run the commands it gives, then run your command again. Only the app can make the first AI Album and choose a models folder; for the folder, the block names the place in Protos.
 
 ### Limits with Protos from the Mac App Store
 

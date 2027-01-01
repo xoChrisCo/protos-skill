@@ -97,7 +97,7 @@ The list is on the Suggest Tags recipe's page in AI Studio. To open it from the 
 
 ## Suggested Title
 
-Suggested Title suggests a short title for a photo, as a person would write it in an album, such as "Lena's birthday at the cabin". The title is three to eight words and is never the file name or the camera. Titles are only suggestions. Nothing is written to Apple Photos.
+Suggested Title suggests a short title for a photo, as a person would write it in an album, such as "Lena's birthday at the cabin". Protos asks the model for a title of three to eight words, without the file name or the camera. Titles are only suggestions. Nothing is written to Apple Photos.
 
 The model gets the photo with its date, time zone, place, city, country and the names of the people in it, so it can use first names and the place where they help. It works best on a larger model.
 

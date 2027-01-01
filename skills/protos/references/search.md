@@ -26,7 +26,7 @@ The results are sorted by how well each photo matches, with **Most Relevant Firs
 
 The search shows in the Filter Bar, where a click on it opens a menu of search settings. To edit the text, type in the search field.
 
-Suggestions drop down as you type: filters, people, landmarks and keywords. Choosing a person, filter or keyword adds it as a filter, choosing a landmark searches for its name, and choosing a recent search runs it again. To search for the text you typed instead, press Return. When the field is empty, the suggestions start with your recent searches.
+Suggestions drop down as you type: filters, people, landmarks and keywords. Choosing a person, filter or keyword adds it as a filter. If the filter still needs a value, the Filter Builder opens so that you can enter it. Choosing a landmark searches for its name, and choosing a recent search runs it again. To search for the text you typed instead, press Return. When the field is empty, the suggestions start with your recent searches.
 
 ## Search by meaning
 

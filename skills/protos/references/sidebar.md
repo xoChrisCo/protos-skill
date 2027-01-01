@@ -30,7 +30,7 @@ By default, the sidebar has these sections, from the top. All Photos and Rating 
 | Added By | Who added each photo to a Shared Library | [Added By](#added-by) |
 | AI Albums | What AI models find in your photos, with an album for each [recipe](recipes.md) you run | [AI Albums](ai-albums.md) |
 | Albums | Your albums and the albums from Apple Photos | [Albums and Smart Albums](albums.md) |
-| Apple Photos Qualities | 25 of the 32 measures Apple Photos computes | [Apple Photos Qualities](scores-and-colors.md#apple-photos-qualities) |
+| Apple Photos Qualities | 28 of the 32 measures Apple Photos computes, and **Closed Eyes** | [Apple Photos Qualities](scores-and-colors.md#apple-photos-qualities) |
 | Camera | Cameras, lenses and exposure settings | [Camera](#camera) |
 | Colors | Measures Protos computes from the pixels | [Colors](scores-and-colors.md#colors) |
 | Curation | The tools that sort, rate, rank, tag, file and caption photos | [Curation Tools](curating.md) |

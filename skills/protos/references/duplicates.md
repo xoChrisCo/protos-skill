@@ -78,7 +78,7 @@ These keys work in the Groups view:
 |---|---|
 | ↑ and ↓ | Move between groups |
 | ← and → | Move between copies |
-| 1 to 9 | Keeps the nth copy and marks the others |
+| 1 to 9 | Keeps the nth copy and marks the others, except copies with a lock badge |
 | Return | Saves the group's marks; with none, keeps the suggested copy and marks the others |
 | S | Skips the group and moves it to Skipped |
 | Space | Opens the highlighted copy, as a double-click does |
