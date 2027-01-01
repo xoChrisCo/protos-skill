@@ -32,7 +32,7 @@ In Assign Ratings and Captions, your answers get rows of their own under the too
 
 ### Skipped photos
 
-A photo you skip leaves the list. **Skipped: Hidden** in the bar, or **Image ▸ Skipped ▸ Hidden**, is the default and also sets aside the photos you pass over when you answer one further on. **Show Skipped Photos** and **Unskip All Photos** bring skipped photos back. Both are in the **Tool** menu while a tool is open.
+A photo you skip leaves the list. **Skipped: Hidden** in the bar, or **Image ▸ Skipped ▸ Hidden**, is the default and also sets aside the photos you move past in the grid with the arrow keys when you answer one further on. **Show Skipped Photos** and **Unskip All Photos** bring skipped photos back. Both are in the **Tool** menu while a tool is open.
 
 ### Progress
 

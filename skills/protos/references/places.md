@@ -94,7 +94,7 @@ To find the photos taken at or near a landmark, type its name in the toolbar sea
 
 If your phone kept a Google Maps Timeline, Protos can match a photo's time to where your phone was, and so give a place to photos with no location. The history is a file on your Mac, and Protos does not upload it.
 
-1. Export your Timeline from the Google Maps app on your phone, and move the file to your Mac.
+1. Export your Timeline from your phone, and move the file to your Mac. On an iPhone, export it in the Google Maps app. On other phones, export it in **Settings ▸ Location ▸ Location services ▸ Timeline**.
 2. Choose **File ▸ Import ▸ Google Location History…**.
 3. Pick the file, folder or `.zip` you exported. Protos reads both the newer phone export (Timeline.json) and the older Google Takeout export (Records.json and Semantic Location History).
 4. Wait for the task "Import Location History" in Background Tasks. A big file can take a while. When the import ends, Protos says how many photos without a location now have a suggested place.

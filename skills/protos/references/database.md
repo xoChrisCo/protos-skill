@@ -21,7 +21,7 @@ Queries only read. You can change values by hand only in columns of your own `ai
 
 1. Choose **Go ▸ Data Studio** (⌘4).
 2. Open the **Schema** list in the sidebar to see the tables and their columns.
-3. Write a query, for example `SELECT uuid, aesthetics FROM photo ORDER BY aesthetics DESC LIMIT 20;`, and run it. The grid shows the result.
+3. Press ⌘N to start a new query. Type one, for example `SELECT uuid, aesthetics FROM photo ORDER BY aesthetics DESC LIMIT 20;`, and press ⌘↩ to run it. The grid shows the result.
 
 To read what a table or a column holds, select it in the **Schema** list. [Database Schema](reference-schema.md) also lists most tables and their columns, with types and meanings.
 

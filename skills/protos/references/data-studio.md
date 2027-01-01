@@ -12,7 +12,7 @@ Queries only read. They cannot change your Protos data or your Apple Photos libr
 
 ## Write and run a query
 
-The first time, the editor holds an example query you can run as it is. A new query starts empty.
+If the **Database** page shows, click **New Empty Query** or press ⌘N to open the editor. A new query starts empty.
 
 1. Type SQL in the editor. To complete a name, press Esc. Completion knows the tables and columns, and a column also matches by its sidebar label, so "blurry" offers `blurriness`.
 2. Press ⌘↩ or choose **Query ▸ Run**. Protos runs the selected text, or the statement under the cursor when nothing is selected.

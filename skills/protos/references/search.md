@@ -35,7 +35,7 @@ Search by meaning finds a beach photo for "beach" even when the photo has no cap
 Search by meaning needs a one-time setup, which downloads a search model and then reads each photo once, on your Mac, in the background:
 
 1. Search for a word that finds nothing. The grid offers **Set Up Search by Meaning…**, and its tooltip gives the size of the model.
-2. Click **Set Up Search by Meaning…**. Protos downloads the model and starts the **Embed Photos** task.
+2. Click **Set Up Search by Meaning…**, then click **Run** in the dialog, or **Add to Queue** while other tasks are running. Protos downloads the model and starts the **Embed Photos** task.
 3. Wait for **Embed Photos** to finish in Background Tasks. While it runs, search by meaning covers the photos read so far, and a line says how many: "Searched N of M photos by meaning".
 
 You can also run **Embed Photos** from **AI Studio ▸ Recipes**. See [Embed and Match](embeddings.md).

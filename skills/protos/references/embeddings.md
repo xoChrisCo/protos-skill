@@ -65,7 +65,7 @@ The size pop-up beside a feature lists every size and says whether each is recom
 
 Most people can skip this section. Some features ship trained for one model size. To use another size, the feature must learn first. A **Train** section then appears above **Runs**, with a row for each feature and size. The new version learns from the shipped version's answers on up to 5 000 photos or faces, and a fifth of them are kept aside to check the result. Training happens once for each size.
 
-1. Select the size under **Model Sizes**, and select the feature under **Used By**.
+1. Under **Used By**, select the feature and choose the size in the pop-up beside it. Protos selects that size under **Model Sizes** too.
 2. In **Train**, click **Train**. While another task is running, the button reads **Add to Queue**.
 3. When training finishes, read the line under the row. It says how often the new version agrees with the shipped one on the photos kept aside. Below 70 %, a warning says the shipped version answers better for now.
 

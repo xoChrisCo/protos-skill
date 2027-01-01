@@ -79,7 +79,7 @@ The bar's **Add to Album** answer button adds the selected photos to an album wi
 
 ### Choose what happens to photos you pass over
 
-If you answer a photo further down the list without answering the ones before it, **Skipped** in the bar decides what happens to the photos you passed. **Image ▸ Skipped** is the same choice.
+If you move past photos in the grid with the arrow keys and then answer another one, **Skipped** in the bar decides what happens to the photos you passed. A click on a photo passes over none. **Image ▸ Skipped** is the same choice.
 
 | Choice | Photos you pass over |
 |---|---|

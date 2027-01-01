@@ -42,7 +42,7 @@ Review is where you check what a run found. Approve a photo when the model was r
 1. Open a run's AI Album in the Library. The toolbar has a purple **Review** button, and its tooltip says how many photos are left to answer.
 2. Click **Review**, or choose **Image ▸ Review AI Album** (⌃⌘R). The bar under the toolbar changes.
 3. Choose what to show with **Show**: **To Review**, **Reviewed** or **All**, each with its count.
-4. Optional: sort the photos with the **Order** pop-up. If the run records how sure the model was, use the **Show by Confidence** pop-up (**Any Confidence**, **At Least** or **Less Than**) and its slider to limit the photos to the ones the model was more or less sure of.
+4. Optional: sort the photos with the **Order** pop-up. If the run records how sure the model was, use the **Show by Confidence** pop-up, which reads **Any Confidence** at first. Choose **At Least** or **Less Than** in it, then move its slider to limit the photos to the ones the model was more or less sure of. To see every photo again, click **Reviewed**, then **To Review**.
 5. Select photos. The badge at the bottom says how many are selected.
 6. If the answer is right, click **Approve**, or press Y. If it is wrong, click **Decline**, or press N. A recipe that scores in steps has no **Decline**, and N answers Not Applicable.
 7. To leave review, click **Done** in the toolbar. The album's photos show again, and Protos keeps your answers.

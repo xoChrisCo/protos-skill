@@ -15,7 +15,7 @@ Export Photos works in the Library and in Analytics, with any library except the
 1. In the Library, select the photos. With nothing selected, the export covers the photos in view.
 2. Choose **File ▸ Export ▸ Export Photos…** (⇧⌘E). The menu item shows the count, for example "Export 12 Photos…".
 3. Choose **Photo Kind**: JPEG, TIFF or PNG.
-4. Optional: click the chevron beside **Photo Kind** to set **JPEG Quality** (JPEG only), **Color Profile** and **Size**. **Size** can be a custom maximum width, height or dimension in pixels. Protos never makes a photo larger than the original.
+4. Optional: under **Photo Kind**, set **JPEG Quality** (JPEG only), **Color Profile** and **Size**. If you see only **Photo Kind**, click the chevron beside it to show all the options. **Size** can be a custom maximum width, height or dimension in pixels. Protos never makes a photo larger than the original.
 5. Set **Folders** and **File Name**, and under **Advanced Options**, **When a Name Is Too Long**. See [Choose the folders for exported photos](#choose-the-folders-for-exported-photos), [Set the file names](#set-the-file-names) and [Shorten names that are too long](#shorten-names-that-are-too-long). **Preview** shows how many photos and folders the export writes, and the first file names. For a large export, click **Preview** to work them out, and **Update Preview** after a change.
 6. Click **Export…** and choose a folder. Protos writes the files there.
 

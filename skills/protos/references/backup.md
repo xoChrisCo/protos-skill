@@ -21,7 +21,7 @@ To bring the file into another library, see [Import Protos data into this librar
 
 Protos keeps a copy of your Protos data outside your Photos library, so you can restore it if you start a new database for the library. It leaves out Training Sets, Evals and their results, past searches, imported location history, Fine-Tune's weights and the list in **Changes Written to Apple Photos**. So after a restore you can't undo an earlier write. The copy is set in **Settings ▸ General ▸ Copy of Data**.
 
-**Keep a copy of Protos data in** is on at first. The copies stay on your Mac, in a Protos folder in Documents. In the Mac App Store version, that is the Documents folder inside Protos's own container, not the one you see in Finder; the **Copy of Data** row shows the path. To keep them somewhere else too, such as iCloud Drive or an external drive:
+**Keep a copy of Protos data in** is on at first. The copies stay on your Mac, in a Protos folder in Documents. In the Mac App Store version, that is the Documents folder inside Protos's own container, not the one you see in Finder; the **Copy of Data** row shows the path. To keep new copies somewhere else instead, such as iCloud Drive or an external drive:
 
 1. Open **Settings ▸ General ▸ Copy of Data**.
 2. Click **Choose…** and pick a folder on the other drive or in iCloud Drive.
