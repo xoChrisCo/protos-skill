@@ -166,7 +166,7 @@ You can change values in the `ai_*` tables, which hold what Protos computes and 
 
 Some cells are locked: a value the query computes, a value from Apple Photos' read-only copy, or a value in a table that Protos keeps itself. A locked cell gives its reason. **Edit Results** is dimmed when no column in the result can be edited.
 
-In Edit mode you can paste a block from a spreadsheet, cut and delete values, and drag the fill handle on a selected range to continue a series. Edit mode cannot add or delete rows. Undo (⌘Z) steps back through your edits. After a save, it puts all the old values back at once, as edits you have not saved. Click **Save** to write them.
+In Edit mode you can paste a block from a spreadsheet, cut and delete values, and drag the fill handle on a selected range to continue a series. Edit mode cannot add or delete rows. Undo (⌘Z) steps back through your edits. After a save, it puts all the old values back at once, as edits you have not saved. Click **Save** to write them. You can undo a save only until you run or open a query, or leave Edit mode.
 
 ## Import a spreadsheet as a table
 

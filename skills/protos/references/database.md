@@ -33,7 +33,7 @@ Choose **File ▸ Library Info** to open a small window about the front library.
 |---|---|
 | **Photos Library** | Where the library is, with **Show in Finder**; how much room it takes on your Mac; and how many photos and videos it holds. **Show in Finder** is dimmed when the disk that holds the library is not connected. When something narrows the count, a line reads "Shown in Protos: N of M" and names what narrows it: the Personal Library or Shared Library choice, and the Global Filter (**Settings ▸ General ▸ Global Filter**). |
 | **Apple Photos Metadata** | When the metadata was last updated from Apple Photos, or "Not imported yet", and **Update from Apple Photos**, which reads Apple Photos' changes in. The metadata is what Apple Photos knows about your photos, without the photos themselves. Protos keeps your data when it updates. |
-| **Protos Database** | The file and its size, with **Show in Finder**, and **Start Over**, which deletes this library's Protos data and builds a new database. |
+| **Protos Database** | The file and its size, with **Show in Finder**, and **Start Over**, which moves this library's Protos data to the Trash and builds a new database. Until you empty the Trash, you can move the old database out of it and open it. |
 | **Your Data** | What you have added, such as answers and albums, and the space it takes. **Show in Data Studio** opens the **Database** page, where you can clear old runs. See [See what takes space and clean up](#see-what-takes-space-and-clean-up). |
 
 ## See what takes space and clean up

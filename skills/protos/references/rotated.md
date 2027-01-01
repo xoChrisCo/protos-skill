@@ -49,7 +49,7 @@ If you later edit the photo in Apple Photos, Protos drops its rotation and lists
 
 ### Write a rotation to Apple Photos
 
-A rotation you give is a change that waits to be written. The photo shows an up-arrow in a white circle and counts in "N changes to write". To review and write it, choose **File ▸ Write Changes to Apple Photos…**. Photos stores the rotation as an edit, and **Revert to Original** in Apple Photos undoes it, along with any other edit to the photo. To discard a rotation before it is written, select the photo and choose **Image ▸ Discard Changes to Write**. See [Review the changes and write them](write-back.md#review-the-changes-and-write-them).
+A rotation you give is a change that waits to be written. The photo shows an up-arrow in a white circle and counts in "N changes to write". To review and write it, choose **File ▸ Write Changes to Apple Photos…**. Photos stores the rotation as an edit, and **Revert to Original** in Apple Photos undoes it, along with any other edit to the photo. Edits you made in Apple Photos before the rotation still show, but you can't adjust them afterwards. To discard a rotation before it is written, select the photo and choose **Image ▸ Discard Changes to Write**. See [Review the changes and write them](write-back.md#review-the-changes-and-write-them).
 
 ## Rotated's fixes
 

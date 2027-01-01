@@ -52,7 +52,7 @@ Each database opens in its own instance of Protos. When you open a second databa
 
 Each window's subtitle starts with the database's name, so you can tell instances apart.
 
-A database can be open in only one place at a time. If you open one that another instance already has open, Protos says the database is already open. To bring that instance forward, click **Show It**.
+On one Mac, a database can be open in only one place at a time. If you open one that another instance already has open, Protos says the database is already open. To bring that instance forward, click **Show It**. If you keep a database in a folder that syncs, such as iCloud Drive, don't have it open on two Macs at the same time. Protos can't tell that the other Mac has it open, and each Mac would change its own copy.
 
 ## Close a database
 

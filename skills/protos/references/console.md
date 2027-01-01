@@ -31,7 +31,7 @@ Select one error, or a warning Protos has advice for. A strip under the lines sa
 
 ## Save or clear the log
 
-**Export Log…** in the toolbar or the File menu (⇧⌘E) saves the shown lines as a text file, with your home folder written as ~. **Clear** empties the Console window; the lines stay in the saved log.
+**Export Log…** in the toolbar or the File menu (⇧⌘E) saves the shown lines as a text file, with your home folder written as ~. Unlike a diagnostic report, the file can hold names, file names and the queries you ran, so read it before you send it. **Clear** empties the Console window; the lines stay in the saved log.
 
 ## Choose the level the Console opens with
 

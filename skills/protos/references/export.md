@@ -30,6 +30,10 @@ These options in the sheet decide what goes into the files:
 | **Sidecar File** | **None** is the default. **JSON: Everything Protos Holds** writes a JSON file beside each photo with every value Protos holds for it except embeddings, and leaves out what you turned off under **Include**. |
 | **Movie Quality** | Sets how videos are exported. |
 
+The choices under **Include** do not change the file names, which at first have the title, place, coordinates, people and caption in them. To leave those out, deselect them under **File Name** too.
+
+A Live Photo is exported as a still picture. To get its video too, use [**Export Unmodified Originals…**](#export-unmodified-originals).
+
 A video that Apple Photos does not hand over within 10 minutes is skipped, with that reason. **Stop** works while Protos waits. A photo removed from the library since you chose it is skipped too, with the reason "No longer in the library", or "No longer in Photos" if you deleted it and haven't updated since.
 
 Protos remembers your choices. Exported JPEG, TIFF and PNG files always carry your rating. Videos don't, and unmodified originals carry it only in a sidecar file, XMP or JSON.

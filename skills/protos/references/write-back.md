@@ -45,7 +45,7 @@ To discard the changes, select the photos and choose **Image ▸ Discard Changes
 
 ## Review the changes and write them
 
-**File ▸ Write Changes to Apple Photos…** shows the number of changes waiting, such as **Write 12 Changes to Apple Photos…**. The command is dimmed, with a reason, when no change waits, when the window shows a library other than the System Photo Library, and while a write is running.
+**File ▸ Write Changes to Apple Photos…** shows the number of changes waiting, such as **Write 12 Changes to Apple Photos…**. The command is dimmed, with a reason, when no change waits, when the window shows a library other than the System Photo Library, and while a write is running. If you use iCloud Photos, the changes you write also reach your other devices, deletions included.
 
 *Picture: The review sheet of Write Changes to Apple Photos: each change waiting to be written, grouped by kind, with its photo, the value now and after, and the Write button.*
 
@@ -126,7 +126,7 @@ Once a caption, place or date is written, Apple Photos holds it. If you change i
 3. Click **Undo N Changes…**. The review opens with the reverse of each change that can be reversed, waiting to be written.
 4. Check the review and click **Write**, as for any other write.
 
-Undo does not change Apple Photos by itself; the write in step 4 does. Protos cannot reverse a deletion, a rotation, a new album or folder, or a person album. For a rotation, use **Revert to Original** in Apple Photos, which also removes its other edits. Delete a new album in Apple Photos. To get a deleted photo back, open **Recently Deleted** in Apple Photos and choose **Recover** there.
+Undo does not change Apple Photos by itself; the write in step 4 does. Protos cannot reverse a deletion, a rotation, a new album or folder, or a person album. For a rotation, use **Revert to Original** in Apple Photos, which also removes its other edits. Delete a new album in Apple Photos. To get a deleted photo back, open **Recently Deleted** in Apple Photos and choose **Recover** there. Apple Photos deletes it for good after about 30 days.
 
 ## If a change cannot be written
 
@@ -144,6 +144,6 @@ Apple Photos doesn't let other apps change photos in shared albums. A change to 
 
 ### What a rotation does to the photo
 
-Protos writes a rotation as an edit in Apple Photos, so **Revert to Original** in Apple Photos brings the original back. Rotating saves the picture again as a new full-size file. An HDR photo keeps its HDR, unless an earlier edit already removed it. Rotating it in Apple Photos would not bring that HDR back either; **Revert to Original** does. A rotated photo loses its depth data, such as Portrait mode's. A Live Photo turns its picture and its video together. If a Live Photo would lose its HDR, Protos does not rotate it: it puts the photo in an album such as **Photos to Rotate Left** in the Protos folder, and the result says how many. Rotate it there in Apple Photos.
+Protos writes a rotation as an edit in Apple Photos, so **Revert to Original** in Apple Photos brings the original back. Rotating saves the picture again as a new full-size file. An HDR photo keeps its HDR, unless an earlier edit already removed it. Rotating it in Apple Photos would not bring that HDR back either; **Revert to Original** does. A rotated photo loses its depth data, such as Portrait mode's. A photo you edited in Apple Photos keeps its look, but you can't adjust those edits afterwards. A Live Photo turns its picture and its video together. If a Live Photo would lose its HDR, Protos does not rotate it: it puts the photo in an album such as **Photos to Rotate Left** in the Protos folder, and the result says how many. Rotate it there in Apple Photos.
 
 See [Privacy](privacy.md) for what Protos reads from your library and when.
