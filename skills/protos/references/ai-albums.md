@@ -29,7 +29,7 @@ A few albums only feed other pages, such as the page for activities. You can bro
 An AI Album opens in an order that fits its recipe:
 
 - A recipe that gives each photo a score, such as Funny, opens with the highest score first, in and out of review.
-- A recipe that gives each photo an answer from a list, such as Activities, opens grouped by answer, the answer with the most photos first and Not Applicable last. Inside a group the newest photos come first. In review, the groups keep the recipe's own order.
+- A recipe that gives each photo an answer from a list, such as Indoor / Outdoor, opens grouped by answer, the answer with the most photos first and Not Applicable last. Activities, Occasion, Screenshot Kind, Style and Stereotype open with the answers in alphabetical order, and Horizon and Art in an order of their own. Inside a group the newest photos come first. In review, the groups keep the recipe's own order, and Style and Stereotype have no groups.
 - Other albums open with the newest photos first.
 - A recipe that describes each photo, such as Kids' Art, shows the photos it found something in. The photos it called Not applicable sit in a last group, **Not Applicable**, closed; click its header to open it and correct one. The sidebar count leaves them out.
 

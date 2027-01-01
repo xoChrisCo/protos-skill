@@ -35,7 +35,7 @@ Data Studio exports the table of results on screen, not photos. You can start th
 
 1. Run the query.
 2. Optional: select rows to export only those. With none selected, the export covers the rows the grid shows.
-3. Click **Export 50 Rows…**. The picker lists the result's columns, all selected.
+3. Click **Export 50 Rows…**. The picker lists the result's columns. All are selected, except those you deselected the last time. Each saved query remembers its own, and unsaved queries share one choice.
 4. Deselect the columns you do not want.
 5. Choose **JSON**, **CSV** or **SQL**, and click **Export…**.
 6. Choose where to save the file.

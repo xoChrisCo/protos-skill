@@ -68,7 +68,7 @@ It reads photos Apple found people in (the query **Photos with People**). It tak
 
 Style also names the look the outfit reads as, a person's usual look rather than an occasion, from a fixed list of 67, such as Finance Bro (a button-down under a quilted vest with a logo patch), Gorpcore Hiker, Hippie, 1990s Grunge or Professor / Academic. It's a playful guess, shown only when Protos is confident: a small classifier reads the photo's embedding from Embed Photos, and a look shows only when it's clearly ahead of the next one, so most photos get **None**. In testing, 9 of 10 looks it showed were right. National dress, a uniform or black tie is in the style instead (Traditional / National, Uniform / Workwear, Formal / Black Tie). The looks have an AI Album of their own, **Stereotype**, and Style's album opens grouped by style. You can answer Stereotype in Review, one look a photo; your answers are kept.
 
-The photos the classifier learned from were labeled by clothes, accessories and setting alone, and children always get None. It never infers ethnicity, religion, body, age, gender or disability. A name describes a look, not the person: anyone in a quilted vest over a button-down can read as Finance Bro.
+The photos the classifier learned from were labeled by clothes, accessories and setting alone. A photo where Protos sees a child gets **None**, but Protos can miss a child. The classifier never infers ethnicity, religion, body, age, gender or disability. A name describes a look, not the person: anyone in a quilted vest over a button-down can read as Finance Bro.
 
 ## Suggest Tags
 

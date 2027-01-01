@@ -62,7 +62,7 @@ When the album is from Apple Photos, the photos you add wait in **Changes to Wri
 
 ## Forgotten Gems
 
-Use **Forgotten Gems** to find highly scored photos that you have not made favorites. It is in the **Curation** section of the sidebar. Its badge counts the photos that meet the condition: Apple's aesthetic score is at or above the cut, the photo is not a favorite in Apple Photos or staged in Protos, and you have not ignored it.
+Use **Forgotten Gems** to find highly scored photos that you have not made favorites. It is in the **Curation** section of the sidebar. Its badge counts the photos in the view you last used there. In **Unanswered**, those are the photos that meet the condition: Apple's aesthetic score is at or above the cut, the photo is not a favorite in Apple Photos or staged in Protos, and you have not ignored it.
 
 The bar at the bottom has a control for **Unanswered**, **Gems** and **Ignored**, each with its count, and two slots:
 
@@ -98,7 +98,7 @@ To keep one shot from the mouse, right-click it and choose **Keep Only This Shot
 
 ### What happens to the shots you do not keep
 
-Similar Shots never merges shots. A marked shot's caption, title, keywords and albums are not carried to the shot you keep, and the card says "Not carried over: this shot is marked for deletion". Protos never marks a favorite, or a photo you already chose to keep, for deletion.
+Similar Shots never merges shots. A marked shot's caption, title, keywords and albums are not carried to the shot you keep, and the card says "Not carried over: this shot is marked for deletion". Similar Shots never marks a favorite for deletion. It also keeps a photo you already chose to keep, as long as **Never Mark Photos You Kept** is on in the [**Keeper Rules…** of Duplicates](duplicates.md#choose-keepers-for-many-groups-by-rule).
 
 ## Cull
 

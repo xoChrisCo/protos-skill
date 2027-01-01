@@ -22,7 +22,7 @@ Fine-Tune needs at least 12 answers. If one kind of answer has fewer than 10 exa
 To fine-tune one of them:
 
 1. In the Library's Data Quality section, open the problem or one of its fixes.
-2. Choose **Run ▸ Fine-Tune…**, or right-click the problem's row and choose **Fine-Tune…**. For a problem with one model, the item names it, for example **Fine-Tune Suggested Keeper…**. A problem with several models has a **Fine-Tune** submenu with an item for each.
+2. Choose **Run ▸ Fine-Tune…**, or right-click the problem's row and choose **Fine-Tune…**. For a problem with one model, the item names it, for example **Fine-Tune Suggested Keeper…**. For a problem with several models, right-click its row: the **Fine-Tune** submenu has an item for each. **Run ▸ Fine-Tune…** starts only one of them.
 3. Answer the question on each photo. Review Photos opens on the photos the model is least sure about, and each photo asks one question, such as "Which copy would you keep?" or "Which way is this photo turned?". For a photo that does not fit, use **Not Applicable** (**Not Duplicates** for Suggested Keeper).
 4. Answer as many photos as you like. A session asks up to 40 questions, and stops early when more answers would not help. When it stops, a done screen shows the result.
 
