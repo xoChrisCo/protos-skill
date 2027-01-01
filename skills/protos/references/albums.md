@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-An album is a named set of photos. Albums are in the **Albums** section of the Library sidebar. Protos has three kinds. An **Album** holds the photos you put in it. A **Smart Album** keeps a set of filters and shows every photo that matches, now and later. An **AI Album** finds more photos like the ones in an album you choose. The albums from your Apple Photos library are in the same list.
+An album is a named set of photos. Albums are in the **Albums** section of the Library sidebar. Protos has three kinds. An **Album** holds the photos you put in it. A **Smart Album** keeps a set of filters and shows every photo that matches, now and later. An **AI Album** holds what an AI model found in your photos, and has a sidebar section of its own. The albums from your Apple Photos library are in the same list.
 
 *Picture: An album open in the Library, its photos in the grid and the album selected in the Albums section of the sidebar.*
 
@@ -91,7 +91,7 @@ Your Apple Photos albums, Smart Albums and folders come into Protos when it open
 
 A folder holds albums and opens or closes. It is not a set of photos.
 
-An album you delete in Apple Photos also goes from Protos at the next update, even one you made in Protos and added to Apple Photos. It stays only if a change you made to it still waits to be written. Then it is marked "Deleted in Apple Photos; kept here and will not sync". If you renamed an album in both places, your name stays and waits in **Changes to Write**: writing it keeps your name, and **Revert Change** takes the one from Apple Photos.
+An album you delete in Apple Photos also goes from Protos at the next update, even one you made in Protos and added to Apple Photos. It stays only if a change you made to it still waits to be written. Then it is marked "Deleted in Apple Photos; kept here and will not sync". If you renamed an album in both places, your name stays and waits in **Changes to Write**: writing it keeps your name, and **Revert Change** in the Write Changes review takes the one from Apple Photos.
 
 ### Change an album from Apple Photos
 

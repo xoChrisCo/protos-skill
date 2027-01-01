@@ -44,7 +44,7 @@ When you open a library that has none of your data yet and a copy of it is in th
 
 **File ▸ Import ▸ Protos Data or Database…** brings your own Protos data into the open database. Use it when you set up a new Photos library or database and want to keep your ratings, tags and albums. It reads a file made with **Export Protos Data…**, or another Protos database, from this library or another one. You can also choose **File ▸ Import ▸ From File…** (⇧⌘I) and pick the same file: that command sends every file to the right place by its type, a table or a Google location history included (see [Places and the Map](places.md)).
 
-In a new or reopened library, Apple Photos gives each photo a new ID. The import therefore finds each photo again, by its identity or by its file, date, size and name. You review what it found before anything is imported.
+The same photo can have another ID in another library. The import therefore finds each photo again, by its identity or by its file, date, size and name. You review what it found before anything is imported.
 
 ### What an import brings
 

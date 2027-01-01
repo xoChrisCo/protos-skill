@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Fine-Tune fits a model to your photos by asking you a few questions. You answer, and Protos tests the new version on answers it kept aside. On a Data Quality problem, Protos keeps the new version only if it does better than the one in use. On a Score recipe, it keeps it if it does at least as well as Protos's weights. Your answers train your own copy on your Mac; they never change Protos's weights, the trained part that ships with Protos. Afterward, suggestions such as which duplicate to keep or which way a photo is turned fit your taste better.
+Fine-Tune fits a model to your photos by asking you a few questions. You answer, and Protos tests the new version on answers it kept aside. On a Data Quality problem, Protos keeps the new version only if it does better than the one in use. On a Score recipe, it keeps it if it does at least as well as the version that ships with Protos. Your answers train your own copy on your Mac; they never change Protos's weights, the trained part that ships with Protos. Afterward, suggestions such as which duplicate to keep or which way a photo is turned fit your taste better.
 
 Fine-Tune works in two places, under two names that do the same thing. On some Data Quality problems, the menu item is **Fine-Tune…**. On the Sensitive Photos and Old Prints recipes, the button on the recipe's page is **Train**.
 
@@ -12,7 +12,7 @@ Fine-Tune works in two places, under two names that do the same thing. On some D
 
 Some Data Quality problems depend on answers only you know, such as which copy you would keep. These problems offer Fine-Tune:
 
-- **Clutter**: its kinds, **Larger Copy** and **Delete Suggestion**, the model behind Low Resolution's **Suggested for Deletion**.
+- **Clutter**: **Kinds**, **Larger Copy** and **Delete Suggestion** (the model behind Low Resolution's **Suggested for Deletion**).
 - **Duplicates**: **Suggested Keeper**.
 - **Wrong Date**: **Photo of a Photo**.
 - **Rotated**: **Text Direction** and **Face Direction**.
@@ -22,7 +22,7 @@ Fine-Tune needs at least 12 answers. If one kind of answer has fewer than 10 exa
 To fine-tune one of them:
 
 1. In the Library's Data Quality section, open the problem or one of its fixes.
-2. Choose **Run ▸ Fine-Tune…**, or right-click the problem's row and choose **Fine-Tune…**. For a problem with one model, the item names it, for example **Fine-Tune Suggested Keeper…**. For a problem with several models, right-click its row: the **Fine-Tune** submenu has an item for each. **Run ▸ Fine-Tune…** starts only one of them.
+2. Choose **Run ▸ Fine-Tune…**, or right-click the problem's row and choose **Fine-Tune…**. For a problem with one model, the item names it, for example **Fine-Tune Suggested Keeper…**. For a problem with several models, right-click its row: the **Fine-Tune** submenu has an item for each. **Run ▸ Fine-Tune…** starts only the one it names.
 3. Answer the question on each photo. Review Photos opens on the photos the model is least sure about, and each photo asks one question, such as "Which copy would you keep?" or "Which way is this photo turned?". For a photo that does not fit, use **Not Applicable** (**Not Duplicates** for Suggested Keeper).
 4. Answer as many photos as you like. A session asks up to 40 questions, and stops early when more answers would not help. When it stops, a done screen shows the result.
 

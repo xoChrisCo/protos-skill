@@ -68,7 +68,7 @@ While you edit a text field, ⌘← and ⌘→ move the cursor instead. ⌘[ and
 
 ## Use keys without ⌘ in the grid and Tools
 
-Keys without ⌘ work only while the grid or the viewer is active, never while you type in a text field. A Tool is a list where you approve or decline suggestions, such as a Data Quality fix.
+Keys without ⌘ work only while the grid or the viewer is active, never while you type in a text field. A Tool is a page where you answer for each photo, such as Cull or a Data Quality fix.
 
 | Key | What it does |
 |---|---|
@@ -81,7 +81,7 @@ Keys without ⌘ work only while the grid or the viewer is active, never while y
 | N | Declines the suggestion in a Tool. |
 | X | Marks the photo Not Applicable in a Tool or a suggestion list. |
 
-In a Tool, 1 to 9 put the selected photos in the slot with that number in the answer bar at the bottom. S skips a photo (in a Tool without Skip, it shows the next one), Space opens it in the viewer, and Return approves the suggestion. See [How Data Quality Works](data-quality.md).
+In a Tool, 1 to 9 give the selected photos the answer with that number in the bar at the bottom. S skips a photo (in a Tool without Skip, it shows the next one), Space opens it in the viewer, and Return approves the suggestion. See [How Data Quality Works](data-quality.md).
 
 ## Command Palette
 

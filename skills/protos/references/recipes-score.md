@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Memorable Photos, Funny and AI Image are built-in Score recipes that rate each photo from 0 to 9 on named steps. They are in **AI Studio ▸ Recipes**. Each one asks a vision model on your Mac, unless you connect a model server. See [Models](models.md). For Score recipes that work without a vision model, see [Sensitive Photos](recipe-explicit.md) and [Face Recipes, Old Prints and Rotation Check](recipes-embedding.md).
+Memorable Photos, Funny and AI Image are built-in Score recipes that rate each photo from 0 to 9 on named steps. They are in **AI Studio ▸ Recipes**. Each one asks a vision model (a model that reads pictures) on your Mac, unless you connect a model server. See [Models](models.md). For Score recipes that work without a vision model, see [Sensitive Photos](recipe-explicit.md) and [Face Recipes, Old Prints and Rotation Check](recipes-embedding.md).
 
 ## How a Score recipe rates a photo
 
@@ -32,4 +32,4 @@ The named steps are 0 Clearly a real camera photo, 3 Probably real, perhaps edit
 
 A high score is a good hint. A low score is no evidence either way, because a model judging by eye misses good AI images, which show none of these signs.
 
-AI Image also checks each photo's original file when **Read Photo File Info** reads it. A photo scores 9 when its file says AI made or changed it: Content Credentials that say so, the IPTC field for AI images, a generator such as Image Playground, Firefly, DALL·E or Midjourney named as the file's software, Stable Diffusion's or ComfyUI's text in a PNG, or a generator's file name. Info then shows **Made With AI** or **Edited With AI**, with the tool and where the file says so, such as "Adobe Firefly · Content Credentials".
+AI Image also checks each photo's original file once the enrichment [Photo File Info](enrichments.md) has read it. A photo scores 9 when its file says AI made or changed it: Content Credentials that say so, the IPTC field for AI images, a generator such as Image Playground, Firefly, DALL·E or Midjourney named as the file's software, Stable Diffusion's or ComfyUI's text in a PNG, or a generator's file name. Info then shows **Made With AI** or **Edited With AI**, with the tool and where the file says so, such as "Adobe Firefly · Content Credentials".

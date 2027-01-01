@@ -220,7 +220,7 @@ These are the commands in the Image menu of the Protos menu bar.
 | Clear Answer | Takes the answer off the selected photos, so they are back in To Review. | ⌫ | `image.clear-answer` |
 | Remove from Set | Removes the selected photos from the open album. | ⌫ | `image.remove-from-set` |
 | Make Album Cover | Makes the selected photo the open album's cover. | ⇧⌘K | `image.make-album-cover` |
-| Suggest Tags… | Opens the run sheet to have a model suggest tags for the selected photos. | – | `image.suggest-tags` |
+| Suggest Tags… | Opens the Run dialog to have a model suggest tags for the selected photos. | – | `image.suggest-tags` |
 | Approve All… | Approves every photo left in the review, or only those shown when you set a confidence filter or close a group, after asking. | – | `image.approve-all` |
 | Decline All… | Declines every photo left in the review, or only those shown when you set a confidence filter or close a group, after asking. | – | `image.decline-all` |
 | Hide Photo | Hides the selected photos, or shows them again; the change waits in Changes to Write. | ⌘L | `image.hide` |

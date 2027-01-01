@@ -115,7 +115,7 @@ The button is dimmed when you have no new answers, when a fix needs more answers
 
 ## Refresh results that are out of date
 
-Data Quality results are worked out from your photos, so they go out of date when your photos or library change. An out-of-date fix shows "As of 2 h ago" with a refresh arrow at the end of the Filter Bar. To work the answers out again, click the arrow. While that runs, the caption reads "Refreshing…". Under **Only when you ask**, a fix that is out of date shows its last answers until you click the arrow or choose **View ▸ Refresh Suggestions**. On Best Guess the item reads **Refresh All Suggestions**.
+Data Quality results are worked out from your photos, so they go out of date when your photos or library change. An out-of-date fix shows "As of 2 h ago" with a refresh arrow at the end of the Filter Bar. To work the answers out again, click the arrow. While that runs, the caption reads "Refreshing…". If **Settings ▸ Background Tasks ▸ Prepare** is **Only when you ask**, a fix that is out of date shows its last answers until you click the arrow or choose **View ▸ Refresh Suggestions**. On Best Guess the item reads **Refresh All Suggestions**.
 
 The status bar counts the results that are out of date; see [Refresh results that are out of date](background-tasks.md#refresh-results-that-are-out-of-date).
 

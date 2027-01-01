@@ -10,7 +10,7 @@ This page lists what **File ▸ Write Changes to Apple Photos…** can send to A
 
 Protos can write these changes to the System Photo Library. Titles, captions and keywords go through Apple Photos itself.
 
-- A favorite, from **Image ▸ Add to Favorites** (.).
+- A favorite, from **Image ▸ Add to Favorites** (the period key).
 - Hiding a photo, from **Image ▸ Hide Photo** (⌘L).
 - Keywords, from **Image ▸ Add Keywords…** (⌥⌘K).
 - A title or caption you type in Info, or a caption you save in [Captions](curating.md). **Image ▸ Edit Title and Caption…** opens Info on the Title.

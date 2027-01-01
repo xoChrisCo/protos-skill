@@ -30,9 +30,9 @@ You can also change a photo's activities in Info. Your choice replaces the model
 
 ## <a id="kids-art-and-keepsakes"></a>Kids' Art
 
-Kids' Art finds your children's drawings, paintings, crafts and school work, and writes out any writing on them. For each photo it says whether a child made it, and gives a kind, a caption and the child's writing as text. The model reads only photos whose Embed Photos vectors look like children's art, and photos Embed Photos has not read yet. A photo a child did not make is Not Applicable, so the album shows only children's art.
+Kids' Art finds your children's drawings, paintings, crafts and school work, and writes out any writing on them. For each photo it says whether a child made it, and gives a kind, a caption and the child's writing as text. A photo a child did not make is Not Applicable, so the album shows only children's art.
 
-It reads photos Apple labeled as art, a drawing or handwriting (the query **Drawings and Handwriting**).
+It starts from photos Apple labeled as art, a drawing or handwriting (the [query](shipped-queries.md) **Drawings and Handwriting**). Of those, the model reads only the ones whose [embedding](embeddings.md) looks like children's art, and the ones **Embed Photos** has not read yet.
 
 ## Make keywords for better search
 
@@ -56,7 +56,7 @@ Titles become `#` headings, bullets and numbered lists stay lists, and tables be
 
 ## Style
 
-Style describes the outfit of the main person in a photo: the outfit in a sentence, the style, garments, colors, patterns, materials, footwear, accessories, hair, brands, how dressed up the person is (0 to 9), the season, the era and what stands out. It asks nothing about the person's body or skin, or how good they look. Outfits reads the clothes of each named person. See [Face Recipes and Rotation Check](recipes-embedding.md#outfits).
+Style describes the outfit of the main person in a photo: the outfit in a sentence, the style, garments, colors, patterns, materials, footwear, accessories, hair, brands, how dressed up the person is (0 to 9), the season, the era and what stands out. It asks nothing about the person's body or skin, or how good they look. [Outfits](recipes-embedding.md#outfits) reads the clothes of each named person.
 
 ### <a id="style-list"></a>Style list
 
@@ -76,7 +76,7 @@ Suggest Tags proposes tags for the photos you select, and you approve or decline
 
 1. Select photos.
 2. Choose **Image ▸ Suggest Tags…**, or click the ⋯ button in the Library toolbar and choose it there. The Command Palette (⌘K) finds it too.
-3. In the run sheet, choose a model. The selected photos are the default scope.
+3. In the Run dialog, choose a model. The selected photos are the default scope.
 4. Start the run.
 5. Review the answers. To approve a photo's tags, press Y. To decline them, press N.
 
@@ -84,9 +84,9 @@ Protos keeps approved suggestions. You can filter by them and export them, but s
 
 ### Limit tag suggestions to your keywords
 
-With **Limit to My Keywords**, the model picks tags only from your own list, so one photo does not get "beach" and another "seaside". With an empty list, the model may suggest any word. A line in the run sheet says which applies.
+With **Limit to My Keywords**, the model picks tags only from your own list, so one photo does not get "beach" and another "seaside". With an empty list, the model may suggest any word. A line in the Run dialog says which applies.
 
-The list is on the Suggest Tags recipe's page in AI Studio. To open it from the run sheet, click **Edit List…**.
+The list is on the Suggest Tags recipe's page in AI Studio. To open it from the Run dialog, click **Edit List…**, or **Add Keywords…** while the list is empty.
 
 - Each entry has a keyword, a short description for the model, and words that also match it.
 - To add an entry, click +, or paste lines. To import or export a list as text, use the ⋯ menu.
@@ -103,7 +103,7 @@ The model gets the photo with its date, time zone, place, city, country and the 
 
 ## <a id="tickets-passes"></a>Tickets & Passes
 
-Tickets & Passes reads ticket and pass screenshots: what they are for, the date, and from where to where. You can then find past ones and clear them out. **Past Tickets and Passes** is a filter on the event date.
+Tickets & Passes reads ticket and pass screenshots: what they are for, the date, and from where to where. To find past ones and clear them out, run the query **Past Tickets and Passes** in [Data Studio](shipped-queries.md), then choose **Query ▸ Show in Library**.
 
 It reads screenshots that Screenshot Kind called a Ticket or Pass, so run Screenshot Kind first. See [Screenshot Kind](recipes-classify.md#screenshot-kind). It also uses the date each screenshot was taken to fill in a year the ticket leaves out.
 
@@ -113,7 +113,7 @@ The answers can be read in [Data Studio](data-studio.md). Each recipe stores `ai
 
 - **Kids' Art:** `made_by_child` (true or false), `kind` (drawing, painting, craft or school work), `transcription` (no row when there is no writing) and `caption`.
 - **Style:** `outfit`, `style`, `garments`, `pieces`, `colours`, `palette`, `patterns`, `materials`, `footwear`, `accessories`, `extras`, `hair`, `brands`, `formality` (0 to 9), `season`, `era`, `impression`, `standout` and `stereotype`; `style` and `stereotype` are fixed lists.
-- **Read Text:** the field is `markdown`. The plain text is saved beside it, with `kind` `ocr`. Apple's own text recognition (the query **Apple's Text**) is the answer key an eval compares against.
+- **Read Text:** the field is `markdown`. The plain text is saved beside it, with `kind` `ocr`. To compare it with Apple's own text recognition, run the query **Apple's Text**.
 - **Pets:** `species`, `breed`, `colour`, `activity` and `count`.
 - **Tickets & Passes:** `kind`, `name`, `event_date` (YYYY-MM-DD), `from` and `to`.
 - **Suggested Title:** `title`.

@@ -87,7 +87,7 @@ The tables named `ai_*` hold what Protos computes and what you add. The other ta
 
 ## Show words for Apple's code numbers
 
-Apple stores some facts as numbers that stand for words. In the `face` table, for example, `age_type` is 2 for a child. The `value_code` table holds the words for 18 such coded columns in the `face`, `person` and `photo` tables, such as `face.pose`, `face.eyes_state`, `person.type` and `photo.hdr_type`. Protos builds `value_code` each time it opens the library, so it is not stored in library.db.
+Apple stores some facts as numbers that stand for words. In the `face` table, for example, `age_type` is 2 for a child. The `value_code` table holds the words for 18 such coded columns in the `face`, `person` and `photo` tables, such as `face.pose`, `face.eyes_state`, `person.type` and `photo.hdr_type`. Protos builds `value_code` each time it opens the library, so it is not stored in the library's database.
 
 `value_code` has five columns: `table_name`, `column_name`, `code`, `label` and `certainty`. To show the words next to the numbers:
 

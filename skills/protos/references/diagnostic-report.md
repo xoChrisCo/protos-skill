@@ -17,7 +17,7 @@ If the report could not be made, the footer says why. **Email to Support…** is
 
 ## Send feedback
 
-To tell support what happened, choose **Help ▸ Send Feedback…**. Write what happened, and add a screenshot if it helps: paste it, drop it on the screenshot area, or click **Choose…**. The parts of the diagnostic report that go with it are listed below, each with a switch; Machine, App and Library are on to start, and the ⓘ beside each says what it holds. Click **Preview…** to read the parts before they are sent; a long one shows only its first 100 KB. **Send** opens a new email to support in Mail with your note and the zip attached; nothing goes until you send that email. When Mail can't take it, Protos saves the zip to a folder you choose and shows the address, subject and text to copy into your own email.
+To tell support what happened, choose **Help ▸ Send Feedback…**. Write what happened, and add a screenshot if it helps: paste it, drop it on the screenshot area, or click **Choose…**. The window lists the parts of the diagnostic report that go with it, each with a switch; Machine, App and Library are on to start, and the ⓘ beside each says what it holds. Click **Preview…** to read the parts before they are sent; a long one shows only its first 100 KB. **Send** opens a new email to support in Mail with your note and the zip attached; nothing goes until you send that email. When Mail can't take it, Protos saves the zip to a folder you choose and shows the address, subject and text to copy into your own email.
 
 ## What the report holds
 

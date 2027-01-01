@@ -73,7 +73,7 @@ How to write queries on library.db is in [Data Studio](data-studio.md): [Show wo
 
 ## The two extra files beside library.db
 
-Next to library.db you find two more files, library.db-wal and library.db-shm. They are normal, and Protos needs them. You do not need to do anything about them. To copy or back up the database, copy all three files together, or quit Protos first.
+Next to library.db you find two more files, library.db-wal and library.db-shm. They are normal, and Protos needs them. You do not need to do anything about them. To copy or back up the database, choose **File ▸ Show Database in Finder**, quit Protos, then copy the whole `.protos` file that Finder shows.
 
 The files come from the way SQLite writes changes, which the file line on Data Studio's **Database** page shows as **Write-Ahead Log (WAL)**. To read a one-line explanation, point at it. In this mode, SQLite writes each change to library.db-wal first and later merges it into library.db by itself. Because of this, the Library can keep reading photos while AI Studio writes results. Changes still in library.db-wal are not in library.db yet.
 

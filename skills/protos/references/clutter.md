@@ -80,7 +80,7 @@ To keep the larger copy instead, click **Keep Larger Copy**, or press 1. See [Co
 | **Suggested for Deletion** | Approve marks the photo for deletion. The button reads **Approve**, with "Mark for deletion" under it. The suggestion uses Apple's blurriness, failed-shot and aesthetics scores, and faces and people count against deletion. |
 | **Only Copy** | Approve keeps the picture as it is. |
 
-Larger Copy Found works best after you run **Fingerprint Photos**, so it can match copies exactly. See [Enrichments](enrichments.md). To see a photo beside its larger copy, select one photo.
+Larger Copy Found works best after you run **Fingerprints**, so it can match copies exactly. See [Enrichments](enrichments.md). To see a photo beside its larger copy, select one photo.
 
 ## <a id="compare-a-small-photo-with-its-larger-copy"></a>Compare a small photo with its larger copy
 

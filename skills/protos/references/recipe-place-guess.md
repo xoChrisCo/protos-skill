@@ -48,7 +48,7 @@ Scans of old prints have no rule of their own. A scan's date is used like any ph
 
 ### Inputs and output
 
-Place Guess reads photos without a place (the query **Photos Without a Place**), leaving out videos, screenshots and photos you received or saved. It uses the embeddings from **Embed Photos**: So400m, the size made for Search, or Base when your photos are embedded with Base only. Base is about as accurate, but it reaches 90 % for slightly fewer photos, so you get fewer suggestions. The **Model** row on the recipe's page lets you choose the size. Photos that are not embedded are skipped. See [Embed and Match](embeddings.md).
+Place Guess reads photos without a place (the [query](shipped-queries.md) **Photos Without a Place**), leaving out videos, screenshots and photos you received or saved. It uses the embeddings from **Embed Photos**: So400m, the size made for Search, or Base when your photos are embedded with Base only. Base is about as accurate, but it reaches 90 % for slightly fewer photos, so you get fewer suggestions. The **Model** row on the recipe's page lets you choose the size. Photos that are not embedded are skipped. See [Embed and Match](embeddings.md).
 
 Place Guess also reads your photos that have a place: when they were taken, how they look, their camera, time zone, albums, import and the date in their file name.
 

@@ -51,7 +51,7 @@ Sensitive Photos has a child check, which is meant to score every photo of a chi
 
 The second part of the weights needs a photo's embedding. If you choose a far slower vision model for a run, it can also score photos that have no embedding. Those are checked by the other signs, and by the weights once **Embed Photos** has read them.
 
-Some photos of adults among children score 0 too. After a run, the recipe's **How It Answers** shows how many photos were set to 0: by signs of a child, by the child detector, and for being taken within 2 minutes. The child check stays on when you train the recipe on your answers. Training changes only the part that picks the step.
+Some photos of adults among children score 0 too. After a run, the recipe's **How It Answers** shows how many photos were set to 0: by signs of a child, by the child detector (the second part of Protos's weights), and for being taken within 2 minutes. The child check stays on when you train the recipe on your answers. Training changes only the part that picks the step.
 
 ## Accuracy and training
 

@@ -19,14 +19,14 @@ Protos asks for access to your Photos library the first time it needs to read it
 
 On the first launch, Protos shows a window with the heading **Choose a Photos Library**. It lists the libraries Protos can find, with the System Photo Library selected.
 
-1. Select the library you want. A library on an external drive works if the drive is connected.
+1. Select the library you want. Protos can write changes only to the System Photo Library. A library on an external drive works if the drive is connected.
 2. Optional: if your library is not listed, click **Other Library…** and choose a `.photoslibrary` file.
 3. Optional: to see this window each time you open Protos, select **Ask which library to open each time**. Otherwise Protos opens the last library you used.
 4. Click **Choose Library**. Protos makes a database for the library and starts importing its metadata.
 
 Protos imports nothing until you click **Choose Library**. It works on its own copy and changes nothing in Apple Photos until you write changes back with **File ▸ Write Changes to Apple Photos…**. See [Write Changes to Apple Photos](write-back.md).
 
-You can change this later in **Settings ▸ General ▸ Library to Open**. To see this window at any time, hold ⌥ while Protos opens.
+You can change which library opens at launch in **Settings ▸ General ▸ Library to Open**. To see this window at any time, hold ⌥ while Protos opens.
 
 Protos works on one Photos library at a time. To read another library later, choose **File ▸ Open Apple Photos Library…**. See [Libraries and Databases](sessions.md).
 
@@ -40,11 +40,11 @@ While the import runs, the window shows:
 - one bar for the whole import, with a percentage and an estimate of the time left;
 - **Steps**, with how many are done. Click it to see each step, with a check mark and its count once it is done;
 - a short tour of what Protos does, which you can hide with **Skip Tour**;
-- the recipes to start with. The ones you leave selected run when the import is done.
+- a few recipes to start with. A recipe looks for one thing in your photos, such as smiles. The ones you leave selected run when the import is done.
 
 The first import is the slowest, because it reads every photo, so a large library takes a while. You can leave the window open and do something else.
 
-When the import is done, the window says "Protos is ready". To open your library, click **Start Using Protos**. The recipes you selected run in Background Tasks. If the Search by Meaning model, about 750 MB, is not on your Mac yet, it downloads after that click, not before.
+When the import is done, the window says "Protos is ready". To open your library, click **Start Using Protos**. The recipes you selected run in Background Tasks. One of them, **Search by Meaning**, finds photos by what they show. If you left it selected and its model, about 750 MB, is not on your Mac yet, the model downloads after that click.
 
 To see the tour again later, choose **Help ▸ Feature Tour**.
 

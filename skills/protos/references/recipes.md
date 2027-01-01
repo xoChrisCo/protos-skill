@@ -24,7 +24,7 @@ Built-in examples are Memorable Photos (Score), Candid or Posed (Classify) and R
 
 To open the recipes, choose **Go ▸ AI Studio** (⌘3). The sidebar is a tree: **Recipes** opens into sections, and each section opens into its recipes.
 
-- **Embeddings** holds the embedding recipes, which prepare your photos for search and for the fast recipes. See [Embed and Match](embeddings.md).
+- **Embeddings** holds the embedding recipes, which prepare your photos for search and for recipes such as Rotation Check. See [Embed and Match](embeddings.md).
 - **My Recipes** holds the AI Albums you trained from an album of examples. See [AI Albums](ai-albums.md).
 - **Unlocks App Features** holds built-in recipes whose answers feed a page, a Library row, Info or search. It also holds enrichments that ask no question, such as Fingerprints. See [Enrichments](enrichments.md).
 - **Adds Data** holds built-in recipes whose answers you use only in filters, Export and SQL.

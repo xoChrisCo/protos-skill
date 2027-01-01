@@ -18,7 +18,7 @@ The table lists what each built-in enrichment adds, what it reads, and where its
 | Video Media Info | Duration, codecs, frame rate, HDR and audio of videos and Live Photo videos | Video files, including by default those it downloads from iCloud | The Videos page in Analytics, the Filter Builder and exports |
 | Photo File Info | A guess of the camera for photos with none, and who made a photo, its copyright and its AI mark | The start of each still photo's file, including by default photos with no camera that it downloads from iCloud | No Camera; see [Cameras](cameras.md) |
 
-Run Fingerprints before Duplicates, because Duplicates uses its fingerprints. Fingerprints has two switches, **Rotated copies** and **Mirrored copies**. AI Studio lists the other enrichments with the recipes. An enrichment's page lists what it unlocks. The embedding recipes, such as Embed Photos, are not enrichments: they have their own **Embeddings** section. See [Embed and Match](embeddings.md).
+Run Fingerprints before Duplicates, because Duplicates uses its fingerprints. Fingerprints has two switches, **Rotated copies** and **Mirrored copies**. An enrichment's page lists what it unlocks. The embedding recipes, such as Embed Photos, are not enrichments: they have their own **Embeddings** section. See [Embed and Match](embeddings.md).
 
 ## Run an enrichment
 

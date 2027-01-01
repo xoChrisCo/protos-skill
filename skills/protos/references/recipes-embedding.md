@@ -19,7 +19,7 @@ Estimated Age estimates an age from each face and compares it with the person's 
 | Where you see it | **Analytics ▸ Person ▸ Estimated Age**, and the `estimated_age` tag on each photo in a query |
 | Needs | The SigLIP 2 Base model downloaded (EmbeddingGemma 2 or So400m also work), and a birth date for each person, set in **Settings ▸ People** |
 | Reads | Each named person's face, cropped at twice the face's size from the Apple Photos preview |
-| Accuracy | In a test on 6 000 faces of 20 people, one person's estimates spread by about 5 years around their usual gap. It found 82 % of the faces under 18. It reads about 70 000 faces in about 4 minutes on an M5 Max. On a smaller chip it can take several times longer. |
+| Accuracy | In a test on 6 000 faces of 20 people, the gap between estimated and real age varied by about 5 years for the same person. It found 82 % of the faces under 18. It reads about 70 000 faces in about 4 minutes on an M5 Max. On a smaller chip it can take several times longer. |
 
 The difference between the two is the gap that Analytics charts. Protos compares the crop with descriptions such as "a face of a 30 year old person" for every age from 0 to 100. The estimate is the average of those ages, weighted by how well each fits, and is shown in whole years. The real age comes from the birth date and the date taken, so you do not answer anything. Read a person's trend rather than one photo, because make-up, light or a filter can shift one estimate by years.
 

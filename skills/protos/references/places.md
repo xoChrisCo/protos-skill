@@ -14,7 +14,7 @@ Protos keeps any place you give a photo, and you can write it to Apple Photos. S
 
 The **Places** section of the sidebar lists countries. Select a country and its cities open under it. Select a city and its areas of interest open under that. An area of interest is a landmark, school, park or venue that Apple Photos names.
 
-A place row filters the grid like any other row, and ⌘-click adds a second place. The 10 countries with the most photos show first, followed by a "Show N More" row.
+A place row filters the grid like any other row. A second country or city replaces the first when you ⌘-click it. To see the photos from both, start from **All Photos**, ⌘-click the first and ⇧⌘-click the second. The 10 countries with the most photos show first, followed by a "Show N More" row.
 
 A place of your own is listed under the city where most of its photos are. Its row shows the photos within its radius. See [Places of your own](#places-of-your-own).
 
@@ -33,7 +33,7 @@ Nearby photos share one tile. The tile shows its first photo, and a count when i
 - To zoom, click the − and + buttons, or choose **View ▸ Zoom Out** (⌘−) and **Zoom In** (⌘+).
 - To switch between **Standard** and **Satellite**, use **View ▸ Map Style**.
 
-With **Use Apple Maps** on, the map loads its tiles over the internet. Until you turn it on, Protos draws a plain land map on your Mac.
+With **Use Apple Maps** on in **Settings ▸ General**, the map loads its tiles over the internet. Until you turn it on, Protos draws a plain land map on your Mac.
 
 ## See a photo's place in Info
 

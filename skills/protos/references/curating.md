@@ -32,7 +32,11 @@ In Assign Ratings and Captions, your answers get rows of their own under the too
 
 ### Skipped photos
 
-A photo you skip leaves the list. Cull and Assign Ratings have no Skip, so a photo you pass stays in the list until you answer it. In Assign Tags, Assign Albums and Captions, **Skipped: Hidden** in the bar, or **Image ▸ Skipped ▸ Hidden**, is the default and also sets aside the photos you move past in the grid with the arrow keys when you answer one further on. **Show Skipped Photos** and **Unskip All Photos** bring skipped photos back. Both are in the **Tool** menu while a tool is open.
+A photo you skip leaves the list. To bring skipped photos back, choose **Show Skipped Photos** or **Unskip All Photos** in the **Tool** menu while a tool is open.
+
+Assign Tags, Assign Albums and Captions also skip the photos you move past in the grid with the arrow keys when you answer one further on. To keep those in the list, choose **Image ▸ Skipped ▸ Shown**, or **Shown** in the bar.
+
+Cull and Assign Ratings have no Skip, so a photo you pass stays in the list until you answer it.
 
 ### Progress
 
@@ -62,11 +66,11 @@ When the album is from Apple Photos, the photos you add wait in **Changes to Wri
 
 ## Forgotten Gems
 
-Use **Forgotten Gems** to find highly scored photos that you have not made favorites. It is in the **Curation** section of the sidebar. Its badge counts the photos in the view you last used there. In **Unanswered**, those are the photos that meet the condition: Apple's aesthetic score is at or above the cut, the photo is not a favorite in Apple Photos or staged in Protos, and you have not ignored it.
+Use **Forgotten Gems** to find highly scored photos that you have not made favorites. It is in the **Curation** section of the sidebar. Its badge counts the photos in the view you last used there. **Unanswered** lists the photos with an Apple aesthetic score of 60 or more that are not favorites and that you have not ignored. To change the 60, use **Gem Settings** on the Forgotten Gems shelf in [Analytics ▸ Overview](analytics-cards.md#overview).
 
 The bar at the bottom has a control for **Unanswered**, **Gems** and **Ignored**, each with its count, and two slots:
 
-- **Add to Favorites**, or press Y, makes the photo a gem and stages the favorite, in one undo step. The favorite reaches Apple Photos when you write changes; see [Write Changes to Apple Photos](write-back.md).
+- **Add to Favorites**, or press Y, makes the photo a gem and a favorite, in one undo step. The favorite reaches Apple Photos when you write changes; see [Write Changes to Apple Photos](write-back.md).
 - **Ignore**, or press N, stops Protos listing the photo again.
 
 **Image ▸ Approve** and **Image ▸ Decline** do the same as the two slots. A slot is lit when every selected photo already has that answer. Clicking a lit slot takes the answer back.
@@ -81,7 +85,7 @@ Use **Similar Shots** to keep the best shots of a burst, or of several frames of
 
 Similar Shots groups shots taken moments apart that look alike. The **Similarity** slider sets how alike shots taken within a day must look. It starts at 60 %, and a lower value finds more groups.
 
-A copy that **Duplicates** already found appears here only as its keeper, with a badge that reads "Has 1 more copy in Duplicates; review it there". Photos already marked for deletion are left out.
+When **Duplicates** already found copies of a shot, only the copy to keep appears here, with a badge that reads "Has 1 more copy in Duplicates; review it there". Photos already marked for deletion are left out.
 
 ### Keep the best shots of a group
 
@@ -141,7 +145,7 @@ Protos does not learn from stars you accepted from a suggestion. What it learns 
 
 ## Rank in Pairs
 
-Use **Rank in Pairs** to build your own ranking of photos by choosing the better of two photos at a time. It shows two photos side by side. Every photo starts with the same rating, and each answer moves both ratings.
+Use **Rank in Pairs** to build your own ranking of photos by choosing the better of two photos at a time. It shows two photos side by side. Every photo starts with the same rating, and each answer moves both ratings. These are not star ratings.
 
 | Key | What it does |
 |---|---|

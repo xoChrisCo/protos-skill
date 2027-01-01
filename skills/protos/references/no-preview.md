@@ -18,12 +18,12 @@ The row appears only while such photos exist, or while it is selected. Protos ch
 |---|---|
 | No Access to Photos | Click **Open Privacy Settings** and allow access. |
 | Access to Photos Restricted | Your Mac's settings block access. Change them in System Settings. |
-| Image Not on This Mac | Only the System Photo Library downloads from iCloud. Set it in Apple Photos under **Settings ▸ General**. |
+| Image Not on This Mac | Only the System Photo Library downloads from iCloud. To make this library that one, open it in Apple Photos and choose **Settings ▸ General ▸ Use as System Photo Library**. |
 | Not in Your Library | The photo is only in a shared album or link. Save it to your library in Apple Photos. |
 | No Longer in Photos | Click **Update from Apple Photos**. |
 | Couldn't Download from iCloud | Check that your Mac is online, then click **Try Again**. In Photos, **Settings ▸ iCloud ▸ Download Originals to this Mac** keeps originals on your Mac. |
 | Can't Open Image | The file is damaged. Quit Photos, hold Option-Command while you open it and click Repair, or delete the photo. |
-| Image Not Available | Photos could not provide the image. |
+| Image Not Available | Show it in Apple Photos. If Photos can't open it either, repair the library as above. |
 | Preview Not Saved | Photos can show the photo but has not saved a preview. Show it in Apple Photos. |
 
 ## Let Apple Photos make a preview

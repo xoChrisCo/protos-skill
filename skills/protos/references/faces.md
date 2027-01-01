@@ -10,7 +10,7 @@ Unnamed Faces shows a grid of face crops for people no one has named yet, so you
 
 *Picture: The tool for naming faces: faces that have no name yet, with the name Protos suggests for each.*
 
-For how Approve, Decline and Best Guess work, see [How Data Quality Works](data-quality.md).
+For how Approve and Decline work, see [How Data Quality Works](data-quality.md).
 
 ## Unnamed Faces
 
@@ -23,8 +23,6 @@ For how Approve, Decline and Best Guess work, see [How Data Quality Works](data-
    - For something that is not a face, choose **Tool ▸ Name Face ▸ Not a Face**.
 
 **View ▸ Group By** offers Suggested Name, Similar Faces, Day and None. Similar Faces are groups of two or more faces that Apple Photos found, headed by the years of their photos.
-
-All the fixes under Unnamed Faces show their faces in the same Suggested Names grid.
 
 ### Name a face with Best Guess
 

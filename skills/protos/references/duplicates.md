@@ -15,8 +15,8 @@ Under **Duplicates** in the sidebar, **Compare in Pairs** comes first. The numbe
 Duplicates needs fingerprints to find copies. Until they exist, the row shows an empty circle, the page reads **Fingerprints Needed**, and the **Tier** control is off with the reason "Available after Fingerprint Photos has run".
 
 1. Open **AI Studio ▸ Recipes** and select **Fingerprints**, under **Unlocks App Features**.
-2. Click **Fingerprint Photos**.
-3. Wait for the task to finish. Duplicates then lists the groups.
+2. Click **Run…**, then click **Run** in the sheet.
+3. Wait for the **Fingerprint Photos** task to finish. Duplicates then lists the groups.
 
 A photo you edit in Apple Photos leaves Duplicates after your next [update](updating.md), until **Fingerprint Photos** has read the edited picture.
 
@@ -68,7 +68,7 @@ To choose another mark, point at a photo and use the three buttons in its corner
 
 To mark many photos at once, click **Auto Mark** in the bar, or **Keep Best** in a group's header. Both follow your keeper rules and never change a photo you have already decided. **Clear Marks** takes the marks off again. The bar says how many copies are to delete and their size, and how many are not decided. A group where you marked photos but kept none waits until you keep one. Marks you have not saved are gone when you quit Protos.
 
-These buttons can't mark the last copy in a group, or a copy that **Never Mark** protects.
+These buttons can't mark the last copy in a group, or a copy that [**Never Mark Photos You Kept**](#choose-keepers-for-many-groups-by-rule) protects.
 
 Between the copies you see how alike they are, each compared with the best copy; see [How the scores work](#likeness-scores). Under each copy you see its file name, size and file size. A copy that a chat app made has a chip that names the app, such as "From WhatsApp".
 
@@ -152,7 +152,7 @@ Below the rules, **The Kept Copy Takes Over** says what the keeper gets from the
 
 To choose otherwise for one group, use [**Show Details**](#choose-what-the-kept-photo-takes).
 
-**Never Mark Photos You Kept**, also on, covers a photo you kept in Cull and a photo you kept as the keeper of another group. Such a copy shows a lock badge. It can still be the keeper, but the rules and **Approve Group** skip it when they mark copies. A locked copy does not count in the extra size of a group or in the marked total. To mark it yourself, move to it with ← or → and press ⌘⌫. Don't click it first: in **Groups**, a click keeps that copy and marks the others for deletion.
+**Never Mark Photos You Kept**, also on, covers a photo you kept in Cull and a photo you kept as the keeper of another group. Such a copy shows a lock badge. It can still be the keeper, but the rules, and the **Approve Group** button in **Grid**, skip it when they mark copies. A locked copy does not count in the extra size of a group or in the marked total. To mark it yourself, move to it with ← or → and press ⌘⌫. Don't click it first: in **Groups**, a click keeps that copy and marks the others for deletion.
 
 In the groups the rules answer, the copy they choose is kept, and Protos marks the other copies for deletion. Choices you made in those groups are replaced. Groups you skipped or marked **Not Duplicates** stay as they are, and a copy you kept before stays kept while **Never Mark Photos You Kept** is on. **Edit ▸ Undo Apply Keeper Rules** takes the whole step back. Protos remembers the list, and the crown marks the copy the rules choose.
 
@@ -189,7 +189,7 @@ To see small differences, lay the copies on top of each other: press M, click **
 
 Both copies zoom together. **View ▸ Zoom In** and **Zoom Out**, or a pinch, resize both. Once zoomed in, a drag or **View ▸ Pan** moves both to the same point. The zoom stays across pairs, and each pair opens centered. Info and the **Image** menu follow the copy the pointer was last over, the left one at first.
 
-A group of n copies is n − 1 pairs. The kept copy stays on its side, and the next copy comes in on the other. The last pair approves the group.
+A group of n copies is n − 1 pairs. The kept copy stays on its side, and the next copy comes in on the other. After the last pair, Protos saves the group: it marks the copies you turned down for deletion.
 
 Other keys: N marks the new copy Not Duplicates, S skips the group, Return keeps the copy that Suggested Keeper scores higher, and ⌘Z steps back one pair. The bar says where you are, for example "Group 12 of 340 · Pair 1 of 2".
 

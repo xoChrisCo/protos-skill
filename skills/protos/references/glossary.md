@@ -56,7 +56,7 @@ Apple Photos computes these scores and does not show them. Protos copies them in
 | Patterns | How strongly repeating patterns feature | `patterns` | Higher | Scores run from 0 to 100, and higher means stronger patterns. Most photos score close to 0. |
 | Reflections | How strongly reflections feature | `reflections` | Higher | Scores run from about −20 to 70, and higher means stronger reflections. Most photos sit close to 0. |
 | Post-Processing | Apple's post-processing score; higher is better | `post_processing` | Higher | Scores run from about −90 to 60. Apple does not say what it measures; most photos sit close to 0. |
-| Camera Tilt | How level the camera was; 0 is best | `camera_tilt` | Higher | Scores run from about −30 to 10; the closer to 0, the more level. Most photos sit just below 0. |
+| Camera Tilt | How level the camera was; 0 is best | `camera_tilt` | Closer to 0 | Scores run from about −30 to 10; the closer to 0, the more level. Most photos sit just below 0. |
 | Noise | How free of noise the photo is; 0 is best | `noise` | Higher | Scores run from −100 to 0, where 0 is no visible noise. Most photos sit just below 0. |
 | Failed Shot | How far from a failed shot; 0 is best | `failed_shot` | Higher | Scores run from −100 to 0, where 0 is furthest from a failed shot. Almost every photo sits just below 0, so the few further left are the ones to check. |
 | Intrusive Object | How free of intrusive objects; 0 is best | `intrusive_object` | Higher | Scores run from −100 to 0, where 0 is nothing in the way. Most photos sit just below 0. |

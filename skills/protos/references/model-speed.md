@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Protos estimates how long a model will take on your Mac before you run it, and replaces the estimate with a measurement once the model has run. A model's speed is on its page and in its **Show Info**. **What This Mac Can Run**, on **AI Studio ▸ This Mac**, shows which models fit and how many are timed. Whether a model fits depends on your Mac's memory; how long a run takes depends on its speed. Look at this section before you download a big model or start a long run.
+Protos estimates how long a model will take on your Mac before you run it, and replaces the estimate with a measurement once the model has run. A model's speed is on its page. **What This Mac Can Run**, on **AI Studio ▸ This Mac**, shows which models fit and how many are timed. Whether a model fits depends on your Mac's memory; how long a run takes depends on its speed. Look at this section before you download a big model or start a long run.
 
 *Picture: AI Studio's This Mac page: this Mac's memory and storage, and What This Mac Can Run, with the largest model that fits and the ones that do not.*
 

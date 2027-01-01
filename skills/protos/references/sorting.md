@@ -38,7 +38,7 @@ In every level, photos with no value or with empty text go last. If the field a 
 
 While a custom sort is in use, **Advanced Sort…** has a checkmark. Choosing a plain order or **Rank By** replaces every level, and **Reset Sort** clears them. **Edit ▸ Undo** brings the levels back.
 
-Reviews, Tools and Faces keep their own order, so **Advanced Sort…** is dimmed there.
+A [review of an AI Album](ai-albums.md#review), a Tool and the Faces layout keep their own order, so **Advanced Sort…** is dimmed there.
 
 ## Save a sort
 

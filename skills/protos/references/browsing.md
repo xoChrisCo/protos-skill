@@ -109,7 +109,7 @@ With several photos selected, Info shows the values they share, and a value that
 
 A burst is a run of photos taken in quick succession. Apple Photos shows one photo for a burst, its key photo or the frames you picked, and keeps the other frames out of the library view. Protos does the same: grids and counts show a burst as one photo, so a burst adds 1 to a count, or 1 for each frame you picked, not the number of all its frames.
 
-A burst photo's tile has a Bursts symbol in its top-left corner. Pointing at it shows "Burst of N photos". The symbol is hidden on very small tiles and in the gapless layout.
+A burst photo's tile has a Bursts symbol in its top-left corner. Pointing at it shows "Burst of N photos". The symbol is hidden on very small tiles and where tiles sit edge to edge.
 
 To see the other frames:
 

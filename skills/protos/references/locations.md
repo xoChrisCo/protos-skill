@@ -15,13 +15,13 @@ A place you give is saved in Protos and stands in for the one in Apple Photos. I
 **Data Quality ▸ No Location** lists photos with no place, such as scans, downloads and old pictures. To put them on the map, give them a place and write it to Apple Photos. Sidebar search also finds the row as Assign Locations or Missing Location.
 
 1. Select **No Location**.
-2. Drag photos onto a saved place in the bar at the bottom, or select them and press the place's number key. The photos take that place.
+2. Drag photos onto a saved place in the bar at the bottom, or select them and press the place's number key. The photos take that place. If you have no saved places yet, first click **+** or **⋯** in the bar and choose **New Place…**.
 
 To work from suggestions instead, see [Fixes under No Location](#fixes-under-no-location).
 
-You define saved places in **Settings ▸ Places**. See [Places of your own](places.md#places-of-your-own). For photos that should have no location, such as screenshots, click the **Not Applicable** answer button, or press X. They leave the list and stay out of every location fix.
+You can also make saved places in **Settings ▸ Places**. See [Places of your own](places.md#places-of-your-own). For photos that should have no location, such as screenshots, click the **Not Applicable** answer button, or press X. They leave the list and stay out of every location fix.
 
-To take back an answer, press ⌘Z; to redo it, press ⇧⌘Z. The nearby photos that the answer reached change back, or change again, at once.
+To take back an answer, press ⌘Z; to redo it, press ⇧⌘Z. If **Update Suggestions** has already used the answer for nearby photos, their suggestions change back, or change again, at once.
 
 ### Pick Location on Map
 
@@ -40,7 +40,7 @@ A map in the **No Location** bar takes photos for places you have not saved. Dro
 2. Frame an area in the map.
 3. Click the padlock (**Lock Map**) to keep that area.
 
-Protos names the map after your saved place nearest its center. With **Use Apple Maps** on, it can use the Apple Maps name there. Otherwise the name is Map.
+Protos names the map after your saved place nearest its center. With **Use Apple Maps** on in **Settings ▸ General**, it can use the Apple Maps name there. Otherwise the name is Map.
 
 ## Fixes under No Location
 
@@ -50,7 +50,7 @@ Each fix suggests places for the photos in No Location; approve the ones that ar
 
 ### Best Guess
 
-**Best Guess** combines every fix below it, plus one more clue, **Landmarks**, which has no row of its own: whether the photo looks like photos you took at a landmark Apple Photos names. It shows the place it trusts most for each photo, so start here. Landmarks needs **Embed Photos** to have run. See [Let Best Guess choose the answer](data-quality.md#let-best-guess-choose-the-answer).
+**Best Guess** combines every fix below it, plus one more clue, **Landmarks**, which has no row of its own: whether the photo looks like photos you took at a landmark Apple Photos names. It shows the place it trusts most for each photo, so start here. Landmarks needs **Embed Photos** to have run; see [Embed and Match](embeddings.md). See [Let Best Guess choose the answer](data-quality.md#let-best-guess-choose-the-answer).
 
 ### Photos Before and After
 

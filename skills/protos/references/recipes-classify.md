@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-A Classify recipe puts each photo, or each face, in one of a few named classes, such as Indoors or Outdoors. The built-in Classify recipes are in **AI Studio ▸ Recipes**. Each one asks a vision model on your Mac, unless you connect a model server. See [Models](models.md).
+A Classify recipe puts each photo, or each face, in one of a few named classes, such as Indoors or Outdoors. The built-in Classify recipes are in **AI Studio ▸ Recipes**. Each one asks a vision model (a model that reads pictures) on your Mac, unless you connect a model server. See [Models](models.md).
 
 ## How a Classify recipe answers
 
@@ -18,7 +18,7 @@ In a test on 60 photos answered by hand, Visual Notes matched 97 %.
 
 ## Candid or Posed
 
-Candid or Posed says how a photo of people was taken. The classes are Candid, Posed, Selfie and Group Portrait. It reads photos with people in them (the query **Photos with People**). A photo with no people is Not Applicable.
+Candid or Posed says how a photo of people was taken. The classes are Candid, Posed, Selfie and Group Portrait. It reads photos with people in them (the [query](shipped-queries.md) **Photos with People**). A photo with no people is Not Applicable.
 
 Candid means people caught unaware or mid-action. Posed means one or two people posing for someone else's camera. Selfie means taken by someone in the photo. Group Portrait means a posed group.
 
@@ -46,7 +46,7 @@ Horizon finds photos that are not level. The classes are Level, Slightly Tilted 
 
 ## <a id="art"></a>Art
 
-Art finds photos of artworks and sorts them by kind: Ceramics, Drawing, Embroidery and Textile, Painting, Sculpture, Street Art and Murals, or Other. Other holds the rest, such as a mosaic or stained glass. Run **Embed Photos** first. Art runs on all photos, but asks the model only about those whose embedding reads as an artwork, a small share of a library, and those **Embed Photos** has not read yet. The rest are Not Applicable.
+Art finds photos of artworks and sorts them by kind: Ceramics, Drawing, Embroidery and Textile, Painting, Sculpture, Street Art and Murals, or Other. Other holds the rest, such as a mosaic or stained glass. Run [**Embed Photos**](embeddings.md) first. Art runs on all photos, but asks the model only about those whose embedding reads as an artwork, a small share of a library, and those **Embed Photos** has not read yet. The rest are Not Applicable.
 
 A photo with no artwork is Not Applicable, and so is a child's art, a poster, an advertisement, a plant pot or ordinary decor. A photo that [Kids' Art](recipes-describe.md#kids-art-and-keepsakes) says a child made stays out of Art's album, whichever of the two ran first.
 

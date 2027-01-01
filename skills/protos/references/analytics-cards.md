@@ -41,7 +41,7 @@ Overview gives totals for the photos in the filter.
 | Photos in Albums per Year | Each year's photos that are in an album and those in none. Relative shows which years you have sorted. |
 | Albums by Size | Your albums with the most photos in this set. Albums whose names look like working albums, such as "Exclude", "Temp" or "IMG_2024", come last. It is hidden while the Filter Bar has an album open. |
 
-Under the four topic cards at the top of the page, the **Forgotten Gems** shelf shows 20 good photos, picked at random, that are not favorites, in Apple Photos or staged in Protos. **Shuffle Gems** shows others, **Gem Settings** sets the lowest aesthetics score a gem can have, and **Show All** opens every gem in the Library. You review the gems in the Forgotten Gems tool under **Curation**; see [Curation Tools](curating.md#forgotten-gems).
+Under the four topic cards at the top of the page, the **Forgotten Gems** shelf shows 20 good photos, picked at random, that are not favorites in Apple Photos or in Protos. **Shuffle Gems** shows others, **Gem Settings** sets the lowest aesthetics score a gem can have, and **Show All** opens every gem in the Library. You review the gems in the Forgotten Gems tool under **Curation**; see [Curation Tools](curating.md#forgotten-gems).
 
 Right below the gems, the library card shows the whole library, whatever the Filter Bar says, with **Update from Apple Photos**, **Write Changes to Apple Photos** and **Library Info**. Waiting to Sync follows it, then Totals and the cards above.
 
@@ -364,9 +364,9 @@ Search shows one search from Usage, with its matching photos at the top. It open
 | Where, by Area | Its photos per area of about 10 km, brighter for more. |
 | Photos per Country | Its photos in each country, most first. |
 | Cities | Its photos in each city, most first. |
-| Best … by Year | The share of each year's scored photos among its photos in your top 10 % for the score you choose. The dashed line is 10 %, an average year. Years with fewer than 30 scored photos are left out. |
+| Best … by Year | Of its scored photos each year, the share in your top 10 % for the score you choose. The dashed line is 10 %, an average year. Years with fewer than 30 scored photos are left out. |
 | People | The named people in its photos most often. With none, the card says "No named people in its photos". |
-| Cameras over Time | Each year's photos among its photos by camera: that year's most used, the rest as Other. |
+| Cameras over Time | Its photos each year, by camera: that year's most used, the rest as Other. |
 
 ## Related pages
 

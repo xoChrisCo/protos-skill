@@ -77,16 +77,16 @@ An orange count in the **Outside Life** column of **Settings ▸ People** opens 
 A flagged photo has either the wrong date or the wrong person:
 
 - If the date is wrong, correct it. See [Wrong Date](dates.md#wrong-date).
-- If the person is wrong, the Wrong Face fix suggests another person.
+- If the person is wrong, the [Wrong Face](dates.md#wrong-face) fix suggests another person.
 - If the date is right, click the **Date Is Right** answer button.
 
 ## Write person albums to Apple Photos
 
 Apple Photos has no way to take face names from another app, so Protos cannot write a name onto a face. Instead, **Write Changes** keeps an album for each named person in Apple Photos, in the **People** folder inside the **Protos** folder. This is on by default.
 
-A person album holds the photos where the person is named in Apple Photos, or named or approved in Protos. A face with only a suggested name is not included. A face you declined for the person, or marked Stranger or Not a Face, leaves its photo out. Hidden photos, photos in the trash and photos dated before the person's birth date are left out too. Photos found by **Sensitive Photos** or **Identity Documents** wait unless you include them; see [Sensitive photos in albums](write-back.md#sensitive-photos-in-albums).
+A person album holds the photos where the person is named in Apple Photos, or named or approved in Protos. A face with only a suggested name is not included. A face you declined for the person, or marked Stranger or Not a Face, leaves its photo out. Hidden photos, photos in Recently Deleted and photos dated before the person's birth date are left out too. Photos found by **Sensitive Photos** or **Identity Documents** wait unless you include them; see [Sensitive photos in albums](write-back.md#sensitive-photos-in-albums).
 
-1. Name or approve the faces in Protos. The first one starts an album for everyone named in Apple Photos too, and a notice says how many photos wait. **Edit ▸ Undo** takes them all back.
+1. Name or approve the faces in Protos. The first face you name or approve also starts an album for everyone named in Apple Photos, and a notice says how many photos wait. **Edit ▸ Undo** takes them all back.
 2. Choose **File ▸ Write Changes to Apple Photos…**.
 3. Check the **Person Albums** group in the review. It shows the albums each photo goes into, for example In “Anna”.
 4. Click **Write N Changes**. Apple Photos then has one album per person.

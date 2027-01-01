@@ -26,7 +26,7 @@ A run asks what its recipe asks; the Run dialog sets only the run's own choices,
 
 To read what a finished run used:
 
-1. Open the run's AI Album in the Library and start its review.
+1. Open the run's AI Album in the Library and start its review. See [Review an AI Album](ai-albums.md#review).
 2. Choose **Run ▸ Show Run Settings**, or the same item in the window toolbar's **More** menu. The **Run Settings** sheet names the model and the run, then lists each setting with its value, such as **Model** and **Prompt**. The prompt reads "From Settings" or "Edited as Text".
 3. Click **Done**.
 

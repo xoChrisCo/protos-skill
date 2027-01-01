@@ -26,7 +26,11 @@ Choose **File ▸ Update from Apple Photos**. The command has no keyboard shortc
 
 A notice shows the step running now, such as "People and Faces · step 3 of 8 · 42 %". The update runs as a task, and Background Tasks (⌘9) shows the list of steps and the time left. When it finishes, the grid, the Analytics charts and the lists show the new state of your library.
 
-An update replaces only the metadata that came from Apple Photos. Everything Protos computed and everything you did in Protos stays, including model results and the albums you made in Protos. An album you added to Apple Photos and then deleted there goes from Protos too, unless a change to it still waits to be written. While **Also write Assign Tags as keywords** is on, a tag that Protos wrote as a keyword goes too when you have taken the keyword away in Apple Photos. Another exception is a face that Apple Photos has found anew or dropped: Protos works it out again, and a notice says if a name you gave is set aside until the face is found.
+An update replaces only the metadata that came from Apple Photos. Everything Protos computed and everything you did in Protos stays, including model results and the albums you made in Protos. There are three exceptions:
+
+- An album you added to Apple Photos and then deleted there goes from Protos too, unless a change to it still waits to be written.
+- While [**Also write Assign Tags as keywords**](write-back-reference.md#assign-tags-as-keywords) is on, a tag that Protos wrote as a keyword goes when you have taken the keyword away in Apple Photos.
+- When Apple Photos has found a face anew or dropped it, Protos matches your answers about that face again. A notice says if a name you gave is set aside until the face is found.
 
 An update changes nothing in your Photos library. Protos changes the library only when you write changes back with **File ▸ Write Changes to Apple Photos…**. See [Write Changes to Apple Photos](write-back.md). The [command-line tool](cli.md)'s `import` command also adds files to Apple Photos.
 
@@ -41,7 +45,7 @@ Click **Cancel** while the update runs. If the update has run for more than 30 s
 The command is dimmed in three cases:
 
 - **An update is already running.** Wait for it to finish.
-- **The library can't be found.** The library may be on a drive that is not connected. Connect the drive, or locate the library.
+- **The library can't be found.** The library may be on a drive that is not connected. Connect the drive. If you moved the library, click **Locate…** in the notice that says it can't be found.
 - **The Sample Library is open.** It is never updated.
 
 ### The library's drive is not connected
@@ -50,7 +54,7 @@ If the library's drive is not connected, Protos still opens from the imported me
 
 ### <a id="the-update-stops-and-says-to-try-again"></a>The update waits or fails
 
-While another part of Protos is using the imported metadata, the update waits and says so; **Cancel** ends the wait. If the update fails because another program has the file open, close that program and choose **File ▸ Update from Apple Photos** again.
+While another part of Protos is using the imported metadata, the update waits and says so; **Cancel** ends the wait. If the update fails because another program has the imported metadata open, close that program and choose **File ▸ Update from Apple Photos** again.
 
 ## Related pages
 

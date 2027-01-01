@@ -25,7 +25,7 @@ Your purchase, the downloaded models and the thumbnail caches are not in a datab
 
 If that library already has a database, Protos opens it. If it does not, Protos makes one and imports the library's metadata, as in [Getting Started](getting-started.md).
 
-If you opened this library in Protos before and Protos finds that data, it asks "Use your existing Protos data for" and the library's name. Do one of these:
+If the library has no database but Protos finds older data of yours for it, it asks "Use your existing Protos data for" and the library's name. Do one of these:
 
 - To keep the data, click **Use Existing**. Protos works on a copy of the old data and leaves the old file as it was.
 - To begin again, click **Start Fresh**.

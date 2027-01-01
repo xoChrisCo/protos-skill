@@ -48,7 +48,7 @@ Apple Photos shows one photo for a burst, so selecting a burst photo selects one
 2. Under **Include:**, leave **All Photos in Each Burst** on to export every frame of each burst, or turn it off to export only the photos you selected.
 3. Click **Export…**.
 
-Each extra frame is exported once, even when several photos of its burst are selected, and it is named by the same rules as the other files. Frames in the Trash are left out, and so are hidden ones unless the photo you selected is hidden. The preview line in the sheet adds "N from bursts" with the number of extra frames.
+Each extra frame is exported once, even when several photos of its burst are selected, and it is named by the same rules as the other files. Frames in Recently Deleted are left out, and so are hidden ones unless the photo you selected is hidden. The preview line in the sheet adds "N from bursts" with the number of extra frames.
 
 The option is dimmed with the reason "No bursts in this export" when no selected photo is in a burst. It is dimmed with "Every photo of these bursts is already in this export" when you selected all the frames. For the command-line tool, `--skip-burst-frames` exports only the photos you named.
 

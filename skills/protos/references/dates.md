@@ -47,8 +47,6 @@ Four more date clues run in the background and count in Best Guess. They have no
 
 **Data Quality ▸ Wrong Date** lists photos that have a date, but one that cannot be right. Sidebar search also finds the row as Future Date, Outside Life Dates, Age Mismatch or Impossible Dates.
 
-*Picture: The Wrong Location problem: photos of the same person taken too far apart for the time between them, with the buttons for what is wrong, such as the date, the location or the person.*
-
 The Check control in the Filter Bar splits the row by cause:
 
 | Check | Photos it shows |
@@ -75,6 +73,8 @@ Photos you answered leave the list. To see the photos marked with an answer butt
 
 The **Too Fast** check comes from Wrong Location. A photo that is farther from the same person's photos before or after it than a plane could fly in the time between them can have a wrong date as well as a wrong place. To list it here, mark it **Wrong Date** in [Wrong Location](locations.md#wrong-location).
 
+*Picture: The Wrong Location problem: photos of the same person taken too far apart for the time between them, with the buttons for what is wrong, such as the date, the location or the person.*
+
 ### Best Guess, File Dates and Photos Before and After
 
 Wrong Date has the same **Best Guess**, **File Dates** and **Photos Before and After** fixes as No Date. Here they list only photos in Wrong Date, and only ranges that do not include the photo's current day. Approving one replaces the photo's date. Best Guess also weighs the four clues in [Date clues that only Best Guess uses](#date-clues-that-only-best-guess-uses).
@@ -83,7 +83,7 @@ Wrong Date has the same **Best Guess**, **File Dates** and **Photos Before and A
 
 The Life Dates check and the Ages and Life Dates clue need birth and death dates, which you set in **Settings ▸ People**. See [Set a person's birth and death dates](people.md#set-a-persons-birth-and-death-dates).
 
-**Show Photos Outside Life Dates** lists the photos dated before Born or after Died.
+To list the photos dated before Born or after Died, choose **Show Photos Outside Life Dates** in the **⋯** menu in **Settings ▸ People**.
 
 ### Camera Clock
 

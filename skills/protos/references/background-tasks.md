@@ -28,7 +28,7 @@ The list on the left has these parts:
 | Running | The tasks running now. |
 | Queue | Tasks that are waiting, in the order they will start. While the queue is paused, its first row says so. |
 | Paused | Tasks you paused one by one. Shown while there is one. |
-| Idle Tasks | What **Run When Idle** works on. These tasks start when your Mac is on power and has had no keyboard, mouse or trackpad input for 3 minutes. To start them without the 3-minute wait, turn on **Run Now**. Your Mac must still be on power. The switch stays on until you turn it off or quit. A task that is running is under Running. |
+| Idle Tasks | What [**Run When Idle**](recipes.md#the-recipes-table) works on. These tasks start when your Mac is on power and has had no keyboard, mouse or trackpad input for 3 minutes. To start them without the 3-minute wait, turn on **Run Now**. Your Mac must still be on power. The switch stays on until you turn it off or quit. A task that is running is under Running. |
 | Finished | Tasks that finished, were stopped or failed, newest first. They stay listed after you quit. |
 
 Each row shows the task's name and a line such as "312 of 1 204 faces · 2.1 faces/s · 9 min left". To see a task's detail, click its row: progress, speed, the time left, facts about the task and its log.
@@ -50,7 +50,7 @@ Do one of these:
 
 A task you pause keeps its place in the order, and the next task starts. **Run ▸ Resume Paused Tasks** resumes all paused tasks.
 
-**Stop** ends that task only. Protos asks first when a run of a recipe that asks a model has already done some work, when you stop a running update, **Compact Database** or a move of the models, and always when you stop two or more tasks. What a recipe run finished stays in its run, and you can resume a run of a recipe that asks a model from Finished. To carry on any other recipe, run it again with **Only New** (**Only Unchecked** for Rotation Check).
+**Stop** ends that task only. Protos asks first when a run of a recipe that asks a model has already done some work, when you stop a running update, **Compact Database** or a move of the models, and always when you stop two or more tasks. What a recipe run finished stays in its run. If the recipe asks a model, you can resume the run from the Finished list. To carry on any other recipe, run it again with **Only New** (**Only Unchecked** for Rotation Check).
 
 ### Change the order
 
@@ -62,7 +62,7 @@ The toolbar has **Pause Queue** or **Resume Queue**, **Stop All** and **Clear Fi
 
 ## How the queue decides what runs
 
-A run you start yourself goes to the top and starts at once. That includes **Run** in the Run dialog, **Retry** on a failed recipe run and **Run All Steps**. If as many tasks are running as **Run at once** allows, the running task lowest in the list gives way and goes back to waiting in the Queue. It is not paused: it starts again automatically at its place in the list when a task ends, and a recipe run carries on from the photos it already did. Only a task that can pause gives way. While Pause Queue is on, your run still starts, and a notice says the rest waits until you resume the queue. Tasks that the app starts on its own join the bottom of the Queue.
+A run you start yourself goes to the top and starts at once. That includes **Run** in the Run dialog, **Retry** on a failed recipe run and **Run All Steps**. If as many tasks are running as the **Run at once** setting allows, the running task lowest in the list gives way and goes back to waiting in the Queue. It is not paused: it starts again automatically at its place in the list when a task ends, and a recipe run carries on from the photos it already did. Only a task that can pause gives way. While Pause Queue is on, your run still starts, and a notice says the rest waits until you resume the queue. Tasks that the app starts on its own join the bottom of the Queue.
 
 Other tasks start from the top of the Queue. Tasks of different kinds can run at the same time; tasks of the same kind follow each other, except that recipe runs go up to **Run at once**. Two kinds of task differ:
 
@@ -94,7 +94,7 @@ The task indicator sits at the leading end of the toolbar, before the sidebar bu
 | A clock | Tasks wait their turn. Click it to open Background Tasks. |
 | An orange mark | A failure you have not seen yet. Click it to open Background Tasks. |
 
-While tasks run, click the ring to open a popover. Each task has a line with its name and percentage, a bar and a stop button. The stop button stops that task at once, without asking, and you can resume a run of a recipe that asks a model from Finished. Other tasks have to be started again.
+While tasks run, click the ring to open a popover. Each task has a line with its name and percentage, a bar and a stop button. The stop button stops that task at once, without asking. If it was a run of a recipe that asks a model, you can resume it from the Finished list. Other tasks have to be started again.
 
 ## Read the status bar
 

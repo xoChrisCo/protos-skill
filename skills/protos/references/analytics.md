@@ -33,7 +33,7 @@ A card that lacks its data says what it needs, such as "Fingerprints Needed". A 
 
 ## Open the photos behind a number
 
-To see the photos behind a bar or a figure, click it. On bars, ranked rows, heatmaps, stacked areas and the world map, a half-width card opens in Explore, and a full-width card holds the mark and shows its photos under the chart; **Show in Library**, there or in the mark's context menu, opens them. On other charts and figures, the Library opens at once. There the Filter Bar shows the filters that narrow the numbers. To return to the Analytics page, choose **Go ▸ Back** or press ⌘[.
+To see the photos behind a bar or a figure, click it. On bars, ranked rows, heatmaps, stacked areas and the world map, the photos show under the chart; a half-width card first [opens large](#open-a-card-large). To open them in the Library, click **Show in Library** there, or right-click the bar or row and choose it. On other charts and figures, the Library opens at once. There the Filter Bar shows the filters that narrow the numbers. To return to the Analytics page, choose **Go ▸ Back** or press ⌘[.
 
 ## <a id="look-at-one-month-year-trip-or-week-time"></a>Look at one month, year, trip or week
 

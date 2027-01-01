@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-A filter keeps the photos that match a condition. Filters stack, and each one narrows the result further. The filters in use show in the Filter Bar, under the toolbar of the **Library** and **Analytics** tabs. The Library, Analytics and exports use the same filters, except that Analytics leaves out a sidebar row, saved query or tool you clicked.
+A filter keeps the photos that match a condition. Filters stack, and each one narrows the result further. The filters in use show in the Filter Bar, under the toolbar of the **Library** and **Analytics** tabs. The Library, Analytics and exports use the same filters, except that Analytics ignores a saved query, a tool or a sidebar row you opened with a plain click, unless the row is in **Albums**.
 
 ## Use the Filter Bar
 

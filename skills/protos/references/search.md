@@ -32,7 +32,7 @@ Suggestions drop down as you type: filters, people, landmarks and keywords. Choo
 
 Search by meaning finds a beach photo for "beach" even when the photo has no caption, keyword or label that says beach. It compares your words with what each photo shows.
 
-Search by meaning needs a one-time setup, which downloads a search model and then reads each photo once, on your Mac, in the background:
+Search by meaning needs a one-time setup, which downloads a search model and then reads each photo once, on your Mac, in the background. If you left **Search by Meaning** selected when you first opened the library, Protos has started it. Otherwise:
 
 1. Search for a word that finds nothing. The grid offers **Set Up Search by Meaning…**, and its tooltip gives the size of the model.
 2. Click **Set Up Search by Meaning…**, then click **Run** in the dialog, or **Add to Queue** while other tasks are running. Protos downloads the model and starts the **Embed Photos** task.

@@ -24,7 +24,7 @@ The General pane shows your purchase, and sets which library opens, where a copy
 | **Privacy** | Has **Locked Rows**, **Use Apple Maps** (off at first; maps and place search then use Apple) and **Hide in Analytics** (which sensitive photos Analytics doesn't show, from **4 Underwear and up** at first). With **Locked Rows** on, Protos asks for Touch ID or your password before it opens the Library rows of **Hidden in Protos**, Identity Documents and Sensitive Photos. It locks those rows, not the photos everywhere; see [Locked Rows](privacy.md#locked-rows). |
 | **Formats** | Sets **Measurement System** (System, Metric or Imperial), **First Day of Week** and **Time Format** (System, 12-Hour or 24-Hour). System follows Language & Region in System Settings. |
 | **Answers** | Has **Sounds**: one sound when you approve or choose, and another when you decline. |
-| **Write Changes** | Has **Keywords**: **Also write Assign Tags as keywords**. See [Write Changes to Apple Photos](write-back.md). |
+| **Write Changes** | Has **Keywords**: with **Also write Assign Tags as keywords** on, each tag you give in **Assign Tags** from then on also goes to Apple Photos as a keyword when you write changes. See [Assign Tags as keywords](write-back-reference.md#assign-tags-as-keywords). |
 | **Windows** | Has **Last View**: **Continue where you left off** reopens each window as you left it. **Clear Saved State…** returns the app to how it looks the first time you open it, and keeps your saved queries, scores and settings. |
 
 ### Library rows
@@ -163,7 +163,7 @@ The Processing pane lets Protos read your photos while your Mac is idle, and new
 
 | Switch | What it does |
 |---|---|
-| **Run When Idle** | Reads the older photos in the recipe's Recommended Library Filter while your Mac is idle, in turns of about 30 minutes. |
+| **Run When Idle** | Reads the older photos in the recipe's Recommended Library Filter (the photos its Run dialog starts with) while your Mac is idle, in turns of about 30 minutes. |
 | **Run on Import** | Reads the photos that are new since the last update. With **Prepare** on **When the Mac is idle and on power** (the default), most recipes wait until your Mac is idle. With **While you use Protos**, they start at once. With only Run When Idle on, new photos wait for the next idle time. |
 
 The recipes that read embeddings start with both switches on, including the face recipes Estimated Age, Odd Moments and Outfits. The other recipes start with both off, except Fingerprints and Photo File Info, which start with **Run on Import** on. **Restore Defaults** puts every switch back to that. A warning under a recipe says why it cannot run yet, with a button that fixes it, such as **Embed With** or **Show in AI Studio**. When **Prepare** in [Background Tasks](#background-tasks) is **Only when you ask**, nothing runs automatically. The same switches are in [the Recipes table](recipes.md#the-recipes-table).
@@ -183,7 +183,7 @@ To run the benchmark, click **Run Benchmark**, or **Run Again**. If other tasks 
 
 ## Background Tasks
 
-The Background Tasks pane sets when Protos prepares pages automatically and how the task queue behaves. See [Background Tasks and the Console](background-tasks.md).
+The Background Tasks pane sets when Protos prepares pages automatically and how the task queue behaves. See [Background Tasks](background-tasks.md).
 
 *Picture: The Background Tasks pane of Settings: Prepare, with While you use Protos, When the Mac is idle and on power and Only when you ask, and a Queue block with Run at once and Retry* Background Tasks sets when Protos prepares counts and pages by itself, and how its task queue runs.
 

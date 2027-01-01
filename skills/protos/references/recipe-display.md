@@ -36,7 +36,7 @@ To open the view, choose **Edit View…** from the same menu, or right-click a r
 ### Name the ends and steps of a scale
 
 - **Low End** and **High End** are the words for the two ends of the scale, such as Dull and Memorable. Next to each, a sort name sets how sort menus call that end, such as "Most Memorable First".
-- **Step Names** is for scales of up to 9 steps. Give each step a short name, such as "Keeper". The Library uses the name in section headers, menus and filters. To use the step's own description instead, leave the name empty.
+- **Step Names** is for scales that go no higher than 9. Give each step a short name, such as "Keeper". The Library uses the name in section headers, menus and filters. To use the step's own description instead, leave the name empty.
 
 ### Split photos in two at one score
 
@@ -46,7 +46,7 @@ Turn on **Cut-Off** and set a value in the unit shown, say 70. The histogram dra
 
 **Named Ranges** is a table with a **Name**, a **From** and a **To** for each range. To add a range, click **+**; to remove the selected one, click **−**. A view takes up to 8 ranges.
 
-Each range becomes a choice in the histogram's pop-up menu and in the row's menu, and a section under Group By. Without named ranges, those menus offer each step if the scale has up to 9 named steps. Otherwise they offer the lowest and the highest tenth of the photos.
+Each range becomes a choice in the histogram's pop-up menu and in the row's menu, and a section under Group By. Without named ranges, those menus offer each step if the scale goes no higher than 9 and its steps have names. Otherwise they offer the lowest and the highest tenth of the photos.
 
 ### Set the first sort and grouping
 
@@ -54,4 +54,4 @@ Each range becomes a choice in the histogram's pop-up menu and in the row's menu
 
 ## Review a run's answers
 
-A run's scores are a model's guesses. To check them, review the run's AI Album: approve the photos the model got right and decline the rest. See [Review an AI Album](ai-albums.md#review).
+A run's scores are a model's guesses. To check them, review the run's AI Album: approve the scores the model got right, and give the others the step that fits. On a scale that goes higher than 9, click **Decline** instead. See [Review an AI Album](ai-albums.md#review).
