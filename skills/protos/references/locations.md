@@ -12,7 +12,7 @@ A place you give is saved in Protos and stands in for the one in Apple Photos. I
 
 ## No Location
 
-**Data Quality ▸ No Location** lists photos with no place, such as scans, downloads and old pictures. To put them on the map, give them a place and write it to Apple Photos. Sidebar search also finds the row as Assign Locations or Missing Location.
+**Data Quality ▸ No Location** lists photos with no place, such as scans, downloads and old pictures. To put them on the map, give them a place, write it to Apple Photos, and then choose **File ▸ Update from Apple Photos**. Sidebar search also finds the row as Assign Locations or Missing Location.
 
 1. Select **No Location**.
 2. Drag photos onto a saved place in the bar at the bottom, or select them and press the place's number key. The photos take that place. If you have no saved places yet, first click **+** or **⋯** in the bar and choose **New Place…**.
