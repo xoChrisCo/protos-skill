@@ -10,7 +10,7 @@ To export the data Protos holds about your photos, see [Export and Copy Data](ex
 
 ## Export photos
 
-Export Photos works only on the System Photo Library. It works in the Library and in Analytics.
+Export Photos works in the Library and in Analytics, with any library except the Sample Library.
 
 1. In the Library, select the photos. With nothing selected, the export covers the photos in view.
 2. Choose **File ▸ Export ▸ Export Photos…** (⇧⌘E). The menu item shows the count, for example "Export 12 Photos…".
@@ -19,7 +19,7 @@ Export Photos works only on the System Photo Library. It works in the Library an
 5. Set **Folders** and **File Name**, and under **Advanced Options**, **When a Name Is Too Long**. See [Choose the folders for exported photos](#choose-the-folders-for-exported-photos), [Set the file names](#set-the-file-names) and [Shorten names that are too long](#shorten-names-that-are-too-long). **Preview** shows how many photos and folders the export writes, and the first file names. For a large export, click **Preview** to work them out, and **Update Preview** after a change.
 6. Click **Export…** and choose a folder. Protos writes the files there.
 
-Protos gets the photos from Apple Photos as they look now, so it needs your permission to read Apple Photos. When access is denied, the menu item is dimmed with the reason "Allow access to Photos in Privacy & Security first", and the sheet offers **Open Privacy Settings**.
+From the System Photo Library, Protos gets the photos from Apple Photos as they look now, so it needs your permission to read Apple Photos. From another library, it reads the library's own files. When access is denied, the sheet's **Export…** button is dimmed with the reason "Allow access to Photos in Privacy & Security first", and the sheet offers **Open Privacy Settings**.
 
 These options in the sheet decide what goes into the files:
 
@@ -27,12 +27,12 @@ These options in the sheet decide what goes into the files:
 |---|---|
 | **Include ▸ Title, Keywords, and Caption** | Puts the title, keywords and caption in each file. |
 | **Include ▸ Location Information** | Puts the location in each file. The camera's GPS time stays, and so do its altitude and direction when the place is still the camera's own. |
-| **Sidecar File** | **None** is the default. **JSON: Everything Protos Holds** writes a JSON file beside each photo with every value Protos holds for it, and leaves out what you turned off under **Include**. |
+| **Sidecar File** | **None** is the default. **JSON: Everything Protos Holds** writes a JSON file beside each photo with every value Protos holds for it except embeddings, and leaves out what you turned off under **Include**. |
 | **Movie Quality** | Sets how videos are exported. |
 
-A video that Apple Photos does not hand over within 10 minutes is skipped, with that reason. **Stop** works while Protos waits. A photo removed from the library since you chose it is skipped too, with the reason "No longer in the library".
+A video that Apple Photos does not hand over within 10 minutes is skipped, with that reason. **Stop** works while Protos waits. A photo removed from the library since you chose it is skipped too, with the reason "No longer in the library", or "No longer in Photos" if you deleted it and haven't updated since.
 
-Protos remembers your choices. Exported photos always carry your rating inside the file.
+Protos remembers your choices. Exported JPEG, TIFF and PNG files always carry your rating. Videos don't, and unmodified originals carry it only in the XMP sidecar.
 
 To hand photos to another app instead, choose **File ▸ Share**.
 
@@ -44,7 +44,7 @@ Apple Photos shows one photo for a burst, so selecting a burst photo selects one
 2. Under **Include:**, leave **All Photos in Each Burst** on to export every frame of each burst, or turn it off to export only the photos you selected.
 3. Click **Export…**.
 
-Each extra frame is exported once, even when several photos of its burst are selected, and it is named by the same rules as the other files. Frames in the Trash or hidden are left out. The preview line in the sheet adds "N from bursts" with the number of extra frames.
+Each extra frame is exported once, even when several photos of its burst are selected, and it is named by the same rules as the other files. Frames in the Trash are left out, and so are hidden ones unless the photo you selected is hidden. The preview line in the sheet adds "N from bursts" with the number of extra frames.
 
 The option is dimmed with the reason "No bursts in this export" when no selected photo is in a burst. It is dimmed with "Every photo of these bursts is already in this export" when you selected all the frames. For the command-line tool, `--skip-burst-frames` exports only the photos you named.
 
@@ -123,11 +123,11 @@ Some parts take more than one click:
 
 ## Shorten names that are too long
 
-macOS limits a file name to 255 bytes, which is 255 plain letters. **When a Name Is Too Long**, under **Advanced Options** in the Export Photos sheet, sets how Protos shortens a name that goes over.
+macOS limits a file name to 255 bytes, which is 255 plain letters. **When a Name Is Too Long**, under **Advanced Options** in the Export Photos sheet, sets how Protos shortens a name that goes over. With **Make names from:** set to **SQL**, names are not shortened.
 
 **Longest name:** counts bytes, not letters, and includes the extension. It starts at 249, which leaves room for a number such as "(2)". Letters such as é take 2 bytes, Chinese characters 3 and emoji 4, so names with them reach the limit sooner.
 
-If the files will go to Windows, a zip file, a USB stick or a cloud folder, select **Keep names short for Windows and zip files**. It keeps names to 100 characters and the whole path under 260, and it avoids reserved names such as CON and a name that ends in a dot or a space. While it is ticked, **Longest name:** is dimmed with the reason "Windows names are kept to 100 characters".
+If the files will go to Windows, a zip file, a USB stick or a cloud folder, select **Keep names short for Windows and zip files**. It keeps names to 100 characters and the path inside the export folder under 260, and it avoids reserved names such as CON and a name that ends in a dot or a space. While it is ticked, **Longest name:** is dimmed with the reason "Windows names are kept to 100 characters".
 
 When a name is too long, Protos works down a list of steps and stops as soon as the name fits. The steps run in this order by default:
 
@@ -153,7 +153,7 @@ To skip a step, deselect it. To run a step earlier or later, use its arrows. If 
 
 ## Handle a file name that is taken
 
-An export never overwrites a file that it did not write. Two names count as the same when they differ only in letter case or accents, as on a Mac disk. Two settings under **Advanced Options** decide what Protos does:
+An export never overwrites a file that it did not write. Two names count as the same when they differ only in letter case, as on a Mac disk. Two settings under **Advanced Options** decide what Protos does:
 
 - **When a File Is Already There:** applies when the folder already has a file with that name.
   - **Replace What This Export Wrote** is the default. A file that an earlier export wrote, and that has not changed since, goes to the Trash, and the new file takes its name. Any other file stays, and the new file gets a number.

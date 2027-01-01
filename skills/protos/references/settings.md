@@ -1,6 +1,6 @@
 # Settings
 
-> What each of the 15 Settings panes does, from General to Advanced, with the choices it offers and a link to every default.
+> What each of the 15 Settings panes does, from General to Advanced, with the choices it offers and links to their defaults.
 
 Applies to Protos 1.0.
 
@@ -8,7 +8,7 @@ Settings holds the app's preferences: defaults, limits, and the keys for outside
 
 *Picture: The Settings window on its Grid & Thumbnails pane, with the panes listed in its sidebar.*
 
-Settings are saved with the library. For each setting and its default, see [Settings Options](reference-settings.md). Anything you run or watch, such as a recipe or a download, is in the main window, not in Settings.
+Some settings are saved with the library and the rest are kept for the app on this Mac; see [Advanced](#advanced). For most settings and their defaults, see [Settings Options](reference-settings.md). Recipes run in the main window, not in Settings.
 
 ## General
 
@@ -20,8 +20,8 @@ The General pane shows your purchase, and sets which library opens, where a copy
 |---|---|
 | **Purchase** | Shows whether your Mac is unlocked. While it is not, **Unlock Protos…** opens the unlock window. See [Buying Protos](license.md). |
 | **Library** | Shows the Photos library in use, with its location, a **System Photo Library** badge and a **Show in Finder** button. To read another library, choose **File ▸ Open Apple Photos Library…**. Its **Copy of Data** row sets where Protos keeps a copy of your data; see [Back Up and Move Your Protos Data](backup.md). See [Library rows](#library-rows). |
-| **Global Filter** | Hides photos from the whole app, for example everything before 1995, once you have bought Protos. To set it, type a condition such as `year > 1994`, or `photo.sensitive < 7` for an AI Album's score, and click **Apply**; the library then reopens. See [Scores in a condition](filters.md#scores-in-a-condition). See [Hide photos from the whole app](filters.md#hide-photos-from-the-whole-app-with-the-global-filter). |
-| **Privacy** | Has **Locked Rows**. With it on, Protos asks for Touch ID or your password before it opens the Library rows of **Hidden in Protos**, Identity Documents and Sensitive Photos. It locks those rows, not the photos everywhere; see [Locked Rows](privacy.md#locked-rows). |
+| **Global Filter** | Hides photos from the whole app, for example everything before 1995, once you have bought Protos. To set it, type a condition such as `year > 1994`, or `photo.sensitive_step < 7` for an AI Album's score, and click **Apply**; the library then reopens. See [Scores in a condition](filters.md#scores-in-a-condition). See [Hide photos from the whole app](filters.md#hide-photos-from-the-whole-app-with-the-global-filter). |
+| **Privacy** | Has **Locked Rows**, **Use Apple Maps** (off at first; maps and place search then use Apple) and **Hide in Analytics** (which sensitive photos Analytics doesn't show, from **4 Underwear and up** at first). With **Locked Rows** on, Protos asks for Touch ID or your password before it opens the Library rows of **Hidden in Protos**, Identity Documents and Sensitive Photos. It locks those rows, not the photos everywhere; see [Locked Rows](privacy.md#locked-rows). |
 | **Formats** | Sets **Measurement System** (System, Metric or Imperial), **First Day of Week** and **Time Format** (System, 12-Hour or 24-Hour). System follows Language & Region in System Settings. |
 | **Answers** | Has **Sounds**: one sound when you approve or choose, and another when you decline. |
 | **Write Changes** | Has **Keywords**: **Also write Assign Tags as keywords**. See [Write Changes to Apple Photos](write-back.md). |
@@ -83,12 +83,12 @@ The Places pane holds two settings, then every place in one outline: the names A
 
 | Setting | What it does |
 |---|---|
-| **Look Up Addresses with Apple Maps** | Names the spots in Places to Name that have only coordinates. Protos sends Apple each spot's coordinates, never photos. Off until you turn it on. |
+| **Look Up Addresses with Apple Maps** | Names the spots in Places to Name that have only coordinates. Protos sends Apple each spot's coordinates, never photos. Off until you turn it on, and dimmed until **Use Apple Maps** is on in **Settings ▸ General**. |
 | **New Place Radius** | How far from its pin a new place of yours reaches. Each place can change its own radius later. |
 
 ## People
 
-The People pane lists the people you named in Apple Photos, with the dates they were born and died. The top of the pane lists the three places that use these life dates, each with a mark that shows whether it is on. A dimmed link's tooltip names the date it still needs.
+The People pane lists the people you named in Apple Photos or in Protos, with the dates they were born and died. The top of the pane lists the three places that use these life dates, each with a mark that shows whether it is on. A dimmed link's tooltip names the date it still needs.
 
 *Picture: The People pane of Settings: Albums in Apple Photos, the Me choice, and a table of people with Name in Photos, Display Name, Album and Born columns* People sets how people appear in Protos and in Apple Photos, and holds their display names and birth dates.
 
@@ -96,7 +96,7 @@ The People pane lists the people you named in Apple Photos, with the dates they 
 |---|---|---|
 | Life Dates in Data Quality | Born or Died | **Library ▸ Data Quality ▸ Wrong Date ▸ Life Dates** |
 | Estimated Age | Born, and a run of Estimated Age | **Analytics ▸ Person ▸ Estimated Age** |
-| Age on the Person page | Born | **Analytics ▸ Person**: age, Growing Up, Estimated Age |
+| Age on the Person page | Born | **Analytics ▸ Person**: age and Growing Up |
 
 To set a person's dates, see [Set a person's birth and death dates](people.md#set-a-persons-birth-and-death-dates). Life dates are kept in Protos, not in Apple Photos.
 
@@ -138,9 +138,9 @@ Defaults: [Settings Options](reference-settings.md#options-in-analytics).
 
 ## Models
 
-The Models pane sets where model files are kept, how recipes reach outside models and which model the AI Helpers use. To download models and see what your Mac can run, go to **AI Studio ▸ Models**; see [Models](models.md).
+The Models pane sets where model files are kept and which model the AI Helpers use. The model server is in [Integrations](#integrations). To download models and see what your Mac can run, go to **AI Studio ▸ Models**; see [Models](models.md).
 
-*Picture: The Models pane of Settings below the models folder: Backups, and the AI Helpers that write SQL, filters and recipes from your words.* Models sets where model weights live, how outside models run and which model the AI Helpers use.
+*Picture: The Models pane of Settings below the models folder: Backups, and the AI Helpers that write SQL and filters from your words.* Models sets where model weights live and which model the AI Helpers use.
 
 | Setting | What it does |
 |---|---|
@@ -152,14 +152,14 @@ Defaults: [Settings Options](reference-settings.md#options-in-models).
 
 ## Processing
 
-The Processing pane lets Protos read your photos while your Mac is idle, and new photos as they arrive. The work runs only while Protos is open, stops while you use your Mac, and shows in Background Tasks. Nothing downloads automatically.
+The Processing pane lets Protos read your photos while your Mac is idle, and new photos as they arrive. The work runs only while Protos is open and shows in Background Tasks. Idle work stops while you use your Mac; reading new photos can go on. Nothing downloads automatically.
 
 *Picture: The Processing pane of Settings: the models that embed new photos and faces, the Run When Idle switch, and each recipe's Run When Idle and Run on Import switches* Processing sets which models embed new photos and which recipes run on import and while your Mac is idle.
 
 | Block | What it does |
 |---|---|
-| **1 Embed New Photos and Faces** | Lists the embedding models. Each selected model reads new photos and faces, so the recipes that use it can answer. A line says "Needed by" a recipe that is on while its model is not selected. See [Embed and Match](embeddings.md). |
-| **2 Recipes** | Lists the recipes, each with **Fast**, **Medium** or **Slow** (under a tenth of a second a photo, about a second, or longer) and two switches. |
+| **Embed New Photos and Faces** | Lists the embedding models. Each selected model reads new photos and faces, so the recipes that use it can answer. A line says "Needed by" a recipe that is on while its model is not selected. See [Embed and Match](embeddings.md). |
+| **Recipes** | Has a **Run When Idle** switch for all recipes, then lists the recipes, each with **Fast**, **Medium** or **Slow** (under a tenth of a second a photo, about a second, or longer) and two switches. |
 
 | Switch | What it does |
 |---|---|
@@ -179,7 +179,7 @@ The Benchmark pane times your Mac on your photos, so that time estimates fit you
 | **Scale Estimates By** | Chooses between **Your Benchmark** and **Estimated**. Each shows how many times longer your Mac takes than the reference Mac that the built-in timings come from. |
 | **Benchmark** | Shows what the benchmark tests (**Tests**), about how long it takes (**Duration**) and the last result. |
 
-To run the benchmark, click **Run Benchmark**, or **Run Again**. If other tasks are running, the button reads **Add to Queue**, and nothing else starts while the benchmark runs. For timings you can trust, plug your Mac in and close other apps first. The button stays dimmed until you open a library with photos. See [Time the embedding steps](model-speed.md#time-the-embedding-steps).
+To run the benchmark, click **Run Benchmark**, or **Run Again**. If other tasks are running, the button reads **Add to Queue**, and nothing else starts while the benchmark runs. For timings you can trust, plug your Mac in and close other apps first. The button is dimmed when no SigLIP 2 model is downloaded, in Low Power Mode or when your Mac is too warm. With no library open, the pane asks you to open one first. See [Time the embedding steps](model-speed.md#time-the-embedding-steps).
 
 ## Background Tasks
 
@@ -206,7 +206,7 @@ The Integrations pane lists the outside services Protos reaches and the keys the
 
 | Row | What it does |
 |---|---|
-| **Services** | Apple Maps, Hugging Face and a Model Server, each with what it is for and what it receives. For when Protos contacts each, see [What uses the network](privacy.md#what-uses-the-network). |
+| **Services** | Apple Maps and Hugging Face, each with what it is for and what it receives. For when Protos contacts each, see [What uses the network](privacy.md#what-uses-the-network). |
 | **Model Server** | Connects Ollama, LM Studio or another model server, so recipes can run on models you already have. To connect, type its address and click **Connect**. To forget it, click **Disconnect**. A server on another computer needs **Allow a server on another computer**. See [Use a model you already have in Ollama or LM Studio](models.md#use-a-model-you-already-have-in-ollama-or-lm-studio) and [What a model server receives](models.md#what-a-model-server-receives). |
 | **Location History** | Shows the Google Maps Timeline export you imported, with its span and points. **Remove Location History…** deletes the points from your Mac. See [Import your Google location history](places.md#import-your-google-location-history). |
 
@@ -246,13 +246,13 @@ The Advanced pane holds the settings file and the Console level.
 
 Defaults: [Settings Options](reference-settings.md#options-in-advanced).
 
-Each library keeps its own settings inside its .protos package, so opening a library brings its settings with it, and you never need to save or load them.
+Each library keeps its own settings inside its .protos package, such as the Global Filter, sort, history, Analytics and recipe switches, so opening a library brings them with it. Others, such as formats, caches, models, the model server and Background Tasks, are kept once for the app on this Mac.
 
 ### Export, import or reset settings
 
 Use **Export Settings…** and **Import Settings…** only to copy settings to another library or to keep a copy.
 
-To export, click **Export Settings…**. Protos writes every setting to one JSON file.
+To export, click **Export Settings…**. Protos writes the settings in its settings files to one JSON file. Not included are **Use Apple Maps**, **Locked Rows**, **Hide in Analytics**, **Look Up Addresses with Apple Maps**, **New Place Radius**, **Exported Images**, **Me**, **Albums in Apple Photos**, and the models and **Copy of Data** folders.
 
 To import:
 
@@ -264,6 +264,6 @@ To import:
 
 ## Related pages
 
-- [Settings Options](reference-settings.md) lists every key and default.
+- [Settings Options](reference-settings.md) lists setting keys and their defaults.
 - [Getting Started](getting-started.md) covers choosing a library.
 - [Menu Commands and Shortcuts](reference-commands.md) lists every command.

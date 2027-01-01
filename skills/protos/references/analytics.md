@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Analytics shows charts and counts for the photos the Library shows. To open it, choose **Go ▸ Analytics** or press ⌘2. Analytics has the same sidebar, search and Filter Bar as the Library, and every chart changes when you change the filter. You can click a count to see its photos. For the cards on each page, see [Analytics Cards](analytics-cards.md).
+Analytics shows charts and counts for the photos your Filter Bar and open album show. To open it, choose **Go ▸ Analytics** or press ⌘2. Analytics has a sidebar of its own, with its pages and a **Search Analytics** field, and the same Filter Bar as the Library. Changing the filter changes the charts, except those on Usage and Overview's library card. You can click a count to see its photos. For the cards on each page, see [Analytics Cards](analytics-cards.md).
 
 *Picture: The Analytics tab's Overview page: cards that sum up the library, its photos by year and its scores.*
 
@@ -14,26 +14,26 @@ To change the page, use its row under Analytics in the sidebar, or **Go ▸ Anal
 
 | Page | What it shows |
 |---|---|
-| Overview | Totals for the whole library: albums by size, photos in albums per year, media types, megapixels and storage. See [Overview](analytics-cards.md#overview). |
+| Overview | Totals for the photos in the filter: albums by size, photos in albums per year, media types, megapixels and storage. See [Overview](analytics-cards.md#overview). |
 | Time | When you took photos, by year, month, day of the week and hour. See [Time](analytics-cards.md#time). |
 | Places | Countries, cities, trips and the share of photos with a location, with a map. See [Places](analytics-cards.md#places). |
 | People | Named people, faces, the share of photos with faces and who is photographed most. See [People](analytics-cards.md#people). |
-| Content | Scene labels, photos with text, the top label and the top word, and the card **What Your Library Answers To**, which shows what your AI Albums found, such as activities. See [Content](analytics-cards.md#content). |
+| Content | Scene labels, photos with text, the top label and the top word, and the card **What Your Library Answers To**, which shows how many photos are likely to show each word of a built-in list, such as Beach. See [Content](analytics-cards.md#content). |
 | Color | Your photos' colors over time, in palettes and as measures, in 14 cards. See [Color](analytics-cards.md#color). |
 | Gear | Cameras, lenses and a median exposure. See [Gear](analytics-cards.md#gear). |
 | Sources | The apps and people your photos came from, and the apps that edited them. See [Sources](analytics-cards.md#sources). |
 | Videos | Your videos: the longest ones, their length, kind, shape and size, resolution and frame rate, and each year's share of videos. See [Videos](analytics-cards.md#videos). |
-| AI Albums | How many of your photos each AI Album has looked at. See [AI Albums](analytics-cards.md#ai-albums). |
-| Data Quality | How much of the library passes each Data Quality check. See [Data Quality](analytics-cards.md#data-quality). |
+| AI Albums | How many photos each AI Album has written results for. See [AI Albums](analytics-cards.md#ai-albums). |
+| Data Quality | The share of photos that pass every Data Quality check, and how many each check flags. See [Data Quality](analytics-cards.md#data-quality). |
 | Usage | How you use Protos: time in each tab, Tool, album and page, the commands you run, what you search for and the photos you view. See [Usage](analytics-cards.md#usage). |
 
-Four more pages open from other pages. To open **Person**, choose a person on People. To open **Camera** or **Lens**, choose a camera or a lens on Gear. To open **Search**, choose a search on Usage. While one of them shows, the pop-up keeps the name of the page you opened it from.
+Four more pages open from other pages. To open **Person**, choose a person on People. To open **Camera** or **Lens**, choose a camera or a lens on Gear. To open **Search**, right-click a search on Usage and choose **Show Search Page**. While one of them shows, it has its own row in the sidebar, under its page.
 
-A card that lacks its data says what it needs, such as "Fingerprints Needed". It has two buttons: one that starts with **Run** or **Set Up** and collects the data, and **Show in AI Studio**. While that runs, the card shows its progress. When it has run on only part of the library, the card says "Based on N of M photos" and offers **Run the Rest…**.
+A card that lacks its data says what it needs, such as "Fingerprints Needed". A button that starts with **Run** or **Set Up** collects the data, and beside **Run** is **Show in AI Studio**. While that runs, the card shows its progress. When it has run on only part of the library, the card says "Based on N of M photos" and offers **Run the Rest…**. With less than a fifth processed, it shows no chart yet.
 
 ## Open the photos behind a number
 
-To see the photos behind a bar or a figure, click it. The Library opens with those photos, and the Filter Bar shows the filters that narrow the numbers. To return to the Analytics page, choose **Go ▸ Back** or press ⌘[.
+To see the photos behind a bar or a figure, click it. On bars, ranked rows, heatmaps, stacked areas and the world map, a half-width card opens in Explore, and a full-width card holds the mark and shows its photos under the chart; **Show in Library**, there or in the mark's context menu, opens them. On other charts and figures, the Library opens at once. There the Filter Bar shows the filters that narrow the numbers. To return to the Analytics page, choose **Go ▸ Back** or press ⌘[.
 
 ## <a id="look-at-one-month-year-trip-or-week-time"></a>Look at one month, year, trip or week
 
@@ -48,16 +48,16 @@ A period adds cards of its own, such as a month's Calendar, a year's Months and 
 
 ## Map the countries you visited by year
 
-The **Where** map on **Analytics ▸ Places** shades each country you have photos in.
+The **Where** map on **Analytics ▸ Places** shades the countries you have photos in. A country with only a few photos is left out, as set in [Settings](settings.md#analytics), and one marked Not Visited is not shaded.
 
 - To pick a range of years, drag the **From** and **To** handles under the legend.
-- To step through the years, one a second, click **Play**.
+- To step through the years, click **Play**.
 
 A line under the map gives how many countries the range covers, such as "2014–2019 · 23 countries". While Play runs, the line adds " · 3 new" when a year adds countries.
 
 A country you mark Visited with a first-visit year counts from that year, even before your first photo there. You set this in **Settings ▸ Analytics ▸ Countries Visited Override**. See [Settings](settings.md#analytics).
 
-A visited country with no photos in the range has one muted color, which the legend calls **Visited, no photos**. Clicking such a country does nothing, because it has no photos to open. To see why the country is shaded, point at it. The tooltip reads, for example, "Portugal · First visit 2016 · No photos in 2014–2019". A country marked Visited with no date looks the same when the range covers all years.
+A visited country with no photos in the range has one muted color, which the legend calls **Visited, no photos**. Clicking such a country does nothing, because it has no photos to open. To see why the country is shaded, point at it. The card's title row then reads, for example, "Portugal · First visit 2016 · No photos in 2014–2019". A country marked Visited with no date looks the same when the range covers all years.
 
 ## Show an album in Analytics
 
@@ -66,13 +66,13 @@ Analytics has no page for an album. To see Analytics for one album, use the albu
 1. In the Library, open the album.
 2. Choose **Go ▸ Show in Analytics**, or right-click the album's sidebar row and choose **Show in Analytics**.
 
-Analytics opens on the page you used last, with the album in the Filter Bar as its starting point. Every card then counts only the album's photos. The window subtitle gives the album's name and count, such as "Trips · 312 of 1 204 photos".
+Analytics opens on the page you used last, with the album in the Filter Bar as its starting point. The cards then count only the album's photos, except those on Usage and Overview's library card, and **Albums by Size** is hidden. The window subtitle gives the album's name and count, such as "Trips · 1 204 photos". While other filters narrow the album, it reads "312 of 1 204 photos".
 
 To count the whole library again, choose **All Photos** in the album's pop-up in the Filter Bar, or click **Show All Photos**. **Clear Filters** removes the other filters and keeps the album.
 
 **Go ▸ Show in Analytics** is dimmed in two cases. Until an album is open, its reason reads "Open an album first". While you are in Analytics, it reads "Already in Analytics".
 
-When the album has no photos in the range, Analytics says "“Name” has no photos.", with the album's name, and offers **Show All Photos**.
+When the album has no photos and no other filter is set, Analytics says "“Name” has no photos.", with the album's name, and offers **Show All Photos**.
 
 ## Compare two people, places or periods
 
@@ -84,7 +84,7 @@ When the album has no photos in the range, Analytics says "“Name” has no pho
 
 The first subject stays the main one. To make another subject the main one, choose **Filter ▸ Make Main**. To go back to one subject, choose **Filter ▸ Stop Comparing**. On Time, **Filter ▸ Compare With Same Period Last Year** adds the same period one year earlier.
 
-**Compare With** is dimmed when the page has no subject yet, or when it already has four. On a card's ranked row, such as a label or a person, the context menu also offers **Compare With…**.
+**Compare With** is dimmed when the page has no subject yet, or when it already has four. On a card's ranked row, for a label, a lens or a search, the context menu also offers **Compare With…**.
 
 ## Use a card's menu
 
@@ -104,7 +104,7 @@ A pencil beside the card's title marks a card whose query was edited in [Data St
 
 ## Open a card large
 
-**Explore**, in a card's **⋯** menu, shows the card large in place of the page, with its photos under it. In Explore, **Show as Album** opens the card's photos as an album instead.
+**Explore**, in a card's **⋯** menu, shows the card large in place of the page, with its photos under it. On a card of photos, the menu has **Show as Album** instead, which opens them as a temporary album.
 
 To return to the page as you left it, do one of these:
 
@@ -131,7 +131,7 @@ To move your cards to another library, use **File ▸ Export Page Cards…** or 
 3. If the report may show photos and faces, select **Include photos and faces**. Without it, the report leaves out cards that show photos or faces, and gives names and places as text.
 4. Click **Save PDF…** or **Print…**.
 
-The report starts with a cover that gives the library, the date and the filter in words. Each page you chose follows, with its title, its filter line and one card per row. A report leaves out the Overview page, 3D charts and cards that do not fit on a page.
+The report starts with a cover that gives the library, the date and the filter in words. Each page you chose follows, with its title, its filter line and one card per row. A report leaves out the Overview page, 3D charts and other cards that their page draws in its own way. A card taller than a sheet is scaled down to fit.
 
 ## Related pages
 

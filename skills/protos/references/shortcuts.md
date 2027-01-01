@@ -76,12 +76,12 @@ Keys without ⌘ work only while the grid or the viewer is active, never while y
 | Arrow keys | Move the selection. In the viewer, ← and → step to the previous and next photo. |
 | 1 to 5 | Rates the photo with that many stars. |
 | 0 | Clears the rating. |
-| C | Compares two selected photos. |
+| C | Compares 2 to 9 selected photos. In the viewer, copies the pixel color. |
 | Y | Approves the suggestion in a Tool. |
 | N | Declines the suggestion in a Tool. |
 | X | Marks the photo Not Applicable in a Tool or a suggestion list. |
 
-In a Tool, 1 to 9 put the selected photos in the slot with that number in the answer bar at the bottom. S skips a photo, Space opens it full screen, and Return approves the suggestion. See [How Data Quality Works](data-quality.md).
+In a Tool, 1 to 9 put the selected photos in the slot with that number in the answer bar at the bottom. S skips a photo (in a Tool without Skip, it shows the next one), Space opens it in the viewer, and Return approves the suggestion. See [How Data Quality Works](data-quality.md).
 
 ## Command Palette
 

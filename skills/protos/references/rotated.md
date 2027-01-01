@@ -49,7 +49,7 @@ If you later edit the photo in Apple Photos, Protos drops its rotation and lists
 
 ### Write a rotation to Apple Photos
 
-A rotation you give is a change that waits to be written. The photo shows the white up-arrow and counts in "N changes to write". To review and write it, choose **File ▸ Write Changes to Apple Photos…**. Photos stores the rotation as an edit, and **Revert to Original** in Apple Photos undoes it. To discard a rotation before it is written, select the photo and choose **Image ▸ Discard Changes to Write**. See [Review the changes and write them](write-back.md#review-the-changes-and-write-them).
+A rotation you give is a change that waits to be written. The photo shows an up-arrow in a white circle and counts in "N changes to write". To review and write it, choose **File ▸ Write Changes to Apple Photos…**. Photos stores the rotation as an edit, and **Revert to Original** in Apple Photos undoes it, along with any other edit to the photo. To discard a rotation before it is written, select the photo and choose **Image ▸ Discard Changes to Write**. See [Review the changes and write them](write-back.md#review-the-changes-and-write-them).
 
 ## Rotated's fixes
 
@@ -59,7 +59,7 @@ A rotation you give is a change that waits to be written. The photo shows the wh
 
 ### Rotation
 
-**Rotation** shows the answers of the Rotation Check recipe, which looks at the whole picture. Until the recipe has run, the row says Rotation Answers Needed. The percent on a photo's chip is how sure Protos is.
+**Rotation** shows the answers of the Rotation Check recipe, which looks at the whole picture. Until the recipe has run, selecting the row shows **Rotation Answers Needed**, with a button to run it. The percent on a photo's chip is how sure Protos is.
 
 ### Text Direction
 
@@ -67,12 +67,12 @@ A rotation you give is a change that waits to be written. The photo shows the wh
 
 ### Face Direction
 
-**Face Direction** checks which way faces point and suggests the rotation that puts the eyes above the mouth. It reads photos in which Apple Photos found faces. Until Face Direction has run once, use the button on its page or choose **Run ▸ Check Face Direction**. A reason reads like "3 faces stand upright after turning it left".
+**Face Direction** checks which way faces point and, when two or more faces point the same way, suggests the rotation that puts the eyes above the mouth. It reads photos in which Apple Photos found faces, and skips scenes such as beds and beaches. Until Face Direction has run once, use the button on its page or choose **Run ▸ Check Face Direction**. A reason reads like "3 faces stand upright after turning it left".
 
 ## Fit the rotation suggestions to your library
 
-1. Right-click **Rotated** and choose **Fine-Tune**. The submenu has an item for each way of reading a photo's rotation.
+1. Right-click **Rotated** and choose **Fine-Tune**. The submenu has **Text Direction** and **Face Direction**.
 2. Choose one.
-3. Answer a few questions about your photos. The suggestions then fit your library better.
+3. Answer a few questions about your photos. Then click **Update Suggestions** so that the suggestions fit your library better.
 
 To match imported photos that Protos could not place, see [Match imported photos to your library](backup.md#match-imported-photos-to-your-library).

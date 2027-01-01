@@ -20,20 +20,21 @@ Queries only read. You can change values by hand only in columns of your own `ai
 ## <a id="look-at-the-database"></a>Look at library.db
 
 1. Choose **Go ▸ Data Studio** (⌘4).
-2. Open the **Schema** list in the sidebar to see every table and its columns.
+2. Open the **Schema** list in the sidebar to see the tables and their columns.
 3. Write a query, for example `SELECT uuid, aesthetics FROM photo ORDER BY aesthetics DESC LIMIT 20;`, and run it. The grid shows the result.
 
-To read what a table or a column holds, select it in the **Schema** list. [Database Schema](reference-schema.md) also lists every table and column, with its type and meaning.
+To read what a table or a column holds, select it in the **Schema** list. [Database Schema](reference-schema.md) also lists most tables and their columns, with types and meanings.
 
 ## See the library and database at a glance
 
-Choose **File ▸ Library Info** to open a small window about the front library. It has three parts:
+Choose **File ▸ Library Info** to open a small window about the front library. It has four parts:
 
 | Part | What it shows |
 |---|---|
 | **Photos Library** | Where the library is, with **Show in Finder**; how much room it takes on your Mac; and how many photos and videos it holds. **Show in Finder** is dimmed when the disk that holds the library is not connected. When something narrows the count, a line reads "Shown in Protos: N of M" and names what narrows it: the Personal Library or Shared Library choice, and the Global Filter (**Settings ▸ General ▸ Global Filter**). |
 | **Apple Photos Metadata** | When the metadata was last updated from Apple Photos, or "Not imported yet", and **Update from Apple Photos**, which reads Apple Photos' changes in. The metadata is what Apple Photos knows about your photos, without the photos themselves. Protos keeps your data when it updates. |
-| **Protos Database** | The file and its size, with **Show in Finder**, and **Your Data**, the space your own data takes. **Show in Data Studio** opens the **Database** page, where you can clear old runs. See [See what takes space and clean up](#see-what-takes-space-and-clean-up). |
+| **Protos Database** | The file and its size, with **Show in Finder**, and **Start Over**, which deletes this library's Protos data and builds a new database. |
+| **Your Data** | What you have added, such as answers and albums, and the space it takes. **Show in Data Studio** opens the **Database** page, where you can clear old runs. See [See what takes space and clean up](#see-what-takes-space-and-clean-up). |
 
 ## See what takes space and clean up
 

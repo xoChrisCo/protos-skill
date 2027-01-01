@@ -103,7 +103,7 @@ These options are not in a Settings pane. Most are changed on an enrichment's or
 |---|---|---|---|---|
 | Thumbnails | The most memory the thumbnail cache may use. Set in Settings ▸ Caches. | A number of bytes, at least 256 MB; to start with, scaled to your Mac's memory | `grid.thumbnail_memory` | `Scaled to this Mac's memory` |
 | Analytics memory | The most memory the Analytics cache may use. Set in Settings ▸ Caches. | A number of bytes, at least 64 MB; to start with, scaled to your Mac's memory | `analytics.memory_cache` | `Scaled to this Mac's memory` |
-| Database memory | The most memory the database cache may use. Set in Settings ▸ Caches. | A number of bytes, at least 64 MB; to start with, scaled to your Mac's memory | `advanced.sqlite_cache` | `Scaled to this Mac's memory` |
+| Database memory | The most memory each database connection may use for its cache. Set in Settings ▸ Caches. | A number of bytes, at least 64 MB; to start with, scaled to your Mac's memory | `advanced.sqlite_cache` | `Scaled to this Mac's memory` |
 | Analytics disk | The most disk space saved Analytics results may use. Set in Settings ▸ Caches. | A number of bytes, at least 100 MB; to start with, scaled to your Mac's memory and free disk | `analytics.disk_cache` | `Scaled to this Mac's memory and free disk` |
 | Thumbnails disk | The most disk space saved thumbnails may use. Set in Settings ▸ Caches. | A number of bytes, at least 100 MB; to start with, scaled to your Mac's memory and free disk | `grid.thumbnail_disk` | `Scaled to this Mac's memory and free disk` |
 

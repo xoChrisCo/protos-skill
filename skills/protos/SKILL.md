@@ -225,12 +225,12 @@ each under "Get started".
 - [Rotated](references/rotated.md): Turn photos that lie on their side or upside down, and send the rotation to Apple Photos.
 - [Duplicates](references/duplicates.md): Duplicates finds copies of the same picture and helps you keep the best one.
 - [Received Photos](references/received-photos.md): Received Photos lists the pictures people sent you in a chat app or through Shared with You, so you can keep or delete each one.
-- [No Preview](references/no-preview.md): Find the photos Protos cannot show or read because they have no preview on your Mac, see why, and let Apple Photos make one.
+- [No Preview](references/no-preview.md): Find the photos that have no preview on your Mac, see why, and let Apple Photos make one.
 
 ### Analytics
 
 - [Analytics](references/analytics.md): Charts and counts for the photos your filter shows: the pages, how to use their cards, export their data, make a PDF report and compare two people, places or periods.
-- [Analytics Cards](references/analytics-cards.md): Every card on each of the 16 Analytics pages, and what each one shows, page by page in the order of the sidebar. Large (29 KB): search it.
+- [Analytics Cards](references/analytics-cards.md): Every card on each of the 16 Analytics pages, and what each one shows, page by page in the order of the sidebar. Large (31 KB): search it.
 
 ### AI Studio
 
@@ -239,10 +239,10 @@ each under "Get started".
 - [Model Speed on This Mac](references/model-speed.md): See which models fit your Mac, how fast they will run, and how to time them on your own photos.
 - [Embed and Match](references/embeddings.md): How Protos turns each photo into an embedding once, then answers many questions from it: search, scores, rotation, age and more.
 - [Enrichments](references/enrichments.md): The built-in enrichments that add fingerprints, video details and a camera guess to your photos, and what each reads or sends.
-- [Runs and Comparisons](references/runs.md): Find every recipe run in AI Studio ▸ Runs, read its report and settings, and compare runs on the same photos.
+- [Runs and Comparisons](references/runs.md): Find your recipe runs in AI Studio ▸ Runs, read its report and settings, and compare runs on the same photos.
 - [How Recipe Scores Are Shown](references/recipe-display.md): Find a run's scores in the Library, change how they read with a recipe's view, and review a run's answers.
-- [AI Albums](references/ai-albums.md): An AI Album is what a recipe finds when you run it: one album per recipe. A trained AI Album learns from an album of yours and finds more photos like it.
-- [Fine-Tune](references/fine-tune.md): Answer a few questions about your photos so a model fits your library, for Data Quality problems and for Score recipes that read embeddings.
+- [AI Albums](references/ai-albums.md): An AI Album is what a recipe finds when you run it. A trained AI Album learns from an album of yours and finds more photos like it.
+- [Fine-Tune](references/fine-tune.md): Answer a few questions about your photos so a model fits your library, for Data Quality problems and for the Sensitive Photos and Old Prints recipes.
 - [Background Tasks](references/background-tasks.md): Watch, pause, stop and reorder the work Protos does in the background, and see how the queue decides what runs.
 - [Console](references/console.md): Read the live log of what Protos does, filter it by level, source or text, and save it to a file.
 - [Score Recipes That Ask a Vision Model](references/recipes-score.md): What Memorable Photos, Funny and AI Image read, how they score a photo from 0 to 9, and what to keep in mind.
@@ -257,11 +257,11 @@ each under "Get started".
 - [Data Studio](references/data-studio.md): Data Studio runs SQL against your library's database: write and save queries, use the ones that ship, send results to the Library or Analytics, edit your own tables and import a table.
 - [Shipped Queries](references/shipped-queries.md): The queries that come with Protos in Data Studio's sidebar: what each finds, and how to run, copy, change and reset them, and try a sidebar template with your own value.
 - [The Database](references/database.md): Protos keeps the metadata it copies from Apple Photos and everything it computes in one SQLite file, library.db. What is in it, what is read only, and how to look at it and clean it up.
-- [AI Helpers](references/ai-helpers.md): Describe what you want in plain words, and a language model on your Mac writes the SQL or the filters; you apply, run or save the result yourself.
+- [AI Helpers](references/ai-helpers.md): Describe what you want in plain words, and a language model on your Mac writes the SQL or the filters for you.
 
 ### Settings
 
-- [Settings](references/settings.md): What each of the 15 Settings panes does, from General to Advanced, with the choices it offers and a link to every default.
+- [Settings](references/settings.md): What each of the 15 Settings panes does, from General to Advanced, with the choices it offers and links to their defaults.
 
 ### Automation
 
@@ -275,17 +275,17 @@ each under "Get started".
 
 ### Reference
 
-- [Features](references/features.md): Every Protos feature, by part of the app: browsing and search, Apple Photos' quality scores, data quality fixes, local AI, analytics, SQL and the command line. Large (118 KB): search it.
+- [Features](references/features.md): Every Protos feature, by part of the app: browsing and search, Apple Photos' quality scores, data quality fixes, local AI, analytics, SQL and the command line. Large (122 KB): search it.
 - [Glossary](references/glossary.md): The meaning of Protos's terms and of Apple's quality scores.
-- [Menu Commands and Shortcuts](references/reference-commands.md): Every Protos menu command, its keyboard shortcut and its action id. Large (48 KB): search it.
+- [Menu Commands and Shortcuts](references/reference-commands.md): Every Protos menu command, its keyboard shortcut and its action id. Large (49 KB): search it.
 - [Settings Options](references/reference-settings.md): Every Protos setting with its key and default value.
 - [AppleScript Commands](references/reference-scripting.md): Every AppleScript command of Protos, with its parameters.
 - [Command-Line Commands](references/reference-cli.md): Every command of the protos command-line tool, how to call it, and the database it reads. Large (50 KB): search it.
 - [Menu Actions on the Command Line](references/reference-cli-menu-actions.md): Every Protos menu item as a command of the protos command-line tool. Large (28 KB): search it.
-- [Database Schema](references/reference-schema.md): The tables and columns copied from Apple Photos in Protos's library.db, and the value_code table. Large (28 KB): search it.
+- [Database Schema](references/reference-schema.md): The tables and columns copied from Apple Photos in Protos's library.db, and the value_code table. Large (31 KB): search it.
 - [Database Schema: the photo table](references/reference-schema-photo.md): The columns of the photo table in Protos's library.db.
 - [Database Schema: the face table](references/reference-schema-face.md): The columns of the face table in Protos's library.db.
 - [Database Schema: ai_a to ai_c](references/reference-schema-ai-a-c.md): The ai_a to ai_c tables and columns of Protos's library.db.
-- [Database Schema: ai_d to ai_f](references/reference-schema-ai-d-f.md): The ai_d to ai_f tables and columns of Protos's library.db. Large (30 KB): search it.
-- [Database Schema: ai_g to ai_p](references/reference-schema-ai-g-p.md): The ai_g to ai_p tables and columns of Protos's library.db. Large (36 KB): search it.
+- [Database Schema: ai_d to ai_f](references/reference-schema-ai-d-f.md): The ai_d to ai_f tables and columns of Protos's library.db. Large (31 KB): search it.
+- [Database Schema: ai_g to ai_p](references/reference-schema-ai-g-p.md): The ai_g to ai_p tables and columns of Protos's library.db. Large (38 KB): search it.
 - [Database Schema: ai_q to ai_z](references/reference-schema-ai-q-z.md): The ai_q to ai_z tables and columns of Protos's library.db. Large (30 KB): search it.

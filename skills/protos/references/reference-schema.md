@@ -19,7 +19,7 @@ The `ai_*` tables are split over 4 pages by the letter after `ai_`.
 
 - [Tables a to c](reference-schema-ai-a-c.md): 26 tables, from `ai_activity_user` to `ai_compare_run`.
 - [Tables d to f](reference-schema-ai-d-f.md): 42 tables, from `ai_data_version` to `ai_fingerprint`.
-- [Tables g to p](reference-schema-ai-g-p.md): 47 tables, from `ai_gem` to `ai_prompt`.
+- [Tables g to p](reference-schema-ai-g-p.md): 48 tables, from `ai_gem` to `ai_prompt`.
 - [Tables q to z](reference-schema-ai-q-z.md): 49 tables, from `ai_rating` to `ai_white_balance`.
 
 ## Apple's coded columns and the value_code table
@@ -327,6 +327,29 @@ Who added each Shared Library photo: one row per photo per contributor; a photo 
 | `contributor_id` | INTEGER | Who added it (contributor.id). |
 | `photo_uuid` | TEXT | The photo (photo.uuid). |
 
+## The photo_duplicate table
+
+Each photo Duplicates lists, one row each, with its group: how alike the copies look, how much of their metadata is the same, and what the whole group shares. Hidden and deleted copies are in no score or count. A temporary view, worked out as it is read; each pair's bits and cosine are in ai_duplicate_pair.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `group_id` | – | The group's number, ai_duplicate_group's at the near tier; at 100 % each picture has its own. Made anew with the groups, so never save it. |
+| `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
+| `copies` | – | How many copies the group shows, this one included. |
+| `image_likeness` | – | How alike it and its nearest copy look, 0 to 100. 100 means that every pixel is the same, 99 equal fingerprints; 90 and up the same picture saved again, 70 and up the same picture edited, below that the same scene. |
+| `group_image_likeness` | – | image_likeness of the two least alike copies of the group; 69 also stands for 69 or less. |
+| `metadata_likeness` | – | Of the 15 facts named here that it or its nearest copy has, the share that are exactly the same, 0 to 100, rounded down, so 100 means every one; NULL when neither has any. The facts: date, camera, lens, ISO, aperture, shutter speed, focal length, place, altitude, title, caption, keywords, rating, favorite and albums. |
+| `group_metadata_likeness` | – | metadata_likeness of the two copies of the group that share the least. |
+| `metadata_missing` | – | How many of those 15 facts only one of it and its nearest copy has. |
+| `metadata_conflicts` | – | How many of those 15 facts both have, but not the same. |
+| `same_date` | – | 1 when every copy was taken at the same second, 0 when they differ or some have no date, NULL when none has. |
+| `same_camera` | – | The same for the camera model. |
+| `same_place` | – | The same for the place, to about 11 m. |
+| `same_size` | – | The same for the width and height in pixels. |
+| `same_format` | – | The same for the file format. |
+| `same_live` | – | 1 when all of the copies are Live Photos or none is, 0 when they are mixed. |
+| `status` | – | Where Duplicates has the group: remaining, skipped or done. |
+
 ## The photo_fts table
 
 A full-text index over each photo's search words (from term), Apple's caption and spoken words. Search it with MATCH fts_cjk('…'), which finds Chinese and Japanese words inside longer ones.
@@ -355,6 +378,24 @@ Who is in each photo: one row per photo per person, every visible human face cou
 | `person_uuid` | – | The person (person.uuid, or one you made in Name Faces); NULL for a face in no one. |
 | `name` | – | The person's name as shown; NULL when unnamed. |
 | `is_me` | – | 1 for the person who is you, else 0. Set in Settings ▸ People ▸ Me, else the one Apple Photos marks. |
+
+## The photo_pixels table
+
+Whether each photo's original has been read for the pixel comparison of Duplicates, and its digests while they hold. A temporary view.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `photo_uuid` | TEXT | The photo this row is about (photo.uuid). |
+| `state` | – | ok while the digests hold, unchecked when none was made yet or the photo changed since, else why it can't be compared. |
+| `medium` | – | still, live or video. A Live Photo is compared with its video, and a video by its file alone. |
+| `bytes` | – | The original's size, in bytes. |
+| `reason` | TEXT | With ok and no pixel digest, why. |
+| `decoder` | TEXT | The macOS build that decoded the picture. |
+| `file` | – | SHA-256 of the whole file. |
+| `pixels` | – | SHA-256 of the picture; NULL when only the whole file can be compared. |
+| `video` | – | SHA-256 of a Live Photo's whole video file. |
+| `picture` | – | Equal for two photos that are the same picture, pixel for pixel, and the same video, byte for byte; NULL while that isn't known. |
+| `number` | – | The same as a number, from which a group's own is made where only equal pictures are asked for. |
 
 ## The photo_score table
 

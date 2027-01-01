@@ -28,7 +28,7 @@ In a test on 60 photos labeled by hand, Candid or Posed was right on about 82 %
 
 Occasion says what occasion a photo is from: Birthday, Wedding, Holiday, Christmas, Celebration, Concert or Event, Sport or Everyday. Holiday means a trip away from home, not a public holiday.
 
-Occasion is the weakest of the built-in Classify recipes. It is wrong about half the time, and it answers Everyday for half the photos. For what people were doing, [Activities](recipes-describe.md#activities) works better.
+Occasion is the weakest of the built-in Classify recipes. It is wrong about half the time. For what people were doing, [Activities](recipes-describe.md#activities) works better.
 
 ## <a id="indoor-outdoor"></a>Indoor / Outdoor
 
@@ -46,7 +46,7 @@ Horizon finds photos that are not level. The classes are Level, Slightly Tilted 
 
 ## <a id="art"></a>Art
 
-Art finds photos of artworks and sorts them by kind: Ceramics, Drawing, Embroidery and Textile, Painting, Sculpture, Street Art and Murals, or Other. Other holds the rest, such as a mosaic or stained glass. Run **Embed Photos** first. Art runs on all photos, but asks the model only about those whose embedding reads as an artwork, a small share of a library. The rest are Not Applicable.
+Art finds photos of artworks and sorts them by kind: Ceramics, Drawing, Embroidery and Textile, Painting, Sculpture, Street Art and Murals, or Other. Other holds the rest, such as a mosaic or stained glass. Run **Embed Photos** first. Art runs on all photos, but asks the model only about those whose embedding reads as an artwork, a small share of a library, and those **Embed Photos** has not read yet. The rest are Not Applicable.
 
 A photo with no artwork is Not Applicable, and so is a child's art, a poster, an advertisement, a plant pot or ordinary decor. A photo that [Kids' Art](recipes-describe.md#kids-art-and-keepsakes) says a child made stays out of Art's album, whichever of the two ran first.
 

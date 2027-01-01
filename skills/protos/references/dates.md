@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Dates covers two Data Quality problems: photos with no real date, and photos whose date cannot be right. They are the **Data Quality ▸ No Date** and **Data Quality ▸ Wrong Date** rows in the Library sidebar. Protos suggests a date for each photo. A date fix suggests a range of dates, and the range narrows as more fixes agree.
+Dates covers two Data Quality problems: photos with no real date, and photos whose date cannot be right. They are the **Data Quality ▸ No Date** and **Data Quality ▸ Wrong Date** rows in the Library sidebar. Protos suggests dates for the photos where it finds something to go on. A date fix suggests a range of dates, and the range narrows as more fixes agree.
 
 *Picture: The tool for impossible dates: photos whose date cannot be right, with the date Protos suggests for each.*
 
@@ -24,7 +24,7 @@ A photo leaves the list when it has a date. To let Protos suggest dates, open on
 
 ### Best Guess
 
-**Best Guess** combines the date ranges from the fixes and clues and keeps only the part they all agree on, so a photo ends up with the narrowest range. The more often you approved a fix's suggestions, the more that fix counts. Best Guess appears once two fixes have answers.
+**Best Guess** combines the date ranges from the fixes and clues. Where ranges overlap it keeps the part they share; where they disagree, the best supported range wins, with lower confidence. The more often you approved a fix's suggestions, the more that fix counts. Until two fixes have answers, its row shows a question mark.
 
 ### File Dates
 
@@ -38,42 +38,42 @@ A photo leaves the list when it has a date. To let Protos suggest dates, open on
 
 Four more date clues run in the background and count in Best Guess. They have no row in the sidebar, so you cannot open them.
 
-- **Printed Date** reads dates in the text Photos found in the picture, such as a camera's date stamp, a receipt or a newspaper. It suggests the month of the latest date it finds. A date such as 03/04/2005 can mean March 4 or April 3, so Protos suggests both months, unless another date in the same picture shows which order it uses. It ignores printed dates later than the day the photo was added to Apple Photos, because the photo already existed then.
+- **Printed Date** reads dates in the text Photos found in the picture, such as a camera's date stamp, a receipt or a newspaper. It suggests the 30 days from the latest date it finds, and tells Best Guess the photo is no earlier than that date. A date such as 03/04/2005 can mean March 4 or April 3, so Protos suggests both months, unless another date in the same picture shows which order it uses. It ignores printed dates later than the day the photo was added to Apple Photos, because the photo already existed then.
 - **Ages and Life Dates** takes the age Protos estimates for each named face and the person's birth date, and gives the span of years in which the photo was taken. It needs birth dates, which you add in **Settings ▸ People**. Several faces in one photo narrow the span.
 - **Era** learns from your own camera photos what each year looked like, and suggests a span of one, three or five years. It only knows the years your camera photos cover. Run **Embed Photos** first. See [Embed and Match](embeddings.md).
-- **Season and Time of Day** never dates a photo alone. It narrows another clue's range using the season the picture shows, for example from a year to the winter months in it. It also needs **Embed Photos** to have run.
+- **Season and Time of Day** narrows another clue's range using the season the picture shows, for example from a year to the winter months in it. Under Wrong Date, a photo that no other fix has dated gets the matching seasons nearest before and after its current date. It needs **Embed Photos** to have run.
 
 ## Wrong Date
 
 **Data Quality ▸ Wrong Date** lists photos that have a date, but one that cannot be right. Sidebar search also finds the row as Future Date, Outside Life Dates, Age Mismatch or Impossible Dates.
 
-*Picture: The Impossible Travel problem: two photos of the same person taken too far apart for the time between them, with the boxes for which of the two is wrong.*
+*Picture: The Wrong Location problem: photos of the same person taken too far apart for the time between them, with the buttons for what is wrong, such as the date, the location or the person.*
 
 The Check control in the Filter Bar splits the row by cause:
 
 | Check | Photos it shows |
 |---|---|
-| All | Every photo in Wrong Date, with the ones you answered under Done |
+| All | Every photo in Wrong Date that you have not answered |
 | Future | Dated after today |
-| Too Fast | Photos you marked Wrong Date in Wrong Location: they are farther from the photos before and after than a plane could fly in the time between |
-| From File | The date came from the file or the import, not the camera, and another record shows a different date |
+| Too Fast | Photos you marked Wrong Date in Wrong Location: they are farther from the same person's photos before and after than a plane could fly in the time between |
+| From File | The date came from the file or the import, not the camera, and another record shows a date more than a month away |
 | Life Dates | Dated before a person was born or after they died |
 | Clues | Two or more clues each say the date is off by more than a month, in the same direction |
 
 A check is dimmed when what it needs has not run, and its tooltip says what to run. A photo still in No Date is left out of Wrong Date. A face's estimated age alone does not put a photo here, because the estimate is often off. To compare estimated ages with real ages, open **Analytics ▸ Person ▸ Estimated Age**.
 
-1. Select **Wrong Date**, or one of its fixes.
+1. Select a fix under **Wrong Date**. On the **Wrong Date** row itself you can set dates, but not approve or decline.
 2. Answer each photo in one of these ways:
    - To replace the date with the suggestion, click **Approve**, or press Y. **Edit ▸ Undo** restores the old date.
    - To see the next suggestion, click **Decline**, or press N.
    - To use another date, drop the photo on the date browser, or press 1 to 5.
    - If the date is correct, click the **Date Is Right** answer button.
 
-Photos you answered leave the list. To see them again, set Check to All and look under Done.
+Photos you answered leave the list. To see the photos marked with an answer button, right-click the button and choose **Open "Date Is Right"**, or the item with that button's name.
 
 ### Too Fast
 
-The **Too Fast** check comes from Wrong Location. A photo that is farther from the photos before or after it than a plane could fly in the time between them can have a wrong date as well as a wrong place. To list it here, mark it **Wrong Date** in [Wrong Location](locations.md#wrong-location).
+The **Too Fast** check comes from Wrong Location. A photo that is farther from the same person's photos before or after it than a plane could fly in the time between them can have a wrong date as well as a wrong place. To list it here, mark it **Wrong Date** in [Wrong Location](locations.md#wrong-location).
 
 ### Best Guess, File Dates and Photos Before and After
 
@@ -95,13 +95,13 @@ Approving or declining one photo covers the whole import. Approve sets each phot
 
 **Photo of a Photo** finds pictures of an old print, a framed photo or a screen. Such a picture has the date of the copy, not of the original scene, so the date checks would keep flagging it. The fix is **Data Quality ▸ Wrong Date ▸ Photo of a Photo**.
 
-1. Select **Photo of a Photo** under Wrong Date. It is dimmed until **Embed Photos** has run.
+1. Select **Photo of a Photo** under Wrong Date. Until **Embed Photos** has run, the row shows an empty circle.
 2. Read the chip, for example "Photo of a Photo 31 %". To see the reason, point at the chip, for example "looks more like a copied picture than 97 % of your photos".
 3. Answer each photo:
    - To mark it as a picture of a picture, click **Approve**, or press Y. The bar's **Photo of a Photo** answer button, or the 6 key, does the same. The date stays, and the date checks stop.
    - If the photo is not a copy, click **Decline**, or press N.
 
-Protos first guesses from the picture itself. After you answer 20 photos, it uses your answers instead. If your library has scans, it also learns what your scanner's photos look like, and uses whichever is higher: the guess from the picture or the match with your scans.
+Protos first guesses from the picture itself. After you answer 20 photos, at least 3 of them copies and 3 not, your answers set how sure it is. With 50 or more photos from a scanner, it also learns what your scanner's photos look like, and uses whichever is higher: the guess from the picture or the match with your scans.
 
 To refit the model on your own answers, right-click **Wrong Date** and choose **Fine-Tune Photo of a Photo…**.
 

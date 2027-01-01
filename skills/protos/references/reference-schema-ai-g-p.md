@@ -577,6 +577,31 @@ Each time Write Changes ran: when, and how many changes it wrote, skipped or fai
 | `started_at` | TEXT | When it started, as UTC text. |
 | `finished_at` | TEXT | When it ended, as UTC text. |
 
+## The ai_pixel_digest table
+
+What Compare Duplicate Pixels found in each copy's original: a digest of the file and one of its pixels, or why there is none.
+
+| Column | Type | Meaning | Range |
+|---|---|---|---|
+| `photo_uuid` | TEXT | The photo this row is about (photo.uuid). | – |
+| `reader_version` | INTEGER | Compare Duplicate Pixels' version that read it. | – |
+| `decoder` | TEXT | The macOS build that decoded the picture: only pixels decoded by the same build are compared. | – |
+| `status` | TEXT | ok, no_file (the original isn't on this Mac), failed or not_comparable. | – |
+| `reason` | TEXT | Why it can't be compared: video, live, live_off, raw, edited, size, changed, cut_off, unreadable or large. With ok, why only the whole file can be: kind, several, extra, depth, samples, profile or video. | – |
+| `file_name` | TEXT | The original's name in the library when it was read. | – |
+| `file_bytes` | INTEGER | The original's size when it was read, in bytes. | bytes |
+| `file_number` | INTEGER | The original's number on the disk, its inode. | – |
+| `file_modified_ns` | INTEGER | When the original's bytes last changed, in nanoseconds since 1970. | Unix ns |
+| `file_changed_ns` | INTEGER | When anything about the original last changed, in nanoseconds since 1970. | Unix ns |
+| `file_sha256` | BLOB | SHA-256 of the whole file. | 32 bytes |
+| `pixel_sha256` | BLOB | SHA-256 of the picture: its size, orientation, color profile, depth and every pixel. NULL when it holds more than one plain picture. | 32 bytes |
+| `video_bytes` | INTEGER | The size of a Live Photo's video when it was read, in bytes. | bytes |
+| `video_number` | INTEGER | The video's number on the disk, its inode. | – |
+| `video_modified_ns` | INTEGER | When the video's bytes last changed, in nanoseconds since 1970. | Unix ns |
+| `video_changed_ns` | INTEGER | When anything about the video last changed, in nanoseconds since 1970. | Unix ns |
+| `video_sha256` | BLOB | SHA-256 of a Live Photo's whole video file; NULL while none was read. | 32 bytes |
+| `at` | TEXT | When it was read. | – |
+
 ## The ai_place table
 
 My Places: the places you named, each with its pin; their spots are in ai_place_spot.

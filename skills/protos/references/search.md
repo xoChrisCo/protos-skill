@@ -24,9 +24,9 @@ A search finds the photos that match every word. To find photos that match any o
 
 The results are sorted by how well each photo matches, with **Most Relevant First**. This sort applies only while you search. When you clear the search, your earlier sort comes back.
 
-The search shows in the Filter Bar. To edit the text, click it there.
+The search shows in the Filter Bar, where a click on it opens a menu of search settings. To edit the text, type in the search field.
 
-Suggestions drop down as you type: filters, people, landmarks and keywords. To add a suggestion as a filter, choose it. To search for the text you typed instead, press Return. When the field is empty, the suggestions start with your recent searches.
+Suggestions drop down as you type: filters, people, landmarks and keywords. Choosing a person, filter or keyword adds it as a filter, choosing a landmark searches for its name, and choosing a recent search runs it again. To search for the text you typed instead, press Return. When the field is empty, the suggestions start with your recent searches.
 
 ## Search by meaning
 
@@ -36,17 +36,17 @@ Search by meaning needs a one-time setup, which downloads a search model and the
 
 1. Search for a word that finds nothing. The grid offers **Set Up Search by Meaning…**, and its tooltip gives the size of the model.
 2. Click **Set Up Search by Meaning…**. Protos downloads the model and starts the **Embed Photos** task.
-3. Wait for **Embed Photos** to finish in Background Tasks. Until it finishes, search uses words only.
+3. Wait for **Embed Photos** to finish in Background Tasks. While it runs, search by meaning covers the photos read so far, and a line says how many: "Searched N of M photos by meaning".
 
 You can also run **Embed Photos** from **AI Studio ▸ Recipes**. See [Embed and Match](embeddings.md).
 
 With search by meaning on, each photo found gets a confidence:
 
-- The **Confidence** filter in the Filter Bar sets the range. It starts at 50–100 %.
+- The **Meaning** slider, in the search's part of the Filter Bar, sets the lowest confidence a photo needs. It starts at 50 %.
 - **Filter ▸ Search Confidence** has the shortcuts **Any Confidence**, **50 % or More**, **70 % or More** and **90 % or More**.
-- Info's **Search Match** line says why a photo is in the result, for example "Very likely · matches 'dog' and looks like it". The levels are Very likely (90 % and up), Likely (70 to 90), Possible (50 to 70) and Unlikely.
+- Info's **Search Match** line says why a photo is in the result, for example "Very likely, matches "dog" and looks like "dog"". The levels are Very likely (90 % and up), Likely (70 to 90), Possible (50 to 70) and Unlikely.
 
-A photo found by an Apple Photos word is always at least 50 %, so the default range never hides one.
+A photo found by an Apple Photos word is always at least 50 %, so the default setting never hides one.
 
 ## Make keywords for better search
 
@@ -68,7 +68,7 @@ This is on by default, for every search in the app. To turn it off, choose **Fil
 
 Type the name of a landmark or an area of interest, or choose it from the suggestions. Protos finds the photos Apple Photos tagged with it, and every photo with a location within a set distance of it. **Filter ▸ Search Within** sets the distance: Inside Its Area, 200 m, 500 m, 1 km, 5 km or Text Match Only. The default is 500 m. With imperial units the distances read 500 ft, 1 500 ft, 1 mi and 3 mi.
 
-A landmark is an area of interest from Apple Photos. Protos places each landmark where your photos tagged with it were taken, not at the landmark's true center, and gives each located photo its nearest landmark. So a search for the Eiffel Tower also finds photos from the gardens outside, which Apple Photos files under another name. Every place with the landmark's name counts, so "Terminal" finds three airports.
+A landmark is an area of interest from Apple Photos. Protos places each landmark where your photos tagged with it were taken, not at the landmark's true center, and gives each photo within 500 m of a landmark's edge the nearest one. So a search for the Eiffel Tower also finds photos from the gardens outside, which Apple Photos files under another name. Every place with the landmark's name counts, so "Terminal" finds three airports.
 
 While a landmark search runs, you can sort by **Nearest First**, and Info shows a "Distance to" line with the landmark's name.
 

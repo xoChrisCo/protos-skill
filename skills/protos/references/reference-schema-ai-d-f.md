@@ -53,7 +53,7 @@ Photos you marked Not Duplicates: the photos of one mark are not copies of each 
 
 ## The ai_dedup_merge table
 
-What Approve in the Duplicates Tool carried to the photo you kept from another copy: one row per field taken, and a kept row for each copy marked in its place.
+What Approve in the Duplicates Tool carried to the photo you kept from another copy: one row per field taken, a shared row for one already in the same album of Photos, and a kept row for each copy marked in its place.
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -61,6 +61,8 @@ What Approve in the Duplicates Tool carried to the photo you kept from another c
 | `field` | TEXT | What it took: a fact by name, keywords, or picks for albums; kept where it only stands for the copy. |
 | `from_uuid` | TEXT | The copy it took it from (photo.uuid). |
 | `at` | TEXT | When, as UTC text. |
+| `mark_id` | TEXT | In a kept row, the deletion mark it explains (ai_rating.mark_id). |
+| `mark_tool` | TEXT | In a kept row, the Tool that marked it: duplicates, similarShots or largerCopy. NULL: marked before this was kept; treated as a duplicate. |
 
 ## The ai_dq_bar table
 

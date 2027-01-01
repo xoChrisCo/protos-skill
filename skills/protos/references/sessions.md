@@ -48,9 +48,9 @@ You can also double-click a `.protos` file in Finder.
 
 ## Work with several databases at once
 
-Each database opens in its own instance of Protos. When you open a second database, Protos starts a second instance, with its own icon in the Dock.
+Each database opens in its own instance of Protos. When you open a second database, Protos starts a second instance, with its own icon in the Dock. With **Open Apple Photos Library…**, the instance you were in then quits.
 
-While two or more instances run, each window's subtitle starts with the database's name, so you can tell them apart.
+Each window's subtitle starts with the database's name, so you can tell instances apart.
 
 A database can be open in only one place at a time. If you open one that another instance already has open, Protos says the database is already open. To bring that instance forward, click **Show It**.
 
@@ -68,7 +68,7 @@ Choose **File ▸ Show Database in Finder**. The command is also in the menu of 
 
 ## Move settings and saved queries to another database
 
-Settings and saved queries belong to one database. To bring them into another database, export them with **File ▸ Export Protos Data…** and import them there with **File ▸ Import ▸ Protos Data or Database…**. See [Export your Protos data to a file](backup.md#export-your-protos-data-to-a-file) and [Import Protos data into this library](backup.md#import-data).
+Settings and saved queries belong to one database. To bring them into another database, export them with **File ▸ Export ▸ Export Protos Data…** and import them there with **File ▸ Import ▸ Protos Data or Database…**. See [Export your Protos data to a file](backup.md#export-your-protos-data-to-a-file) and [Import Protos data into this library](backup.md#import-data).
 
 ## Related pages
 

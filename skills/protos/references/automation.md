@@ -17,7 +17,7 @@ Protos has an AppleScript dictionary called the Protos Suite. To read it, open S
 | `count photos` | Returns how many photos the front window shows. |
 | `apply filter` | Clears the window's filters and applies the search, years or score range you give. Returns the new count. |
 | `get setting` | Returns the value of a setting, by its key. |
-| `export` | Writes the window's photos to a file, as **File ▸ Export…** does, without showing the export dialog. |
+| `export` | Writes the window's photos to a file, as **File ▸ Export ▸ Export Data…** does, without showing the export dialog. |
 | `run command line` | Runs one command of the command-line tool and returns its output. |
 
 To try it, count the beach photos of five years:

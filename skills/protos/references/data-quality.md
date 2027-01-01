@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Data Quality finds photos with something missing or wrong, such as no location, a date that cannot be right or a picture lying on its side, and suggests an answer for each. It is the **Data Quality** group in the Library sidebar. You approve or decline the suggestions, and Protos saves your answers in its own database. You can write an approved turn, place or date back to Apple Photos; the other answers stay in Protos. See [Write Changes to Apple Photos](write-back.md).
+Data Quality finds photos with something missing or wrong, such as no location, a date that cannot be right or a picture lying on its side, and suggests an answer for each. It is the **Data Quality** group in the Library sidebar. You approve or decline the suggestions, and Protos saves your answers in its own database. You can write approved turns, places, dates and deletions back to Apple Photos, and names as person albums; the other answers stay in Protos. See [Write Changes to Apple Photos](write-back.md).
 
 *Picture: A Data Quality problem open in the Library, No Date: photos with a placeholder date, the fixes that suggest a date in the sidebar, and the answer buttons under the grid.*
 
@@ -15,7 +15,7 @@ These words are used on every Data Quality page:
 | Word | What it is |
 |---|---|
 | Problem | One row in the **Data Quality** group, such as No Location. It lists every photo with that problem, whichever fix found it. |
-| Fix | One way of finding the answer to a problem. A problem with fixes has a disclosure triangle, and its fixes are the rows indented under it. A fix works from the photos taken before and after, from a map, from the text in the picture, or from a model trained on your own photos, for example. |
+| Fix | One way of finding the answer to a problem. A problem with fixes has a disclosure triangle, and its fixes are the rows indented under it. A fix works from the photos taken before and after, from location history, from the text in the picture, or from a model trained on your own photos, for example. |
 | Suggestion | What a fix offers for one photo. A chip on the photo shows the suggested answer and how sure the fix is, for example "Kari 87 %". |
 | Answer buttons | The buttons in the bar at the bottom that you answer with, such as **Approve** and **Decline**. |
 
@@ -36,7 +36,7 @@ Open the Library sidebar and find the **Data Quality** group. Each row is one pr
 | Duplicates | Copies of one picture | [Duplicates](duplicates.md) |
 | Match Imported Photos | Imported photos that could not be matched for sure | [Back Up and Move Your Protos Data](backup.md#match-imported-photos-to-your-library) |
 
-Three more rows are at the bottom of the group. [Received Photos](received-photos.md) lists still images that arrived through a chat app or Shared with You. **Marked Not Applicable** lists everything you have set aside. [No Preview](no-preview.md) shows only while photos with no preview exist.
+The group has three more rows. [Received Photos](received-photos.md) lists still images that arrived through a chat app or Shared with You. **Marked Not Applicable** lists the photos you set aside as not applicable or kept, except those answered **Date Is Right** or **It's Fine**. [No Preview](no-preview.md) shows only while photos with no preview exist.
 
 ## Approve or decline suggestions
 
@@ -49,11 +49,11 @@ Three more rows are at the bottom of the group. [Received Photos](received-photo
 
 ### What Approve and Decline do
 
-Approve accepts the suggestion and saves it in Protos. What it does depends on the fix: it assigns a place, sets a date, names a face, records a camera, turns a photo upright or marks copies for deletion. A mark for deletion is only a mark inside Protos, and the photos stay in Apple Photos.
+Approve accepts the suggestion and saves it in Protos. What it does depends on the fix: it assigns a place, sets a date, names a face, records a camera, turns a photo upright or marks copies for deletion. A mark for deletion changes nothing in Apple Photos by itself. In Duplicates, approving also adds the move to Recently Deleted to **Changes to Write**.
 
-Decline (N) says the suggestion is wrong; it is never offered again. Where the fix has another answer for the photo, such as a date, a name or a place, that answer shows at once; otherwise the photo leaves the list. To bring declined suggestions back, choose **Tool ▸ Restore Declined Suggestions**, or switch the bar's **Show** control to **Declined**.
+Decline (N) says the suggestion is wrong; it is never offered again. Where the fix has another answer for the photo, such as a date, a name or a place, that answer shows at once; otherwise the photo leaves the list. To see declined photos again, switch the bar's **Show** control to **Declined**. For places in No Location and names of selected faces, **Tool ▸ Restore Declined Suggestions** brings the suggestions back.
 
-Every answer is one undo step. The photos you did not answer stay where they are, so the list does not jump while you work. After you answer part of a group, the next photo is selected; after you answer a whole group, the next group is.
+Every answer is one undo step. The photos you did not answer stay where they are, so the list does not jump while you work. After you answer, the next photo to do is selected; after a whole group, that is a photo in the next group.
 
 ### Keys that work in every fix
 
@@ -64,8 +64,8 @@ These keys work in every fix:
 | Y | Approves the selected photos. |
 | N | Declines the selected photos. |
 | S | Skips a photo. |
-| X | Marks the photos not applicable. See [Mark a photo as not applicable](#mark-a-photo-as-not-applicable). |
-| Space | Opens the photo full screen. |
+| X | Marks the photos not applicable; in Clutter and Received Photos it keeps them, and in Rotated it does nothing. See [Mark a photo as not applicable](#mark-a-photo-as-not-applicable). |
+| Space | Opens the photo in the window, with the answer bar under it. |
 
 ### See skipped and declined photos
 
@@ -73,7 +73,7 @@ The bar's **Show** control switches the list between **To Review**, **Skipped** 
 
 ### Other ways to answer
 
-You can also drag photos onto an answer button. Every answer button that answers on a click also takes a drop, unless it is dimmed.
+You can also drag photos onto answer buttons such as **Approve** and **Decline**. **Keep**, **Mark for Deletion**, **Keep Larger Copy**, **Not from a Camera** and Rotated's direction buttons take a click only.
 
 The bar's **Add to Album** answer button adds the selected photos to an album without answering them. See [Add photos to an album while you review](curating.md#add-photos-to-an-album-while-you-review).
 
@@ -89,11 +89,11 @@ If you answer a photo further down the list without answering the ones before it
 
 Unlike Shown and Hidden, **Approved** saves the suggested answer for every photo you pass over. **Approved** is dimmed where approving would mark photos for deletion, with a tooltip that says so.
 
-Beside Hidden or Approved, a button sets the direction: the photos above your answers, or below them. With Hidden or Approved on, the answer buttons count every photo the answer covers, for example "594 photos · 1 selected + 593 above".
+In a fix, the **Skipped** pop-up's menu also has **Top Down** and **Bottom Up**, which set the direction you work in and so which photos count as passed over. With Approved on, the answer buttons count those photos too, for example "594 photos · 1 selected + 593 passed over" on **Approve**.
 
 ## Update suggestions after you answer
 
-Protos learns from your answers only when you click **Update Suggestions**. Until then, the other photos keep their suggestions and their order, even after you reopen the row or relaunch Protos. Only changes that come from Apple Photos refresh a fix when you open it.
+Protos learns from your answers only when you click **Update Suggestions**. Until then, the other photos keep their suggestions and their order, even after you reopen the row or relaunch Protos. A fix does run again when what it works from changes, for example after an update from Apple Photos, a recipe run or Fine-Tune.
 
 1. Answer photos in a fix. The line in the bar counts the new answers.
 2. Click **Update Suggestions** in the bar, or choose **Run ▸ Update Suggestions from 23 Answers**. The menu item shows your own count.
@@ -111,7 +111,7 @@ Every bar that learns from your answers shows a line and the **Update Suggestion
 
 The button is dimmed when you have no new answers, when a fix needs more answers first, and while an update runs. The **Run** menu item acts on the page in front, and is dimmed on a page that does not learn from answers.
 
-**Update Suggestions** is in the bar of Best Guess, of the place, date and Unnamed Faces fixes (Suggested Places and Camera Clock among them) and of a trained AI Album. Camera Look has its own **Train Camera Look** button; see [Cameras](cameras.md).
+**Update Suggestions** is in the bar of Best Guess, of the place, date, camera, Unnamed Faces, Clutter, Rotated and Received Photos fixes, of Assign Ratings, of a trained AI Album and of **Review Photos**. Camera Look has its own **Train Camera Look** button, which reads **Update Camera Look** once it is trained; see [Cameras](cameras.md).
 
 ## Refresh results that are out of date
 
@@ -121,7 +121,7 @@ The status bar counts the results that are out of date; see [Refresh results tha
 
 ## Mark a photo as not applicable
 
-Press X when the question does not fit the photo, such as a screenshot that needs no location. The photo leaves that fix. Protos offers no other guess and records no decline. Protos never marks a photo not applicable by itself.
+Press X when the question does not fit the photo, such as a screenshot that needs no location. The photo leaves that fix. Outside Clutter and Received Photos, Protos offers no other guess and records no decline. In Clutter and Received Photos, keeping a photo counts as your answer to the fix's suggestion. Protos never marks a photo not applicable by itself.
 
 The answer button has its own name in some problems. Once you mark a photo, the problem gets a row that lists those photos, next to its **Approved** and **Declined** rows:
 
@@ -132,29 +132,28 @@ The answer button has its own name in some problems. Once you mark a photo, the 
 | No Location | **Not Applicable** | **Location Not Applicable** |
 | Wrong Location | **It's Fine** | **Location Check Not Applicable** |
 | No Camera | **Not from a Camera** | **Camera Not Applicable** |
-| Clutter | **Not Applicable** | **Clutter Not Applicable** |
-| Rotated | **Not Applicable** | **Rotation Not Applicable** |
+| Clutter | **Keep** | **Clutter Not Applicable** |
 | Received Photos | **Keep** | **Kept** |
 
-In Unnamed Faces, the answer button is called **Stranger**.
+In Unnamed Faces, the answer button is called **Stranger**. Rotated has no such button, and no answer adds to its **Rotation Not Applicable** row; use **Not Rotated** instead.
 
 ## Let Best Guess choose the answer
 
-When a problem has two or more fixes with answers, **Best Guess** appears as its first fix. Best Guess combines what the fixes below it suggest. Fixes that agree raise the confidence, and fixes that disagree lower it. A fix you approve more often counts for more. Those weights change only when you click **Update Suggestions**.
+Where two or more fixes of a problem can vote, **Best Guess** is its first fix. Best Guess combines what the fixes below it suggest. Fixes that agree raise the confidence, and fixes that disagree lower it. A fix you approve more often counts for more. Those weights change only when you click **Update Suggestions**.
 
-Until two fixes have answers, the Best Guess row shows an empty circle and the tooltip "Best Guess needs answers from two suggestions". When you approve a guess, Protos records the approval for one of the fixes that suggested the same answer.
+Until two fixes have answers, the Best Guess row shows a question mark and the tooltip "Best Guess needs answers from two suggestions". When you approve a guess, Protos records the approval as Best Guess's own. At the next **Update Suggestions**, every fix that suggested an answer for the photo is scored on it.
 
 ## Read a suggestion's confidence
 
 Confidence is how sure a fix is, as a number from 1 to 99 %. A suggestion never reads 0 % or 100 %. Only an answer you gave yourself reads 100 %.
 
-Most fixes measure confidence on your own library: Protos hides answers it already knows, runs the fix and counts how often the fix finds them again. A few fixes, such as Suggested Keeper, score from rules instead.
+The place, date, camera and face fixes measure confidence on your own library: Protos hides answers it already knows, runs the fix and counts how often the fix finds them again. The Rotated, Clutter and Received Photos fixes take it from the model or rule they come with.
 
-Fixes open on **Most Confident First**, grouped by suggested answer. To hide suggestions below a level you choose, use the **Confidence** control in the Filter Bar.
+Fixes open on **Most Confident First**, and most are [grouped](#group-a-problems-photos) by suggested answer. To hide suggestions below a level you choose, use the **Confidence** control in the Filter Bar.
 
 ## See how many photos have a problem
 
-The number beside a problem counts every photo with that problem. Skipped, answered and not applicable photos count too, and so do photos outside the Confidence range. A photo leaves the number only when the problem is gone. For No Location, that means the photo has a location.
+The number beside a problem counts every photo with that problem. Skipped photos count too, and so do photos outside the Confidence range and most photos marked not applicable. A photo leaves the number when the problem is gone; for No Location, that means the photo has a location. In Wrong Date and Wrong Location a photo also leaves when you answer it, for example with **Date Is Right** or **It's Fine**, and in Clutter and Received Photos when you mark it for deletion.
 
 A fix shows its own smaller number. A ring instead of a number means the fix has not run yet; point at it to see what has to run. A dash means the count failed, and its tooltip gives the reason.
 
@@ -175,7 +174,7 @@ Choose **View ▸ Group By**, or Group By in the toolbar's Sort pull-down. The c
 | Clutter ▸ Screenshots | None, Day, and Screenshot Kind once that recipe has run |
 | Clutter ▸ Low Resolution | Suggestion, Day, None |
 
-A fix opens grouped by its own suggestions. A problem row opens on None. Protos remembers your choice for each row.
+Most fixes open grouped by their own suggestions. Most Clutter fixes open on None, and the Received Photos fixes on App. A problem row opens on None, except Rotated, which opens on Suggested Rotation. Protos remembers your choice for each row.
 
 ## Right-click a Data Quality row
 
@@ -185,4 +184,4 @@ Right-click a row in the Data Quality group. The menu has these commands:
 - **Refresh Suggestions** runs a place fix again on the library as it is now. On Best Guess it reads **Refresh All Suggestions**.
 - **Run "<recipe>"…** opens the Run dialog for the AI Studio recipe or task that fills the row. See [Recipes](recipes.md).
 - **Fine-Tune…** asks you a few questions about your photos so the problem's model fits your library. Only some problems have it.
-- **Reset Tool** puts the row's filters and its Check control back to their starting values.
+- **Reset Tool** puts the row's filters and its Check control back to their starting values. On Unnamed Faces, the location and date rows and Duplicates, it also unskips every skipped photo and restarts your progress.

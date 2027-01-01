@@ -1,22 +1,22 @@
 # Runs and Comparisons
 
-> Find every recipe run in AI Studio ▸ Runs, read its report and settings, and compare runs on the same photos.
+> Find your recipe runs in AI Studio ▸ Runs, read its report and settings, and compare runs on the same photos.
 
 Applies to Protos 1.0.
 
-A run is one pass of a recipe over a set of photos, with one model and one set of settings. **AI Studio ▸ Runs** lists every run you have made. From there you open a run's report, read what settings it used, and compare runs of one recipe side by side. To start a run, see [Run a recipe](recipes.md#run-a-recipe).
+A run is one pass of a recipe over a set of photos, with one model and one set of settings. **AI Studio ▸ Runs** lists your recipe runs. From there you open a run's report, read what settings it used, and compare runs of one recipe side by side. To start a run, see [Run a recipe](recipes.md#run-a-recipe).
 
-*Picture: AI Studio's Runs table: every run of a recipe, with its model, the photos it answered and when it ran.*
+*Picture: AI Studio's Runs table: recipe runs, with the photos each one answered and when it started.*
 
 ## Find your runs
 
-**AI Studio ▸ Runs** lists every run you have made, one row each. The columns are **Recipe**, **Run**, **Ran On**, **Photos**, **Left to Answer**, **AI Album**, **Comparison**, **Started** and the run's state.
+**AI Studio ▸ Runs** lists recipe runs, one row each. A recipe keeps its newest 10, plus runs that are in use or compared. Runs on one photo and embedding runs are not listed, and a run still going is under **Underway**, above the table. The columns are **Recipe**, **Run**, **Ran On**, **Photos**, **Left to Answer**, **AI Album**, **Started** and the run's state.
 
-To narrow the list, use the **Recipe** pop-up menu or **Search Runs**. Right-click a run for **Show Report**, **Show Recipe**, **Export Results…**, **Rename Run…** and **Delete Run…**. When photos were skipped or failed, **Retry Skipped and Failed** is there too. Deleting a run removes its results from Protos and keeps the answers you gave. To review a run's answers, see [Review a run's answers](recipe-display.md#review-a-runs-answers).
+To narrow the list, use the **Recipe** pop-up menu or **Search Runs**. Right-click a run for **Show Report**, **Show Recipe**, **Export Results…**, **Rename Run…** and **Delete Run…**. When photos were skipped or failed, **Retry Skipped and Failed** is there too. Deleting a run removes its results from Protos, along with your right and wrong marks on them. Your latest answer for each photo stays. To review a run's answers, see [Review a run's answers](recipe-display.md#review-a-runs-answers).
 
 ## Read a run's report
 
-To open a run's report, double-click the run in **AI Studio ▸ Runs**, or right-click it and choose **Show Report**. A report shows how many photos a run answered, how sure it was, and which photos to check first. It has sections for the run's settings, its **Scores**, **Classes** or **Descriptions**, **Confidence**, **Least Sure** photos and **Your Review**. Buttons in the header include **Show Album**, **Copy Prompt** and **Review Least Sure First**. A report for a run that is still going says "Running · figures so far".
+To open a run's report, double-click the run in **AI Studio ▸ Runs**, or right-click it and choose **Show Report**. A report shows how many photos a run answered, how sure it was, and which photos to check first. It has sections for the run's settings, its **Scores**, **Classes** or **Descriptions**, **Confidence**, **Least Sure** photos and **Your Review**. The header has **Show Album**, and **Copy Prompt** and **Review Least Sure First** are in its **⋯** menu. A report for a run that is still going says "Running · figures so far".
 
 *Picture: A recipe run's report in AI Studio: when it ran, how many photos it answered and how fast, the scale it scores on, and the histogram of its scores.*
 
@@ -27,10 +27,10 @@ A run asks what its recipe asks; the Run dialog sets only the run's own choices,
 To read what a finished run used:
 
 1. Open the run's AI Album in the Library and start its review.
-2. Choose **Run ▸ Show Run Settings**, or the same item in the review bar's **More** menu. The **Run Settings** sheet names the model and the run, then lists each setting with its value, such as **Model** and **Prompt**. The prompt reads "From Settings" or "Edited as Text".
+2. Choose **Run ▸ Show Run Settings**, or the same item in the window toolbar's **More** menu. The **Run Settings** sheet names the model and the run, then lists each setting with its value, such as **Model** and **Prompt**. The prompt reads "From Settings" or "Edited as Text".
 3. Click **Done**.
 
-**Show Run Settings** works only in an AI Album review, and is dimmed elsewhere.
+**Show Run Settings** is in the **Run** menu only while an AI Album review is open.
 
 ## <a id="compare"></a>Compare runs on the same photos
 
@@ -38,13 +38,13 @@ A comparison puts two or more runs of one kind (Score, Classify or Describe) sid
 
 To make a comparison:
 
-1. Choose **Run ▸ Run…** on a recipe.
-2. Click **Add Comparison Run**. The dialog gets one tab for each run.
-3. Give the new run another model, then click **Run**.
+1. Run the recipe twice on the same photos, once with each model. For the second run, open **Options** and set **Ask** to **All Again**; **Only New** would copy the first run's answers.
+2. In **AI Studio ▸ Runs**, right-click one of the runs.
+3. Choose **New Comparison With**, then the other run.
 
-You can also right-click a run in **AI Studio ▸ Runs** and choose **New Comparison With** or **Add to Comparison**. **Remove from Comparison** takes one run out, and **Ungroup Comparison 1** (with the comparison's number) ends the comparison.
+To add a run to a comparison you already have, right-click it and choose **Add to Comparison**. **Remove from Comparison** takes one run out, and **Ungroup Comparison 1** (with the comparison's number) ends the comparison.
 
-To open the report, right-click a run whose **Comparison** column reads "Comparison 1" and choose **Show Comparison Report**. While a comparison is open in the Library, **Run ▸ Show Comparison Report** opens it too. The report has these parts, top to bottom:
+To open the report, right-click a run that is in a comparison and choose **Show Comparison Report**. While a comparison is open in the Library, **Run ▸ Show Comparison Report** opens it too. The report has these parts, top to bottom:
 
 - The header has **Swap**, which exchanges the left and right columns, and **Compare**, which opens the two runs side by side in the Library so you can answer them.
 - **Your Evaluation** gives each run a percentage: the share of your answers that approved it, with "N of M right" under it. A run you have not answered shows a dash and "No answers yet". For Score and Classify, your answer on one run counts for every run that gave the same answer.

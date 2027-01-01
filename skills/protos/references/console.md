@@ -20,14 +20,14 @@ The toolbar has these controls:
 
 | Control | What it does |
 |---|---|
-| Level: **Errors**, **Info** or **Debug** | Each level also shows the levels before it, so Debug shows everything. |
+| Level: **Errors**, **Warnings**, **Info** or **Debug** | Each level also shows the levels before it, so Debug shows everything. |
 | **Source** | All Sources, Import, Photos, Tasks, Models, Worker, SQL, Scripting or App. |
 | **Search Console** | Matches a message or a source. |
 | **Pause** | Stops new lines from scrolling in. The log keeps recording, and **Resume** shows the lines that arrived. |
 
 ## See what to do about an error
 
-Select one error or warning. A strip under the lines says what to do, with a button such as **Try Again** or **Show in Models**. When there is no known fix, **Create Diagnostic Report…** opens a report for support. You can read all of it before you save or email it.
+Select one error, or a warning Protos has advice for. A strip under the lines says what to do, with a button such as **Try Again** or **Show in Models**. When there is no known fix, **Create Diagnostic Report…** opens a report for support. You can read it before you save or email it.
 
 ## Save or clear the log
 

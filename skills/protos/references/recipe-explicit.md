@@ -14,11 +14,11 @@ Sensitive Photos reads what Protos worked out for each photo when you ran **Embe
 
 ## Inputs
 
-Sensitive Photos reads each photo's embedding from **Embed Photos**. It uses the size of the search model (SigLIP 2) that your library already has, trying So400m first, then Base. It runs on **All Photos**. The recipe's page shows its **Full Run** time on your Mac. See [Embed and Match](embeddings.md).
+Sensitive Photos reads each photo's embedding from **Embed Photos**. It uses the size of the search model (SigLIP 2) that your library already has, trying So400m first, then Base. It runs on **All Photos**. The recipe's page shows how long a run takes on your Mac. See [Embed and Match](embeddings.md).
 
 ## Output and the nine steps
 
-Sensitive Photos gives each photo one score for each run, and stores no confidence. Library, Info and **Group By ▸ Steps** show the score as, for example, "5.4 · Lingerie or Covered". A photo between two steps gets a value between them, so 6.4 is between Topless or Bare Bottom and Full Nudity.
+Sensitive Photos gives each photo one score for each run, and stores no confidence. Info shows the score as a number from 0 to 100, such as 68, and **Group By ▸ Steps** makes one section for each step, such as "5 · Lingerie or Covered". The number is the step times 100 divided by 8: step 6 is 75 and step 7 is 87.5, so 80 is between Topless or Bare Bottom and Full Nudity.
 
 The steps are:
 
@@ -36,7 +36,7 @@ The steps are:
 
 ## How a photo is scored
 
-[Protos's weights](glossary.md#protos-terms), the trained part of the recipe that ships with Protos, estimate how likely each of the nine steps is. The score blends the steps by those chances, so photos sort in order. The recipe rates what shows rather than what is worn, and a pose counts only for Underwear. It rates the whole photo rather than one person: the score is the highest step of anyone in it.
+[Protos's weights](glossary.md#protos-terms), the trained part of the recipe that ships with Protos, estimate how likely each of the nine steps is. The score blends the steps by those chances, so photos sort in order. The recipe rates what shows rather than what is worn, and a pose counts only for Underwear. It rates the whole photo rather than one person.
 
 ## Child Check
 
@@ -51,7 +51,7 @@ Sensitive Photos has a child check, which is meant to score every photo of a chi
 
 The second part of the weights needs a photo's embedding. If you choose a far slower vision model for a run, it can also score photos that have no embedding. Those are checked by the other signs, and by the weights once **Embed Photos** has read them.
 
-Some photos of adults among children score 0 too. After a run, the recipe's **How It Answers** shows how many photos were set to 0 and which sign did it. The child check stays on when you train the recipe on your answers. Training changes only the part that picks the step.
+Some photos of adults among children score 0 too. After a run, the recipe's **How It Answers** shows how many photos were set to 0: by signs of a child, by the child detector, and for being taken within 2 minutes. The child check stays on when you train the recipe on your answers. Training changes only the part that picks the step.
 
 ## Accuracy and training
 

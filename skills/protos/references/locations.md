@@ -36,13 +36,15 @@ To take back an answer, press ⌘Z; to redo it, press ⇧⌘Z. The nearby photos
 
 A map in the **No Location** bar takes photos for places you have not saved. Drop photos on a spot, and they get the point under the pointer. A drop near a saved place snaps to it; hold ⌘ to turn the snap off. A point dropped on a map is never saved as a place.
 
-1. Click **New Map** in the bar.
-2. Frame an area with the square.
-3. Click **Add Map**. If you leave the name empty, Protos names the map after the place at its center.
+1. Click **+** or **⋯** in the bar and choose **New Map**. The map appears in the bar, over all your places.
+2. Frame an area in the map.
+3. Click the padlock (**Lock Map**) to keep that area.
+
+Protos names the map after your saved place nearest its center. With **Use Apple Maps** on, it can use the Apple Maps name there. Otherwise the name is Map.
 
 ## Fixes under No Location
 
-Each fix suggests places for the photos in No Location; approve the ones that are right. When two or more fixes have answers, Best Guess comes first.
+Each fix suggests places for the photos in No Location; approve the ones that are right. Best Guess comes first; until two fixes have answers, its row shows a question mark.
 
 *Picture: The Location History fix under No Location: where to import your Google Location History, so Protos can place photos by where you were.*
 
@@ -52,7 +54,7 @@ Each fix suggests places for the photos in No Location; approve the ones that ar
 
 ### Photos Before and After
 
-**Photos Before and After** gives a photo the place of the photos you took just before and after it, when those agree. It uses up to four photos with a place, taken within 6 hours, and photos from the same camera count for more. The reason on each photo reads like "3 photos within 12 min, same camera".
+**Photos Before and After** gives a photo the place of the nearest photo you took just before or after it. It uses up to four photos with a place on each side, taken within 6 hours. The confidence is higher when they agree, and photos from the same camera count for more. The reason on each photo reads like "3 photos within 12 min, same camera".
 
 ### Suggested Places
 
@@ -63,7 +65,7 @@ Each fix suggests places for the photos in No Location; approve the ones that ar
 3. Select a group.
 4. To give its photos the place, click **Approve**, or press Y. If the place is wrong, click **Decline**, or press N.
 
-A suggestion within 1 km of a saved place joins that place, and approving it assigns the saved place. A declined place is not suggested again for that photo, and the photo shows its next best place at once. Each photo's chip says Very Likely (90 % or more), Likely (70 to 90 %) or Possible.
+A suggestion within 1 km of a saved place joins that place, and approving it assigns the saved place. A declined place is not suggested again for that photo, and the photo shows its next best place at once. Each photo's chip shows the place's name, with a ? after it below 90 %. Its tooltip says Very likely (90 % or more), Likely (70 to 90 %) or Possible.
 
 ### Location History
 
@@ -77,16 +79,16 @@ Protos looks for a stay that covers the photo's time, or else the points on eith
 
 ## Refresh and update the suggestions
 
-A place fix reads your library when you open it, and again when something it reads has changed. To make it read the library as it is now, choose **View ▸ Refresh Suggestions**, or right-click the fix and choose **Refresh Suggestions**. On Best Guess the item reads **Refresh All Suggestions**. The Filter Bar shows when the suggestions were last made, for example "As of 2 h ago". Location History has no refresh item, because each import makes its matches again.
+A place fix reads your library when you open it, and again when something it reads has changed. To make it read the library as it is now, choose **View ▸ Refresh Suggestions**, or right-click the fix and choose **Refresh Suggestions**. On Best Guess the item reads **Refresh All Suggestions**. The Filter Bar shows when the suggestions were last made, for example "As of 2 h ago". Suggested Places and Location History cannot be refreshed this way. Location History makes its matches again after each import and update.
 
 Your approvals and declines teach Protos which suggestions to trust, but other photos' suggestions change only when you click **Update Suggestions** in the bar. Its badge counts the approvals, declines and corrections since it last ran. A failed update says "Couldn't update suggestions". See [Update suggestions after you answer](data-quality.md#update-suggestions-after-you-answer).
 
 ## Wrong Location
 
-**Data Quality ▸ Wrong Location** lists photos whose place does not fit their time: the photo sits farther from the photos before or after it than a plane flies in the time between them. Sidebar search also finds it as Too Fast.
+**Data Quality ▸ Wrong Location** lists photos whose place does not fit their time. A photo is listed when it is 50 km or more from the photo before or after it of the same named person, farther than a plane flies in the time between them (about 1 000 km/h). A photo with no named person is never listed. Sidebar search also finds it as Too Fast.
 
 1. Select **Wrong Location**.
-2. Open the photo's Info. Its **Wrong Location** block shows why the photo was flagged: the distance, the time between, the speed and the neighboring photo it was compared with. When the gap between the two photos is close to whole hours, Info adds "Probably the wrong time".
+2. Open the photo's Info. Its **Wrong Location** block shows why the photo was flagged: the distance, the time between, the speed and the neighboring photo it was compared with. When the two photos have different time zones, or the missing flight time is close to whole hours, Info adds "Probably the wrong time".
 3. Click one of the answer buttons in the bar at the bottom.
 
 The answer buttons are:
@@ -100,7 +102,7 @@ Under Wrong Location, **Best Guess** comes first and combines the clues. See [Be
 
 ### Wrong Date Instead
 
-**Wrong Date Instead** checks whether the photo's clock was set to the wrong time zone. If moving its time by a whole number of hours (up to 14) puts it where it belongs next to its neighbors, the fix suggests that shift. A chip reads "Off by 6 h 87 %". Approve records the photo as Wrong Date. Decline if the date is right.
+**Wrong Date Instead** checks whether the photo's clock was set to the wrong time zone. If moving its time to another time zone, usually a whole number of hours (up to 14), puts it where it belongs next to its neighbors, the fix suggests that shift. A chip reads "Off by 6 h 87 %". Approve records the photo as Wrong Date. Decline if the date is right.
 
 ### Best Guess and Photos Before and After
 

@@ -24,7 +24,7 @@ Then run `protos --help` for the list of commands, or `man protos` for the manua
 
 ### Before you run a command
 
-The tool works through Protos: the app reads your Photos library and runs each command. Protos must be on your Mac and must have opened a library once. Without it, only `protos help` and `protos --version` work.
+The tool works through Protos: the app reads your Photos library and runs each command. Protos must be on your Mac and must have opened a library once. Until it has opened one, only `protos help`, `protos version` and `protos about` work.
 
 Until Protos is unlocked, each command starts with a short notice on standard error: commands work on the free version's sample of 1,000 photos, and **Protos ▸ Unlock Protos…** unlocks the whole library. It never reaches standard output, so pipes and `-o json` stay clean, and `-q` hides it.
 
@@ -41,22 +41,24 @@ When a command lacks something, such as a model or stored results, it stops and 
   Or in Protos:  AI Studio ▸ Recipes ▸ Outfits ▸ Run
 ```
 
-Run the commands it gives, then run your command again. Only the app can make the first AI Album, choose a models folder and add an enrichment's key; for these, the block names the place in Protos.
+Run the commands it gives, then run your command again. Only the app can make the first AI Album, choose a models folder and add an enrichment's key; for the last two, the block names the place in Protos.
 
 ### Limits with Protos from the Mac App Store
 
-Three things stop with exit code 69:
+These stop with exit code 69:
 
 - `--library`: macOS lets that copy open only libraries you choose in its window. Choose **File ▸ Open Apple Photos Library…**, then run the command without `--library`.
 - `import`: import in Apple Photos with **File ▸ Import…** instead.
-- `export` into a folder you have never chosen in the app: choose the folder once from the app's export command, then run the command again.
+- `export --prune`: run it without `--prune`, and the old files stay where they are.
+
+`export` into a folder you have never chosen in the app stops with exit code 78. Export there once from the app, then run the command again.
 
 ### Write a command
 
 Every command starts with `protos`, then the command's words, then its options:
 
 - `protos count`, `protos sql "SELECT …"`, `protos jobs start RECIPE`: the tool's own commands.
-- `protos MENU ACTION [VALUE]`: any menu item, named by its menu and its name, such as `protos view zoom-in` or `protos image rating 4`. It does what choosing the menu item does. See [Menu Actions on the Command Line](reference-cli-menu-actions.md).
+- `protos MENU ACTION [VALUE]`: any menu item, named by its action's words, such as `protos view zoom-in` or `protos image rating 4`. The words don't always match the menu: **Go ▸ Next Photo** is `protos image next-photo`. It does what choosing the menu item does. See [Menu Actions on the Command Line](reference-cli-menu-actions.md).
 
 `protos help COMMAND` explains one command, and `protos help COMMAND TOPIC` one of its topics, such as `protos help sql tables`.
 
@@ -80,7 +82,7 @@ A menu action runs only when its menu item is available in the front window. Whe
 
 ### Find photos
 
-`protos query` prints the photos that match. `export` and `edit` take the same selectors, so you can try a selection before you use it:
+`protos query` prints the photos that match. `export` and `edit` take most of the same selectors, so you can try a selection before you use it:
 
 ```sh
 protos query --keyword beach --from-date 2024-06-01 --to-date 2024-06-30 --count
@@ -114,7 +116,7 @@ protos write --dry-run
 protos write
 ```
 
-`--dry-run` prints each kind of change with how many it would write. Hides and deletions are written only when `protos write --only` names them. In a script, pass `--yes` with `--expected N`, where `N` is the count `--dry-run` printed; Protos still asks once in its window, so someone must be at the Mac. See [Write Changes to Apple Photos](write-back.md).
+`--dry-run` prints each kind of change with how many it would write. Hides and deletions are written only when `protos write --only` names them. In a script, pass `--yes` with `--expected N`, where `N` is the sum of the `to_write` column that `--dry-run` prints; Protos still asks once in its window, so someone must be at the Mac. See [Write Changes to Apple Photos](write-back.md).
 
 ### Import into Apple Photos
 

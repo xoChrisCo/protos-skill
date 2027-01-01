@@ -12,12 +12,12 @@ The list of models changes between versions, so this page names kinds of models,
 
 ## Find your models
 
-Choose **Go ▸ AI Studio** (⌘3). In the sidebar, **Models** opens into **Embedding Models**, **Language Models** and **Built In**, and each of these opens into its models. A group with no models is left out. Each row shows a count.
+Choose **Go ▸ AI Studio** (⌘3). In the sidebar, **Models** opens into **Embedding Models**, **Vision and Language Models** and **Built In**, and each of these opens into its models. A group with no models is left out. **Models** and each group show a count.
 
 | Group | What its models do |
 |---|---|
 | **Embedding Models** | Read photos, faces and words and give each a set of numbers, so Protos can tell what looks or means alike. Search and "more like this" use them. |
-| **Language Models** | Read a photo or its metadata and answer a recipe in words. They include vision models, text models and a model server's models. |
+| **Vision and Language Models** | Read a photo or its metadata and answer a recipe in words. They include vision models, text models and a model server's models. |
 | **Built In** | Part of macOS. Their **Size** reads "Built in", and there is nothing to download. |
 
 To see a table of models, click **Models** or one group. To sort, click a column heading. The columns are:
@@ -26,13 +26,13 @@ To see a table of models, click **Models** or one group. To sort, click a column
 |---|---|
 | **Model** and **Kind** | The model's name and kind. |
 | **Size** | The download in GB, and a bar against the largest download in the catalog. A built-in model has no bar. |
-| **On This Mac** | Downloaded, Not downloaded, Downloading, Built in, or On the model server. |
+| **On This Mac** | For example Downloaded, Not downloaded, Queued, Downloading, Paused, Download failed, Built in or On the model server. |
 | **Fits This Mac** | Whether the model fits in the memory your Mac lets a model use. A model that does not fit stays in the table. |
 | **Used By** | The recipes that run on the model. |
 
-Above the table, **Show** switches between **All Models** and **Downloaded**, and **Search Models** filters by name. The Models page and its group pages show only the table.
+Above the table, **Show** switches between **All Models** and **Downloaded**, and **Search Models** filters by name, kind and group. The Models page shows only the table; a group's page also has an introduction above it.
 
-To open a model's page, click the model in the sidebar, or double-click its row. The page shows the model's card, with the download and delete buttons, and its facts.
+To open a model's page, click the model in the sidebar, or double-click its row. The page shows the model's card, with its **Download** button or its **⋯** menu, and its facts.
 
 ## See memory, storage and fit
 
@@ -40,7 +40,7 @@ To open a model's page, click the model in the sidebar, or double-click its row.
 
 | Section | What it shows |
 |---|---|
-| **Memory** | The memory a model may use, with **In Memory** and **Unload All**, which frees every loaded model. |
+| **Memory** | The memory available now, out of your Mac's total, with **In Memory** and **Unload All**, which frees every loaded model. |
 | **Storage** | The disk and what the models take of it, with **Downloaded**, the count of downloaded models. **Manage in Settings…** opens **Settings ▸ Models**. |
 | **What This Mac Can Run** | Which models fit and how fast they will be. See [Model Speed on This Mac](model-speed.md). |
 | **Model Server** | Shown once you connect a server or Protos finds one running. |
@@ -49,7 +49,7 @@ To open a model's page, click the model in the sidebar, or double-click its row.
 
 1. Open the model's page: double-click its row in **AI Studio ▸ Models**.
 2. Click **Download** on the card. The card shows the download's progress.
-3. When the download ends, the card reads **Downloaded** and Protos checks the model on its own. The check shows as **Checking <Model>…**.
+3. When the download ends, Protos checks the model on its own. The check shows as **Checking <Model>…**, and when it passes the card reads **Downloaded**.
 
 While the model downloads, **Pause** keeps what has arrived, and **Resume** carries on. The round **Stop** button asks first, because it deletes the part that arrived.
 
@@ -62,11 +62,11 @@ The program that runs the models is part of Protos itself, so a model needs only
 The main button on a downloaded model's card depends on the model:
 
 - The search model (SigLIP 2) comes in sizes. Larger sizes match finer detail but take longer to embed your photos. A size shows **Use for Search…**, **Switching** with a percent, or **In Use**. See [Choose the size search uses](embeddings.md#choose-the-size-search-uses).
-- Any other model that a recipe can run on shows **Run…**, which opens the Run dialog for it.
+- Other models that recipes run on have no main button. Start a run from the recipe's own page.
 
 Recipes pick a model in their Run dialog. See [Recipes](recipes.md).
 
-In the Run dialog, a model you have not downloaded shows "Needs <Model>, a one-time ~N GB download" and the default button reads **Download and Run**. The **Options** disclosure holds the model choice and the other settings.
+In the Run dialog, a model you have not downloaded shows "Needs <Model>, a one-time ~N GB download" and the default button reads **Download and Run**. The **Options** disclosure holds the other settings, and the model choice when the recipe's recommended model is chosen.
 
 ## Load, verify or delete a model
 
@@ -98,7 +98,7 @@ You can run recipes on models that Ollama, LM Studio or another local model serv
 3. Click **Connect**. If a server is running on your Mac, a button named **Use** and the server's name fills the address in for you.
 4. If the server asks for a key, add an **API Key**. The field appears once you connect to a server on another computer, or to a server on your Mac that asks for a key. The key is kept in your keychain and sent only to that address.
 
-The server's models then appear in **AI Studio ▸ Models** under **Language Models**, with the server's name. Their cards read, for example, "In Ollama", or **Not Running** when the server is down. The server keeps the model, so there is nothing to download, delete or verify. The ⋯ menu offers **Load**, **Unload** and **Manage in Settings…**.
+The server's models then appear in **AI Studio ▸ Models** under **Vision and Language Models**, with the server's name. Their cards read, for example, "In Ollama", or **Not Running** when the server is down. The server keeps the model, so there is nothing to download, delete or verify. The ⋯ menu offers **Load**, **Unload** and **Manage in Settings…**.
 
 To forget the server, click **Disconnect**. The server's models leave AI Studio.
 

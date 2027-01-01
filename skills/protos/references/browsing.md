@@ -16,7 +16,7 @@ The first time you open a library, the grid is sorted oldest first and opens scr
 
 To make the thumbnails larger or smaller, choose **View ▸ Zoom In** (⌘+) or **View ▸ Zoom Out** (⌘−). To go back to the default size, choose **View ▸ Default Size** (⌘0). You can also pinch on a trackpad, or hold ⌘ and scroll with a mouse.
 
-There are six sizes. The two smallest crop each photo to a square and sit edge to edge. The four larger ones show each whole photo inside a square cell.
+Each step changes how many photos fit across, from 1 to 64. Tiles narrower than about 66 points are cropped to a square and sit edge to edge. Larger tiles show each whole photo inside a square cell while **Aspect Ratio Grid** is on, and a square crop while it is off.
 
 The default size is in **Settings ▸ Grid & Thumbnails**. See [Settings reference](reference-settings.md).
 
@@ -26,12 +26,13 @@ Choose **View ▸ Aspect Ratio Grid**, or click its button in the toolbar. The t
 
 ### Choose a layout
 
-The **View** menu has six layouts:
+The **View** menu has seven layouts:
 
 - **as Years** (⌃⌘1) shows one wide card for each year. The card's photo is that year's best by Apple's aesthetic score. Clicking a card opens that year's last month.
 - **as Months** (⌃⌘2) shows a section for each month with its best photos. Clicking a tile opens the grid at that photo.
 - **as Grid** (⌃⌘3) is the plain grid.
 - **as One Photo** shows one photo at a time while a Curation or Data Quality tool is open. It has no keyboard shortcut. In Pairs it reads **as Pairs**, and in Duplicates and Match Imported Photos **as Groups**. To open a single photo anywhere else, see [Open a photo](#open-a-photo).
+- **as One Group** shows one group at a time. It works only in Duplicates.
 - **as Faces** (⌃⌘4) shows every face in the photos that the sidebar and the Filter Bar choose.
 - **as Map** (⌃⌘5) shows the photos on a map. See [Places and the Map](places.md).
 
@@ -51,11 +52,11 @@ To sort the grid, or group photos under headings, see [Sort and Group Photos](so
 | Clear the selection | Choose **Edit ▸ Deselect All** (⇧⌘A), or click the empty space around a photo that is smaller than its tile, without holding ⌘ or ⇧. |
 | Select a group, or the next group | In a grouped grid, choose **Edit ▸ Select Group** or **Select Next Group** (⌥↓). |
 
-When you click an album, a sidebar row or a Data Quality fix, Protos selects its first photo, so the arrow keys move through the grid at once.
+When you click an album, a sidebar row or a Data Quality fix, Protos selects the photo at the end it opens at, which is the last one under **Oldest First** (the default), so the arrow keys move through the grid at once.
 
-Photos that a filter hides stay selected, and the toolbar subtitle says so, for example "12 selected, 3 hidden". A plain click, a plain arrow key, a drag or Select All replaces them.
+Photos that a filter hides stay selected, and the status bar says so, for example "3 hidden by the filters". With the status bar hidden, the toolbar subtitle says it instead. A plain click, a plain arrow key, a drag or Select All replaces them.
 
-To undo a change to the selection, choose **Edit ▸ Undo Selection** (⌘Z).
+To undo a change to a selection of several photos, choose **Edit ▸ Undo Selection** (⌘Z).
 
 ## Open a photo
 
@@ -105,7 +106,7 @@ With several photos selected, Info shows the values they share, and a value that
 
 ## <a id="bursts"></a>Bursts
 
-A burst is a run of photos taken in quick succession. Apple Photos shows one photo for a burst, its key photo or the frames you picked, and keeps the other frames out of the library view. Protos does the same: grids and counts show a burst as one photo, so a burst adds 1 to a count, not the number of frames.
+A burst is a run of photos taken in quick succession. Apple Photos shows one photo for a burst, its key photo or the frames you picked, and keeps the other frames out of the library view. Protos does the same: grids and counts show a burst as one photo, so a burst adds 1 to a count, or 1 for each frame you picked, not the number of all its frames.
 
 A burst photo's tile has a Bursts symbol in its top-left corner. Pointing at it shows "Burst of N photos". The symbol is hidden on very small tiles and in the gapless layout.
 
@@ -122,11 +123,11 @@ You cannot change which frames Apple Photos picks from Protos. A frame that is n
 
 ## Compare photos
 
-### Compare two photos
+### <a id="compare-two-photos"></a>Compare photos side by side
 
-1. Select exactly two photos in the grid.
-2. Press C, or choose **View ▸ Compare Photos**. The two photos open in Compare.
-3. Choose **Side by Side** or **Overlay** in the toolbar, or press O to switch.
+1. Select two to nine photos in the grid.
+2. Press C, or choose **View ▸ Compare Photos**. The photos open in Compare.
+3. Choose **Grid** (the default), **Side by Side**, **Stacked** or **Overlay** in the toolbar. O switches to Overlay and back.
 
 Side by Side shows the photos next to each other. Click one to make it the active photo. The keys for rating and answering then act on that photo.
 
@@ -139,7 +140,7 @@ Zoom and pan are linked, so both photos show the same part of the scene. To retu
 1. Select two to ten photos.
 2. Choose **View ▸ Comparison ▸ Compare Details**, or click the Compare Details button at the top of Info.
 
-Compare Details shows one column per photo and one row per value from Info: Apple's measures, AI model scores and details. **Only Show Differences** hides the rows that match. In each quality row that differs, the best value is bold. To open a photo, double-click its thumbnail. To take a photo out of the table, click the × on its thumbnail, or choose it under **View ▸ Comparison ▸ Remove from Comparison**; at least two photos stay.
+Compare Details shows one column per photo and one row per value from Info: title, caption, people, albums, GPS and keywords, then Apple's measures, AI model scores and details. **File Metadata** at the end is what the photo's own file says. It reads "Not Read" until [Photo File Info](enrichments.md) has read the file. **Only Show Differences** hides the rows that match. In each quality row that differs, the best value is bold. To open a photo, double-click its thumbnail. To take a photo out of the table, click the × on its thumbnail, or choose it under **View ▸ Comparison ▸ Remove from Comparison**; at least two photos stay.
 
 ## Go back and forward
 
@@ -155,17 +156,17 @@ When the grid takes more than a second to show a new list of photos, it says "Lo
 
 ## Read the status bar
 
-The status bar is one slim line under the window's content, the same on every tab. To show or hide it, choose **View ▸ Show Status Bar**. A part with nothing to say is left out, and each part is a button that takes you to more:
+The status bar is one slim line under the window's content. To show or hide it, choose **View ▸ Show Status Bar**. A part with nothing to say is left out, and each part is a button that takes you to more:
 
 | Part | What it shows | What a click does |
 |---|---|---|
-| **x of y selected** | The Library selection | Goes to the Library. |
-| **n hidden by the filters** | Selected photos that the filter hides | Clears the filters. |
+| **x of y selected** | The Library selection, in the Library | Goes to the Library. |
+| **n hidden by the filters** | Selected photos that the filter hides, in the Library | Clears the filters. |
 | **n changes to write** | Changes that wait to be written to Apple Photos | Shows those photos. See [Write Changes to Apple Photos](write-back.md). |
 | The running task | Its name, or a count such as "3 tasks running" | Opens Background Tasks. |
-| **n rows, 12 ms** | The last Data Studio result, or **Query failed** | Opens Data Studio. |
+| **n rows, 12 ms** | The last result, or **Query failed**, in Data Studio | Keeps you in Data Studio. |
 | **n out of date** | Prepared results that are out of date | Opens a list of them. See [Refresh results that are out of date](data-quality.md#refresh-results-that-are-out-of-date). |
 | **n errors** | Errors in the Console that you have not seen | Opens the Console at its errors. |
 | **Sample of 1 000 of n photos** | In the free version, after you close the strip at the top | See [Buying Protos](license.md). |
 
-The status bar reports what a command just did only after **Add to Album**, for example "3 added to "Trip", 2 already in it".
+The status bar also reports what some commands just did, for example "3 added to "Trip", 2 already in it" after **Add to Album**, or how many photos you hid.

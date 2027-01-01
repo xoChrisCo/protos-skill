@@ -6,11 +6,11 @@ Applies to Protos 1.0.
 
 This page shows how to keep the work you do in Protos safe, and how to take it to another library or database. Much of that work has no place in Apple Photos: people's names and birth dates, answers, your places and scores. Protos keeps a copy of it in a file, and you can export the file yourself and import it elsewhere. Some changes, such as ratings, captions and keywords, can also be written to Apple Photos; see [Write Changes to Apple Photos](write-back.md).
 
-The commands are **File ▸ Export Protos Data…**, **Settings ▸ General ▸ Copy of Data** and **File ▸ Import ▸ Protos Data or Database…**. An import changes only Protos's own data, not your Apple Photos library. For how Protos keeps each library in a database, see [Libraries and Databases](sessions.md).
+The commands are **File ▸ Export ▸ Export Protos Data…**, **Settings ▸ General ▸ Copy of Data** and **File ▸ Import ▸ Protos Data or Database…**. An import changes only Protos's own data, not your Apple Photos library. For how Protos keeps each library in a database, see [Libraries and Databases](sessions.md).
 
 ## Export your Protos data to a file
 
-1. Choose **File ▸ Export Protos Data…**. A sheet lists what can go in: settings, your keyword vocabulary, saved queries, Analytics panels, recipes, albums made in Protos, and photo data by kind.
+1. Choose **File ▸ Export ▸ Export Protos Data…**. A sheet lists what can go in: settings, your keyword vocabulary, saved queries, Analytics panels, recipes, albums made in Protos, and photo data by kind.
 2. Select what you want. **Select All** selects everything.
 3. Click **Export…**.
 4. Choose where to save the file, and click **Export**. Protos writes the file there.
@@ -19,9 +19,9 @@ To bring the file into another library, see [Import Protos data into this librar
 
 ## Back up your Protos data
 
-Protos keeps a copy of your Protos data outside your Photos library, so you lose nothing if you start a new database for the library. The copy is set in **Settings ▸ General ▸ Copy of Data**.
+Protos keeps a copy of your Protos data outside your Photos library, so you can restore it if you start a new database for the library. It leaves out Training Sets, Evals and their results, past searches, imported location history and Fine-Tune's weights. The copy is set in **Settings ▸ General ▸ Copy of Data**.
 
-**Keep a copy of Protos data in** is on at first. The copies stay on your Mac, in a Protos folder in Documents. To keep them somewhere else too, such as iCloud Drive or an external drive:
+**Keep a copy of Protos data in** is on at first. The copies stay on your Mac, in a Protos folder in Documents. In the Mac App Store version, that is the Documents folder inside Protos's own container, not the one you see in Finder; the **Copy of Data** row shows the path. To keep them somewhere else too, such as iCloud Drive or an external drive:
 
 1. Open **Settings ▸ General ▸ Copy of Data**.
 2. Click **Choose…** and pick a folder on the other drive or in iCloud Drive.
@@ -52,7 +52,7 @@ An import brings your answers and what they refer to: ratings, tags, captions, d
 
 An import from another library leaves out its People albums, person albums and To Do albums, because Protos keeps its own.
 
-An import either finishes completely or changes nothing. If you cancel or an error happens, your library stays as it was. Other tasks wait until the import ends.
+The photo data is imported all at once or not at all: if you cancel or an error happens, it stays as it was. The items in the **Items** section are added first, and they stay. Other tasks wait until the import ends.
 
 ### Import the data
 
@@ -64,7 +64,7 @@ An import either finishes completely or changes nothing. If you cancel or an err
 6. Next to **When both have a value**, choose **Keep This Library's** or **Use the Imported**. Tags and albums are combined either way, and measured data only fills gaps.
 7. Click **Import**. It is available once matching is done and something is selected.
 
-The import runs as a background task named "Importing Data from" and the file's name. When it ends, Protos says "Imported Data for N Photos". **Edit ▸ Undo Import Protos Data** takes it back.
+The import runs as a background task named "Importing Data from" and the file's name. When it ends, Protos says "Imported Data for N Photos". **Edit ▸ Undo Import Protos Data** takes the photo data back; the items stay.
 
 The import stops at step 2 when you choose the database that is already open ("This Is the Database Already Open"), and when a newer version of Protos made the file.
 
@@ -78,7 +78,7 @@ Each item in the **Items** section has a checkbox and a mark:
 | **Already Here** | The item is already here, so there is nothing to import. |
 | **Changes** | A setting that would replace yours. |
 
-When an item's name is already in use, a pop-up on its row offers **Keep Both**, **Replace** or **Skip**. A setting offers only **Replace** or **Skip**. **When a name is already used** sets the choice for every row.
+When an item's name is already in use, a pop-up on its row offers **Keep Both**, **Replace** or **Skip**. A setting has no pop-up: if you select it, it replaces yours. **When a name is already used** sets the choice for every row.
 
 ### How photos are matched
 
@@ -90,14 +90,14 @@ Photos that could not be matched are counted under **Match by Hand** and **Not i
 
 **Data Quality ▸ Match Imported Photos** in the Library sidebar lists imported photos that Protos could not match for sure to a photo already here. When more than one photo fits, those candidates wait in this row for you to choose. The row shows only while imported photos wait to be matched, or while it is open. For the ways a photo can match, see [How photos are matched](#how-photos-are-matched).
 
-1. Select **Match Imported Photos**. The bar says which photo you are on, for example "Photo 1 of 12 · 3 candidates".
+1. Select **Match Imported Photos**. The line above the photos says which photo you are on, for example "Photo 1 of 12 · 3 candidates".
 2. Look at the imported photo and its candidates. Each candidate says how it matched: iCloud Identity, Original File, Date, Size and Name, or Looks Alike.
 3. Click the candidate that is the same photo, or press its number key, 1 to 9.
 4. Click **Match**, or press Return. That photo gets the data the import held, such as a rating, tags, a caption and albums.
 
 If none of the candidates is right, click **None of These**, or press 0. To come back to the photo later, click **Skip**, or press S.
 
-**Copy to All** gives the imported data to every candidate, when they are all exact copies of each other. It is not available when the candidates only look alike. In the bar's ⋯ menu, **Leave All Unmatched** leaves every remaining photo unmatched, **Save List…** saves the photos that could not be matched as a list, and **Unskip All** brings skipped photos back.
+**Copy to All** gives the imported data to every candidate. It is offered when none of them was found by looks alone. In the bar's ⋯ menu, **Leave All Unmatched** leaves every remaining photo unmatched, **Save List…** saves a list of the photos you answered **None of These** or left unmatched, and **Unskip All** brings skipped photos back.
 
 When nothing is left, the grid shows "Nothing Left to Match".
 

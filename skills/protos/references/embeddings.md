@@ -20,7 +20,7 @@ The work has two parts. Embedding looks at every photo. It can take a long time 
 
 | Recipe | Looks at | Used By |
 |---|---|---|
-| Embed Photos | The whole photo | Search by meaning, Sensitive Photos, Place Guess, Similar Photos |
+| Embed Photos | The whole photo | Search by meaning, Sensitive Photos, Place Guess |
 | Embed Rotated Photos | The photo turned a quarter, half and three-quarter turn | Rotation Check, which says which way is up |
 | Embed Faces | Each face, with a little room around the head | Estimated Age, a child check for Sensitive Photos, and the expression scores |
 | Embed Head and Shoulders | Each face with the shoulders | Odd Moments, and Hair, an optional feature you select under **Used By** |
@@ -28,7 +28,7 @@ The work has two parts. Embedding looks at every photo. It can take a long time 
 
 Some Data Quality fixes also read Embed Photos: From Chat Apps, Screenshots, Graphics and Memes, Camera Look, and the Landmarks clue inside Best Guess under No Location. Same Event, a fix in Unnamed Faces, also reads Embed Full Body.
 
-A recipe's row says whether it is **Running**, **Runs on import**, **When idle** or **Off**, and how many results its features have written. Some features answer like an older recipe of the same name that asks a model: Estimated Age, Odd Moments, Outfits (Hair), Rotation Check and Place Guess. Protos keeps the two sets of answers apart, so you can compare them. Under **Used By**, such a feature's row names the older recipe. For Odd Moments it reads "Answered 1 200 faces; compared with Odd Moments once both have run", and afterwards, for example, "Agrees with Odd Moments on 84 % of 1 200 faces". **Show Odd Moments** opens the older recipe.
+A recipe's row says whether it is **Running**, **Runs on import**, **When idle** or **Off**, and how many photos or faces are embedded. Some features share a name with a recipe: Estimated Age, Odd Moments, Outfits (Hair) and Place Guess. Protos keeps the two sets of answers apart, so you can compare them. Under **Used By**, such a feature's row names that recipe. For Odd Moments it reads "Answered 1 200 faces; compared with Odd Moments once both have run", and afterwards, for example, "Agrees with Odd Moments on 84 % of 1 200 faces". **Show Odd Moments** opens that recipe.
 
 ## Read an embedding recipe's page
 
@@ -39,11 +39,10 @@ To open a recipe's page, select it in **AI Studio ▸ Recipes**, for example **E
 | **Overview** | The recipe's row, with its switches. See [Recipes](recipes.md#the-recipes-table). |
 | **Train** | Training for features that need it. Shown only when a feature needs it. |
 | **Runs** | The **Embedded** row and the runs. |
-| **Model Sizes** | The SigLIP 2 sizes you embed with. |
+| **Model Sizes** | The sizes you embed with, SigLIP 2 and, for faces and people, EmbeddingGemma 2. The **Stored** row shows the disk they use. |
 | **Used By** | The features that read the embeddings. |
-| **Details** | The disk the embeddings use. Closed until you open it. |
 
-The one button in the page header is **Run All Steps**. It embeds what is missing, trains what is needed, then runs the selected features. While another task is running, the button reads **Add to Queue**. It is dimmed until you select a model size and a feature that writes results. Its tooltip gives the time the run takes.
+The one button in the page header is **Run All Steps**. It embeds what is missing, trains what is needed, then runs the selected features. While another task is running, the button reads **Add to Queue**. It is dimmed until you select a model size and a feature that writes results.
 
 ## Embed your photos
 
@@ -52,7 +51,7 @@ The one button in the page header is **Run All Steps**. It embeds what is missin
 3. Under **Runs**, read the **Embedded** row. It shows how many photos are embedded at every selected size, and how long the rest take.
 4. Click **Embed the Rest**. While another task is running, the button reads **Add to Queue**. The photos are embedded in Background Tasks.
 
-SigLIP 2 is the model that reads your photos. Smaller sizes are faster and use less disk. Larger sizes see finer detail but take longer. Each size shows its state: not downloaded, downloaded, or how many photos are left and how long they take. A size that is not available yet is dimmed and says why.
+SigLIP 2 is the model that reads your photos. Smaller sizes are faster and use less disk. Larger sizes see finer detail but take longer. Each size shows its state: not downloaded, downloaded, or how many photos are left and how long they take.
 
 The line under the sizes says which sizes embed new photos automatically. **Processing Settings…** opens the setting that chooses them. A note under the sizes gives the reason for the recipe's default sizes. For example, on Embed Photos, Base and So400m are selected by default, because Place Guess reads So400m best.
 
@@ -70,14 +69,14 @@ Most people can skip this section. Some features ship trained for one model size
 2. In **Train**, click **Train**. While another task is running, the button reads **Add to Queue**.
 3. When training finishes, read the line under the row. It says how often the new version agrees with the shipped one on the photos kept aside. Below 70 %, a warning says the shipped version answers better for now.
 
-The row says "Not trained" until the feature is trained, and "Trained" with a date afterwards, when the button reads **Train Again**. The button is dimmed when [Protos's weights](glossary.md#protos-terms), the trained part that ships with Protos, or the size are not downloaded. **Run All Steps** also trains what is missing.
+The row says "Not trained" until the feature is trained, and "Trained" with a date afterwards, when the button reads **Train Again**. The button is dimmed when the size to train, or the size that the version shipped with Protos reads, is not downloaded. **Run All Steps** also trains what is missing.
 
 ## Choose the size search uses
 
-A library uses one embedding size at a time. Search, Related by Meaning and AI Albums read the size in use. Numbers from different sizes cannot be compared, so Protos never mixes them.
+A library uses one embedding size at a time. Search and AI Albums read the size in use. Numbers from different sizes cannot be compared, so Protos never mixes them.
 
-1. Open **AI Studio ▸ Models** and select a SigLIP 2 size that has embedded every photo.
-2. Click **Use for Search…**. While the library is embedded again, the card reads **Switching** with a percent. Then it reads **In Use**.
+1. Open **AI Studio ▸ Models** and select a SigLIP 2 size.
+2. Click **Use for Search…**. A size that has embedded every photo is used at once. Another size asks first, then embeds the rest. While it does, the card reads **Switching** with a percent. Then it reads **In Use**.
 
 You cannot delete the size in use. See [Search](search.md) for what search does with the embeddings.
 

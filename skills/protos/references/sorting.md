@@ -17,10 +17,13 @@ Choose **View ▸ Sort By**, or use the Sort pull-down menu in the toolbar. The 
 - **Shuffled**.
 - **Most Relevant First**, only while you search.
 - **Nearest First**, only in a landmark search.
+- **Best Match First** and **Weakest Match First**, on a person's row or **Dominant Colors**. Best Match First is the default there.
+- **Album Order**, in a search album you have not saved.
+- **Most Confident First**, on a fix's suggestions.
 
 To go back to the default order, choose **Reset Sort**.
 
-A plain click on a score row in the sidebar also sorts the grid by that score, lowest first, so the best photos are at the bottom. Choosing an order from **View ▸ Sort By** replaces that order. See [Narrow a score to a range](scores-and-colors.md#narrow-a-score-to-a-range).
+A plain click on a score row in the sidebar also sorts the grid by that score, highest first, so the best photos are at the top. Only **Blurry** and **Badly Exposed** start with the lowest. Choosing an order from **View ▸ Sort By** replaces that order. See [Narrow a score to a range](scores-and-colors.md#narrow-a-score-to-a-range).
 
 ## Sort by several levels
 
@@ -69,6 +72,6 @@ Exporting, importing and resetting settings all include your saved sorts.
 
 ## Group photos under headings
 
-The **Group By** section of **View ▸ Sort By** puts photos under headings. In Data Quality, for example, each heading is a fix Protos suggests, so you can answer the whole group at once. Group By works on a Data Quality row, in a review and on an AI Studio row. Everywhere else it is dimmed, with the reason "Only in a review, a Data Quality row or an AI Studio row". See [How Data Quality Works](data-quality.md#group-a-problems-photos).
+The **Group By** section of **View ▸ Sort By** puts photos under headings. In Data Quality, for example, each heading is a fix Protos suggests, so you can answer the whole group at once. Group By works on a Data Quality row, in a review, on an AI Studio row and in Assign Ratings. Everywhere else it is dimmed, with the reason "Only in a review, a Data Quality row or an AI Studio row". See [How Data Quality Works](data-quality.md#group-a-problems-photos).
 
 Each heading has a checkbox that selects the group, and a triangle that folds it. **View ▸ Groups ▸ Collapse Group** (⌥←), **Expand Group** (⌥→), **Collapse All Groups** and **Expand All Groups** do the same from the menu. **Edit ▸ Select All** skips folded groups.

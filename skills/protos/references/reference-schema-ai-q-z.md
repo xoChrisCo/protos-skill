@@ -15,6 +15,7 @@ Your own ratings: 1 to 5 stars, or marked for deletion.
 | `photo_uuid` | TEXT | The photo this row is about (photo.uuid). | – |
 | `rating` | INTEGER | 1 to 5 stars, or −1 marked for deletion. | −1, 1 to 5 |
 | `updated_at` | TEXT | When the row last changed, as UTC text. | – |
+| `mark_id` | TEXT | Whose deletion mark it is: own for yours, else the ID its kept rows in ai_dedup_merge have. NULL on a mark: not known, so Write Changes holds the photo. | – |
 
 ## The ai_rating_guess table
 

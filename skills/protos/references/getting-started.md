@@ -13,11 +13,11 @@ Protos is a Mac app for macOS 27 on Macs with Apple silicon.
 1. Install Protos from the Mac App Store.
 2. Open Protos.
 
-Protos asks for access to your Photos library the first time it needs to read it. Allow it, because without that access Protos has nothing to show.
+Protos asks for access to your Photos library the first time it needs to read it. Allow it. If you don't, choose the library again, and Protos opens a panel where you can give access to it.
 
 ## Choose a Photos library
 
-On the first launch, Protos shows a window called **Choose a Photos Library**. It lists the libraries Protos can find, with the System Photo Library selected.
+On the first launch, Protos shows a window with the heading **Choose a Photos Library**. It lists the libraries Protos can find, with the System Photo Library selected.
 
 1. Select the library you want. A library on an external drive works if the drive is connected.
 2. Optional: if your library is not listed, click **Other Library…** and choose a `.photoslibrary` file.
@@ -36,7 +36,7 @@ The first time you open a library, Protos imports its metadata: what Apple Photo
 
 While the import runs, the window shows:
 
-- the step running now, in a plain sentence, with its own count such as "3 000 of 12 000 faces";
+- the step running now, in a plain sentence;
 - one bar for the whole import, with a percentage and an estimate of the time left;
 - **Steps**, with how many are done. Click it to see each step, with a check mark and its count once it is done;
 - a short tour of what Protos does, which you can hide with **Skip Tour**;

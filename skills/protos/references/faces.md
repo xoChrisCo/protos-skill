@@ -28,7 +28,7 @@ All the fixes under Unnamed Faces show their faces in the same Suggested Names g
 
 ### Name a face with Best Guess
 
-While a face is selected, the bar's Best Guess answer buttons hold the three surest people from the fixes, each with its percentage. To give a person to faces, drop the faces on that person's answer button, or press its number key. **⋯ ▸ Best Guesses** sets how many of these answer buttons show.
+While one face is selected, the bar's Best Guess answer buttons hold up to three people from the fixes, surest first, each with its percentage, and then people you use most. To give a person to faces, drop the faces on that person's answer button, or press its number key. **⋯ ▸ Best Guesses** sets how many of these answer buttons show.
 
 ### Suggested Names
 
@@ -41,17 +41,17 @@ While a face is selected, the bar's Best Guess answer buttons hold the three sur
    - If the name is wrong, click **Decline**, or press N.
    - To give another person, press that person's number key.
 
-A decline also applies to similar faces in photos taken within a few hours. A declined name is not suggested again for that face. The face stays where it is, and its chip changes at once to the next best person. When no other person is left, the chip reads "No Other Name" and the face is listed under Declined. To decline a suggestion for one face, or to restore a declined one, right-click the face.
+When you click **Update Suggestions**, a decline also applies to similar faces in photos taken within three hours. A declined name is not suggested again for that face. The face stays where it is, and its chip changes at once to the next best person. When no other person is left, the chip reads "No Other Name" and the face is listed under Declined. To decline a suggestion for one face, or to restore a declined one, right-click the face.
 
 Only **Stranger** and **Not a Face** take a face out of every fix.
 
 ### Who They're With
 
-**Who They're With** looks at the names on faces in photos taken within three hours. If many of those photos name one person, or name people that person is often photographed with, Protos suggests that person. Nobody already named in the face's own photo is offered. The chip reads like "named in 3 of 5 photos around it" or "with Kari in 14 photos".
+**Who They're With** looks at the names on faces in photos taken within three hours. If many of those photos name one person, or name people that person is often photographed with, Protos suggests that person. Nobody already named in the face's own photo is offered. The chip reads like "Ben 92 %", and its info button gives the reason, such as "named in 3 of 5 photos around it" or "with Kari in 14 photos".
 
 ### Same Event
 
-**Same Event** matches the clothing of an unnamed person to people you named in other photos from the same twelve hours. The chip reads "same clothes as Ben, same day". It needs **Embed Full Body** (a recipe in **AI Studio ▸ Recipes**) to have run on your photos, and the row is marked Not Checked until then. A decline also reaches faces in the same clothes.
+**Same Event** matches the clothing of an unnamed person to people you named in other photos from the same twelve hours. The chip's reason reads "same clothes as Ben, same day". It needs **Embed Full Body** (a recipe in **AI Studio ▸ Recipes**) to have run on your photos, and until then the row shows an empty circle. A decline also reaches faces in the same clothes.
 
 ### Face Not Visible
 

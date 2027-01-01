@@ -46,7 +46,7 @@ By default, the sidebar has these sections, from the top. All Photos and Rating 
 
 Some sections show only when they have something in them. Camera needs photos with a camera model, Added By needs a Shared Library, and Trips needs trips that Apple Photos found.
 
-When you first open Protos, **AI Albums**, **Apple Photos Qualities**, **Data Quality**, **Pinned** and **Temporary Albums** are open, and the other sections are closed. To open or close a section, click its chevron. A long section shows its first rows and a "Show N More" row.
+When you first open Protos, only **Pinned** is open, and the other sections are closed. To open or close a section, click its chevron. A long section shows its first rows and a "Show N More" row.
 
 Your section order, and which sections are open, apply to every library you open. To change the order, open **Settings ▸ Library Sidebar**. That pane lists every section except All Photos and Rating. See [Settings reference](reference-settings.md).
 
@@ -81,7 +81,7 @@ To show the photos of a row in one of these sections, click the row. To add anot
 
 ### <a id="added-by"></a>Added By
 
-The **Added By** section shows only when your library has a Shared Library. It has a row for each participant: You first, then the others by number of photos. A participant with no name in Apple Photos reads "Unnamed Participant 1". For a photo in the Shared Library, Info shows the same name on an **Added By** row.
+The **Added By** section shows only when your library has a Shared Library. It has a row for each participant: You first, then the others by number of photos. A participant with no name in Apple Photos reads "Unnamed Participant", with a number when there are two or more. For a photo in the Shared Library, Info shows the same name on an **Added By** row.
 
 ### <a id="camera"></a>Camera
 
@@ -172,7 +172,6 @@ The **Utilities** section has these rows:
 | Favorites | Photos you marked as a favorite in Apple Photos |
 | Hidden in Protos | Photos you hid in Protos. Apple Photos still shows them until you write the hide. |
 | Changes to Write | Photos with changes waiting to be written to Apple Photos. See [Write Changes to Apple Photos](write-back.md). |
-| Duplicates | Photos Apple Photos flagged as duplicates |
 | Captured by Me | Photos and videos you took yourself, as Apple Photos counts them |
 | Identity Documents | ID cards, passports, driving licenses and visas Apple Photos found |
 | Receipts | Receipts Apple Photos found |

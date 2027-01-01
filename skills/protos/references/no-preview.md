@@ -1,12 +1,12 @@
 # No Preview
 
-> Find the photos Protos cannot show or read because they have no preview on your Mac, see why, and let Apple Photos make one.
+> Find the photos that have no preview on your Mac, see why, and let Apple Photos make one.
 
 Applies to Protos 1.0.
 
-**Data Quality ▸ No Preview** lists photos that have no preview file on your Mac, so Protos cannot show or read them. Recipe runs skip these photos: the Run dialog says "N photos have no preview on this Mac and are skipped" and has a **Show Photos Without a Preview** link that opens this row.
+**Data Quality ▸ No Preview** lists photos that have no preview file on your Mac. Protos can often still show them, because the grid asks Apple Photos for the picture. Recipe runs skip these photos: the Run dialog says "N photos have no preview on this Mac and are skipped" and has a **Show Photos Without a Preview** link that opens this row.
 
-*Picture: The Data Quality problem for photos with no preview: the photos Apple Photos has no picture for, listed so you can find them.*
+*Picture: The Data Quality problem for photos with no preview: the photos with no saved preview file on this Mac, listed so you can find them.*
 
 The row appears only while such photos exist, or while it is selected. Protos checks when the library opens and after **File ▸ Update from Apple Photos**. It also checks the listed photos again each time you come back to the app. **Info** shows "Preview: None on this Mac" and "Problem" with the cause for these photos.
 

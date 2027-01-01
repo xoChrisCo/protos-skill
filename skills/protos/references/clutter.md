@@ -19,11 +19,11 @@ The fixes on this page belong to the Clutter problem. Pictures that arrived thro
 1. Select a fix under **Clutter**. Each fix lists the pictures of one kind.
 2. Read the chip on each picture. It names the kind and how sure Protos is.
 3. Answer each picture:
-   - To keep it, click **Approve**, or press Y. The picture leaves Clutter and stays in your library. In every fix, Approve keeps the picture, except in two sections of Low Resolution.
+   - To keep it, click **Approve**, or press Y. The picture leaves Clutter and stays in your library. In every fix, Approve keeps the picture, except in two sections of Low Resolution and for a Best Guess that suggests the same.
    - To mark it for deletion in Protos, click **Mark for Deletion**, or press ⌘⌫.
    - If the picture is not that kind, click **Decline**, or press N.
 
-In Larger Copy Found and Suggested for Deletion, Approve marks the small photo for deletion instead. There the button names the action: **Keep Larger Copy** or **Mark for Deletion**. See [Low Resolution](#low-resolution).
+In Larger Copy Found and Suggested for Deletion, Approve marks the small photo for deletion instead. There the button still reads **Approve**, with **Keep the larger copy** or **Mark for deletion** under it. See [Low Resolution](#low-resolution).
 
 Screenshots, Screen Recordings, Photos of Screens, Receipts, Documents, Accidental Shots and Low Resolution list pictures before you run **Embed Photos**. From Chat Apps needs **Embed Photos** to have run. Screenshots and Graphics and Memes list more pictures after it has run, because they then also match by how a picture looks. See [Embed and Match](embeddings.md).
 
@@ -72,32 +72,32 @@ To keep the larger copy instead, click **Keep Larger Copy**, or press 1. See [Co
 
 ### Low Resolution
 
-**Low Resolution** is the last fix. It lists every still under 2 megapixels, which is too small to print or show full screen, in three sections. What Approve does depends on the section:
+**Low Resolution** lists every still under 2 megapixels, which is too small to print or show full screen, in three sections. What Approve does depends on the section:
 
 | Section | What Approve does |
 |---|---|
-| **Larger Copy Found** | Approve to keep the larger copy and mark the small one for deletion. The button reads **Keep Larger Copy**. Decline if the two are not the same picture. |
-| **Suggested for Deletion** | Approve marks the photo for deletion. The button reads **Mark for Deletion**. The suggestion uses Apple's blurriness, failed-shot and aesthetics scores, and faces and people count against deletion. |
+| **Larger Copy Found** | Approve to keep the larger copy and mark the small one for deletion. The button reads **Approve**, with "Keep the larger copy" under it. Decline if the two are not the same picture. |
+| **Suggested for Deletion** | Approve marks the photo for deletion. The button reads **Approve**, with "Mark for deletion" under it. The suggestion uses Apple's blurriness, failed-shot and aesthetics scores, and faces and people count against deletion. |
 | **Only Copy** | Approve keeps the picture as it is. |
 
 Larger Copy Found works best after you run **Fingerprint Photos**, so it can match copies exactly. See [Enrichments](enrichments.md). To see a photo beside its larger copy, select one photo.
 
 ## <a id="compare-a-small-photo-with-its-larger-copy"></a>Compare a small photo with its larger copy
 
-When you select one photo in **Low Resolution ▸ Larger Copy Found**, **From Chat Apps** or [**Received Photos ▸ Copy of Yours**](received-photos.md#copy-of-yours), the bar shows the photo beside its larger copy. Under them are how sure Protos is that the two are the same picture, and a table of what each has.
+When you select one photo in **Low Resolution ▸ Larger Copy Found**, **From Chat Apps** or [**Received Photos ▸ Copy of Yours**](received-photos.md#copy-of-yours), the bar shows the photo beside its larger copy. Under the larger copy is how sure Protos is that the two are the same picture, and a table to the right shows what each has.
 
 When there is no larger copy, the bar says "No larger copy in your library". For a photo someone sent you, it says the original is not in your library and the sender has it.
 
-The table is the same one Duplicates uses to choose what the kept photo takes from the copies. See [Duplicates](duplicates.md#choose-what-the-kept-photo-takes). **Show in Duplicates** opens the two as one group. It is dimmed when the two are not close enough for Duplicates. Answering here also counts in Duplicates, and the other way around.
+The table is the same one Duplicates uses to choose what the kept photo takes from the copies. See [Duplicates](duplicates.md#choose-what-the-kept-photo-takes). **Show in Duplicates** opens the two as one group. It is dimmed when the two are not close enough for Duplicates. Approve here also counts in Duplicates, and **Not Duplicates** there counts here. **Decline** counts only in this fix.
 
 **Keep Larger Copy** (1) in the From Chat Apps bar keeps the larger photo, applies the table's choices to it, and marks the small one for deletion in Protos. Approve does the same in Larger Copy Found and in Copy of Yours.
 
-With several photos selected, each photo merges with its own larger copy. The pair shown in the bar uses your choices in the table. The other pairs use the table's defaults. **Keep Larger Copy** skips matches that Protos is not sure about.
+With several photos selected, no pair is shown, and each photo merges with its own larger copy using the table's defaults. **Keep Larger Copy** skips matches that Protos is not sure about.
 
 ## Fit Clutter's suggestions to your library
 
-1. Right-click **Clutter** and choose **Fine-Tune**. The submenu has one item for each of Clutter's fixes that has a model.
+1. Right-click **Clutter** and choose **Fine-Tune**. The submenu has **Kinds**, **Larger Copy** and **Delete Suggestion**.
 2. Choose one.
-3. Answer a few questions about your photos. The suggestions then fit your library better.
+3. Answer a few questions about your photos. Then click **Update Suggestions** so that the suggestions fit your library better.
 
 Your answers train only your own copy of the model, on your Mac.

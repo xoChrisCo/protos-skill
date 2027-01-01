@@ -417,14 +417,19 @@ Every menu item of Protos is a command, named by the two parts of its id: `proto
 | `protos tool make-keeper` | Tool ▸ Make Keeper |  |  | yes |
 | `protos tool approve-group` | Tool ▸ Approve Group |  |  | yes |
 | `protos tool not-duplicates` | Tool ▸ Not Duplicates |  |  | yes |
+| `protos tool mark-keep` | Tool ▸ Keep |  |  |  |
+| `protos tool mark-delete` | Tool ▸ Delete |  |  |  |
+| `protos tool mark-not-duplicate` | Tool ▸ Not a Duplicate |  |  |  |
+| `protos tool auto-mark` | Tool ▸ Auto Mark |  |  |  |
+| `protos tool clear-marks` | Tool ▸ Clear Marks |  |  |  |
+| `protos tool delete-marked` | Tool ▸ Delete Marked |  |  | yes |
 | `protos tool keep-left` | Tool ▸ Keep Left |  |  | yes |
 | `protos tool keep-right` | Tool ▸ Keep Right |  |  | yes |
+| `protos tool overlay-copies` | Tool ▸ Overlay Copies |  |  |  |
 | `protos tool keep-suggested-copy` | Tool ▸ Keep Suggested Copy |  |  | yes |
 | `protos tool keep-both` | Tool ▸ Keep Both |  |  | yes |
 | `protos tool skip-group` | Tool ▸ Skip Group |  |  | yes |
-| `protos tool decline-keeper` | Tool ▸ Decline Suggested Keeper |  |  | yes |
-| `protos tool approve-all-keepers` | Tool ▸ Approve All Suggested Keepers… |  |  | yes |
-| `protos tool apply-rules` | Tool ▸ Apply Rules… |  |  | yes |
+| `protos tool apply-rules` | Tool ▸ Keeper Rules… |  |  | yes |
 | `protos tool match` | Tool ▸ Match |  |  | yes |
 | `protos tool copy-match-to-all` | Tool ▸ Copy to All |  |  | yes |
 | `protos tool no-match` | Tool ▸ None of These |  |  | yes |

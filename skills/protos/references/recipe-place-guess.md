@@ -15,7 +15,7 @@ Place Guess suggests a place for photos that have none. It uses photos taken aro
 Place Guess reads the embeddings from **Embed Photos**, so run **Embed Photos** in **AI Studio ▸ Recipes** first. See [Inputs and output](#inputs-and-output).
 
 1. Open **AI Studio ▸ Recipes** and select **Place Guess**.
-2. Choose **Run ▸ Run…**. The dialog asks for the photos, and has a **Model** control for this run only. It has no prompt or settings.
+2. Choose **Run ▸ Run…**. The dialog asks for the photos and shows the model; you choose its size in the **Model** row on the recipe's page. It has no prompt or settings.
 3. Click **Run**.
 
 The recipe runs on photos that have no location. **Ask ▸ Only New** skips photos Place Guess has already looked at. A run keeps the embedding size (So400m or Base) it started with. If neither So400m nor Base embeddings exist, the run says so and asks you to embed first.
@@ -29,30 +29,30 @@ Open **Data Quality ▸ No Location ▸ Suggested Places**. Suggested Places lis
 
 ### Update the suggestions from your answers
 
-After you approve and decline a batch, click **Update Suggestions** in the bar, or choose **Run ▸ Update Suggestions from N Answers**, where N is your count of new answers. Protos then works out again how sure each suggestion is, using the places you approved and declined. Nothing changes while you answer. Your answers stay on your Mac and never change [Protos's weights](glossary.md#protos-terms), the trained part that ships with Protos. While Update from Apple Photos runs, the menu item and the button are dimmed. See [Update suggestions after you answer](data-quality.md#update-suggestions-after-you-answer).
+After you approve and decline a batch, click **Update Suggestions** in the bar, or choose **Run ▸ Update Suggestions from N Answers**, where N is your count of new answers. Protos then looks again at photos related to your answers, such as those taken the same day or near a place you declined, and may suggest another place. Once you have given 20 answers in all, it also works out again how sure each suggestion is. Nothing changes while you answer. Your answers stay on your Mac and never change [Protos's weights](glossary.md#protos-terms), the trained part that ships with Protos. While Update from Apple Photos runs, the menu item and the button are dimmed. See [Update suggestions after you answer](data-quality.md#update-suggestions-after-you-answer).
 
 ## How Place Guess works
 
 ### How Place Guess decides
 
-The recipe's page has a **How It Answers** section with six stages, and counts from the last run. In short, Place Guess sets aside photos that have no place to find, collects candidate places, scores them, and suggests one only when it is very likely. The six stages are:
+The recipe's page has a **How It Answers** section with six stages, and counts from the last run. In short, Place Guess sets aside photos that have no place to find, collects candidate places, scores them, and keeps the best one with its confidence. The six stages are:
 
 1. **Photo**: photos without a place.
 2. **Embedding**: the embeddings Protos made for each photo, to tell what looks alike.
 3. **Place Check**: documents, screens and art have no place. Protos compares each embedding with words for them, and sets those photos aside as **No Place**.
 4. **Candidate Places**: the places of photos taken within 48 hours, of the photos that look most alike, and of photos in the same albums and imports.
-5. **Ranker**: Protos's weights score each candidate on 34 signals, such as how near in time, how alike, how many photos were taken there, and the album's and import's share. Protos made the weights by hiding known places and guessing them back.
-6. **Place**: suggested when very likely.
+5. **Ranker**: Protos's weights score each candidate on 39 signals, such as how near in time, how alike, how many photos were taken there, and the album's and import's share. Protos made the weights by hiding known places and guessing them back.
+6. **Place**: the best candidate is kept. Suggested Places lists guesses from 80 % at first.
 
-Scans of old prints are placed by how they look, unless the file name holds the print's date. Then the scan is placed with photos from that date.
+Scans of old prints have no rule of their own. A scan's date is used like any photo's, so a scan dated the day you scanned it gets places from photos taken around then. A date in the file name is one of the signals.
 
 ### Inputs and output
 
-Place Guess reads every photo without a place (the query **Photos Without a Place**), using the embeddings from **Embed Photos**: So400m, the size made for Search, or Base when your photos are embedded with Base only. Base is about as accurate, but it reaches 90 % for slightly fewer photos, so you get fewer suggestions. The **Model** row on the recipe's page lets you choose the size. Photos that are not embedded are skipped. See [Embed and Match](embeddings.md).
+Place Guess reads photos without a place (the query **Photos Without a Place**), leaving out videos, screenshots and photos you received or saved. It uses the embeddings from **Embed Photos**: So400m, the size made for Search, or Base when your photos are embedded with Base only. Base is about as accurate, but it reaches 90 % for slightly fewer photos, so you get fewer suggestions. The **Model** row on the recipe's page lets you choose the size. Photos that are not embedded are skipped. See [Embed and Match](embeddings.md).
 
 Place Guess also reads your photos that have a place: when they were taken, how they look, their camera, time zone, albums, import and the date in their file name.
 
-It writes one class for each photo and run, with how likely it is: Place Found, or No Place for a document, a screen or art. **Data Quality ▸ No Location ▸ Suggested Places** lists the guesses, each with its reason. A suggestion appears for about a quarter of the photos without a place. You can read the guesses in Data Studio. See [Database Schema](reference-schema.md).
+It writes one class for each photo and run, with how likely it is: Place Found, or No Place for a document, a screen or art. A photo with no candidate place gets none. **Data Quality ▸ No Location ▸ Suggested Places** lists the guesses, each with its reason. A suggestion appears for about a quarter of the photos without a place. You can read the guesses in Data Studio. See [Database Schema](reference-schema.md).
 
 ### How well Place Guess does
 

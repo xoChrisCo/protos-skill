@@ -12,18 +12,18 @@ Queries only read. They cannot change your Protos data or your Apple Photos libr
 
 ## Write and run a query
 
-A new query starts with a few comment lines: a note about the **Schema** list and an example query. To try the example, delete the two dashes in front of it.
+The first time, the editor holds an example query you can run as it is. A new query starts empty.
 
 1. Type SQL in the editor. To complete a name, press Esc. Completion knows the tables and columns, and a column also matches by its sidebar label, so "blurry" offers `blurriness`.
 2. Press ⌘↩ or choose **Query ▸ Run**. Protos runs the selected text, or the statement under the cursor when nothing is selected.
-3. Read the result in the grid. The subtitle shows the number of rows and how long the query took.
+3. Read the result in the grid. The status bar shows the number of rows and how long the query took.
 
 To cancel a query that runs too long, press ⌘. or choose **Query ▸ Stop**.
 
 When a query fails, Protos shows the database's error message. Other commands while you write:
 
 - To comment out the selected lines, choose **Query ▸ Toggle Comment** (⌘/).
-- To start another query, choose **File ▸ New ▸ New Query** (⌘N).
+- To start another query, choose **File ▸ New ▸ Query** (⌘N).
 
 The grid shows the first 2 000 rows of a result. A column named `thumbnail`, or `thumbnail(p.uuid)`, shows each photo's thumbnail.
 
@@ -57,13 +57,13 @@ To build a whole query by clicking instead of typing, choose **Query ▸ Build Q
 1. Choose **File ▸ Save Query** (⌘S) and give the query a name and a description.
 2. Find the query under **My Queries** in the sidebar. Click it to open it.
 
-To save a copy under a new name, choose **File ▸ Save as New Query…** (⇧⌘S). To manage a saved query, use **File ▸ Rename…**, **File ▸ Duplicate** and **Edit ▸ Delete…**. If you open another query while this one has unsaved changes, Protos asks you to save first.
+To save a copy under a new name, choose **File ▸ Save as New Query…** (⇧⌘S). To manage a saved query, use **File ▸ Rename Query…**, **File ▸ Duplicate Query** and **Edit ▸ Delete Query…**. If you open another query while this one has unsaved changes, Protos asks you to save first.
 
 ## Show a result in the Library or Analytics
 
 When a query lists photos, choose **Query ▸ Show in Library**. The Library opens with those photos as the set. Until a query that lists photos has run, the item is dimmed with the reason "Run a query that lists photos first".
 
-To open one photo from the grid, right-click a cell that holds the photo's uuid and choose **Open Photo** or **Show in Library**.
+To open one photo from the grid, right-click its selected thumbnail and choose **Open Photo** or **Show in Library**.
 
 To keep a query within reach, do one of these:
 
@@ -72,7 +72,7 @@ To keep a query within reach, do one of these:
 
 ## Browse the tables and columns
 
-The **Schema** list in the sidebar shows every table with its columns. To put a table or column name in the editor, drag it there or double-click it.
+The **Schema** list in the sidebar shows the tables with their columns. To put a table or column name in the editor, drag it there or double-click it.
 
 *Picture: Data Studio's schema browser on the photo table: each column with its type, what it holds and the range of its values.*
 
@@ -83,11 +83,11 @@ To see what a table holds, select it. The table shows in place of the results, a
 
 To see more than 100 rows, or to change the query behind them, click **Open as Query**. It is in the header, in the **Query** menu and in the table's context menu, and it opens a new query that holds the SQL for those rows and runs it.
 
-The tables named `ai_*` hold what Protos computes and what you add. The other tables are copied from Apple Photos at each update and are read only. The `photo` table has a column for each of Apple's scores. The scores that AI Albums and recipes compute are columns of `ai_measure`, one per run, so a query joins `ai_measure` on `photo_uuid`; the `photo.sensitive` form works only in a filter condition and the AI Helpers, not in a raw query. Some of Apple's columns hold numbers that stand for words; to show the words, see [Show words for Apple's code numbers](#show-words-for-apples-code-numbers). [The Database](database.md) explains the tables, and [Database Schema](reference-schema.md) lists every one.
+The tables named `ai_*` hold what Protos computes and what you add. The other tables are copied from Apple Photos at each update and are read only. The `photo` table has a column for each of Apple's scores. The scores that AI Albums and recipes compute are columns of `ai_measure`, one per AI Album and per run in the sidebar, so a query joins `ai_measure` on `photo_uuid`; the `photo.sensitive` form works only in a filter condition and the AI Helpers, not in a raw query. Some of Apple's columns hold numbers that stand for words; to show the words, see [Show words for Apple's code numbers](#show-words-for-apples-code-numbers). [The Database](database.md) explains the tables, and [Database Schema](reference-schema.md) lists most of them.
 
 ## Show words for Apple's code numbers
 
-Apple stores some facts as numbers that stand for words. In the `face` table, for example, `age_type` is 2 for a child. The `value_code` table holds the words for 17 such coded columns in the `face`, `person` and `photo` tables, such as `face.pose`, `face.eyes_state`, `person.type` and `photo.hdr_type`. Protos builds `value_code` each time it opens the library, so it is not stored in library.db.
+Apple stores some facts as numbers that stand for words. In the `face` table, for example, `age_type` is 2 for a child. The `value_code` table holds the words for 18 such coded columns in the `face`, `person` and `photo` tables, such as `face.pose`, `face.eyes_state`, `person.type` and `photo.hdr_type`. Protos builds `value_code` each time it opens the library, so it is not stored in library.db.
 
 `value_code` has five columns: `table_name`, `column_name`, `code`, `label` and `certainty`. To show the words next to the numbers:
 
@@ -144,7 +144,7 @@ The popover has these parts:
 |---|---|
 | **Type** | The declared type, the kinds of value actually stored with their counts, and whether the column is a primary key, refers to another table or has indexes. |
 | **Values** | The number of rows, how many are NULL and how many are distinct, each with its percent. |
-| **Numbers**, **Sizes**, **Dates** or **Text**, by what the column holds | For numbers and sizes: minimum, maximum, mean, median, standard deviation, quartiles, zeros and negatives. For dates: the earliest and latest date. For text: the shortest, longest and mean length. A column with more than 20 distinct values also shows a small area chart of how its values spread. |
+| **Numbers**, **Sizes**, **Dates** or **Text**, by what the column holds | For numbers and sizes: minimum, maximum, mean, median, standard deviation, quartiles, zeros and negatives. For dates: the earliest and latest date. For text: the shortest, longest and mean length. A column of numbers, sizes or dates with more than 20 distinct values also shows a small area chart of how its values spread. |
 | **Top values** | The five most common values, with their counts and shares. |
 
 The figures fill in one part at a time, with a small spinner where a part is still being read. Most figures are exact. For a column of more than 1 000 000 values, the median and quartiles come from a sample spread evenly through the table, and are marked ≈.
@@ -178,13 +178,13 @@ In Edit mode you can paste a block from a spreadsheet, cut and delete values, an
 4. In **Match Photos By**, choose a column. Protos matches a column of photo IDs or of file names to your photos, and shows how many rows match one photo, several photos or none.
 5. Click **Create Table**. The table appears in the **Schema** list.
 
-The new table has an `id`, then a `uuid` column with the matched photo, then your columns. Rows that match no photo are kept, with no `uuid`. **Create Table** is dimmed until a column matches at least one photo, and its reason says so.
+The new table has an `id`, then a `uuid` column with the matched photo, then your columns. Rows that match no photo are kept, with no `uuid`.
 
-To remove a table you made, select it in the **Schema** list and choose **Edit ▸ Delete Table…**. Undo brings the table back. Tables you import travel with **File ▸ Export Protos Data…** and **File ▸ Import Protos Data…**.
+To remove a table you made, select it in the **Schema** list and choose **Edit ▸ Delete Table…**. Undo brings the table back. Tables you import travel with **File ▸ Export ▸ Export Protos Data…** and **File ▸ Import ▸ Protos Data or Database…**.
 
 ## See your query history
 
-**Query ▸ Show History** lists every statement you ran, with its error and timing. The number of entries Protos keeps is set in [Settings ▸ Queries](settings.md#queries).
+**Query ▸ Show History** lists the newest statements you ran, each with its error and timing. The number of entries Protos keeps is set in [Settings ▸ Queries](settings.md#queries).
 
 ## Related pages
 

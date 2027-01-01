@@ -4,35 +4,35 @@
 
 Applies to Protos 1.0.
 
-A Curation tool shows your photos in a grid with a bar of slots along the bottom, and you sort each photo into a slot. Open a tool from the **Curation** section of the sidebar, or from **Go ▸ Curation**. To sort a photo, drag it onto a slot or press the slot's number key. The slot you choose is called your answer. An answered photo leaves the list.
+A Curation tool takes you through your photos so you can answer for each one. Most show a bar of slots along the bottom, and you sort each photo into a slot. Open a tool from the **Curation** section of the sidebar, or from **Go ▸ Curation**. To sort a photo, drag it onto a slot or press the slot's number key. The slot you choose is called your answer. Cull and Captions open with one photo at a time, and Rank in Pairs and Similar Shots have views of their own. An answered photo leaves the list.
 
 *Picture: The Cull tool: one photo large, with the answer bar under it for keeping or setting aside each photo.*
 
-A tool works on the photos in your current filters. To make the job smaller, narrow the Library first. See [Filters](filters.md).
+A tool works on the photos in your current filters. To make the job smaller, open the tool first and then filter, because clicking a tool in the sidebar clears the sidebar rows you had chosen. Similar Shots has filters of its own. See [Filters](filters.md).
 
 Protos keeps your answers. A tool does not change Apple Photos. To send a favorite, hidden photos, keywords or a deletion to Apple Photos, see [Write Changes to Apple Photos](write-back.md).
 
 ## Keys and commands in every tool
 
-These keys work the same in every Curation tool:
+Cull, Assign Ratings, Assign Tags and Assign Albums share these keys. The other Curation tools have keys of their own, given in their sections.
 
 | Key | What it does |
 |---|---|
-| 1 to 9 | Puts the selected photos in slot 1 to 9, counted from the left. Each slot shows its key in its name. |
+| 1 to 9 | Puts the selected photos in slot 1 to 9, counted from the left. Each slot shows its key in its corner. |
 | X | Answers Not Applicable. Use it for photos the tool should not judge, such as screenshots. |
 | S | Skips the photo and moves on. |
-| Space | Opens the photo full screen. |
-| Return | Takes the suggested answer. |
+| Space | Opens the photo in the window, in place of the grid. |
+| Return | Takes the suggested answer, in Cull and Assign Ratings. |
 
 Every answer is one undo step, and **Edit ▸ Undo** takes it back.
 
-Once you answer, your answers get rows of their own under the tool's row in the sidebar, for example **Captioned** and **Not Applicable** under Captions. To see the photos in a slot, double-click the slot, or choose **Tool ▸ Open Box** (the menu calls a slot a box).
+In Assign Ratings and Captions, your answers get rows of their own under the tool's row in the sidebar, for example **Captioned** and **Not Applicable** under Captions. To see the photos in a slot, click the slot while no photo is selected, or choose **Tool ▸ Open Box** (the menu calls a slot a box).
 
 **View ▸ as One Photo** shows one large photo with a strip of its neighbors.
 
 ### Skipped photos
 
-To keep skipped photos out of the list, click **Skipped: Hidden** in the bar, or choose **Image ▸ Skipped ▸ Hidden**. **Show Skipped Photos** and **Unskip All Photos** bring skipped photos back. Both are in the **Tool** menu while a tool is open.
+A photo you skip leaves the list. **Skipped: Hidden** in the bar, or **Image ▸ Skipped ▸ Hidden**, is the default and also sets aside the photos you pass over when you answer one further on. **Show Skipped Photos** and **Unskip All Photos** bring skipped photos back. Both are in the **Tool** menu while a tool is open.
 
 ### Progress
 
@@ -40,11 +40,11 @@ A ring in the bar shows your progress, for example "62 % done". To see the numb
 
 ### Suggestions
 
-A purple chip on a photo is a suggestion. **Show Suggestions** turns the chips on and off, and Return accepts a suggestion. Suggestions come from your own data:
+A purple chip on a photo is a suggestion. **Show Suggestions** turns the chips on and off, and in Cull and Assign Ratings, Return accepts a suggestion. Suggestions come from your own data:
 
 - Cull suggests from Overall Aesthetics, Apple's score for how good a photo looks.
 - Assign Ratings suggests from Overall Aesthetics plus your own favorites and ratings.
-- Captions suggests a caption that AI Studio wrote.
+- Captions suggests a caption that AI Studio wrote, and Tab takes it.
 
 ### Add photos to an album while you review
 
@@ -52,13 +52,13 @@ The answer bar of most review tools, Data Quality fixes included, has an **Add t
 
 1. Select the photos.
 2. Click **Add to Album**, or press A. A menu opens.
-3. Choose **Add to** followed by the name of the album you used last (⌃⌘A), **New Album with Selection…**, or any album in the list.
+3. Choose **Add to** followed by the name of the album made in Protos that you used last (⌃⌘A), **New Album with Selection…**, or any album in the list.
 
 You can also drag photos onto the slot and choose the album. Albums that already hold the photos are checked.
 
 **Add to Album** does not answer the photo: it stays selected and keeps its place. **Edit ▸ Undo Add to Album** takes the step back.
 
-When the album is from Apple Photos, the photos you add wait in **Changes to Write**. See [Change an album from Apple Photos](albums.md#change-an-album-from-apple-photos). If you choose an AI Album, the photo is answered Yes for that AI Album, as **Image ▸ Add to Album** does. The answer bars of the Albums, Duplicates and Match Imported Photos tools do not have the slot.
+When the album is from Apple Photos, the photos you add wait in **Changes to Write**. See [Change an album from Apple Photos](albums.md#change-an-album-from-apple-photos). If you choose an AI Album, the photo is answered Yes for that AI Album, as **Image ▸ Add to Album** does. The Similar Shots, Assign Albums, Duplicates and Match Imported Photos tools do not have the slot.
 
 ## Forgotten Gems
 
@@ -75,11 +75,11 @@ Answered photos leave the list at once and the selection moves on. When no photo
 
 ## Similar Shots
 
-Use **Similar Shots** to keep the best shots of a burst, or of several frames of the same moment, and mark the rest for deletion inside Protos. It is in the **Curation** section of the sidebar, right after **Forgotten Gems**.
+Use **Similar Shots** to keep the best shots of a burst, or of several frames of the same moment, and mark the rest for deletion inside Protos. It is in the **Curation** section of the sidebar.
 
 ### How shots are grouped
 
-Similar Shots groups shots taken moments apart that look alike. The **Similarity** slider sets how alike shots taken within a day must look. It starts at 97 %, and a lower value finds more groups.
+Similar Shots groups shots taken moments apart that look alike. The **Similarity** slider sets how alike shots taken within a day must look. It starts at 60 %, and a lower value finds more groups.
 
 A copy that **Duplicates** already found appears here only as its keeper, with a badge that reads "Has 1 more copy in Duplicates; review it there". Photos already marked for deletion are left out.
 
@@ -94,7 +94,7 @@ To keep every shot in a group and mark none, press N (**Keep All**). To come bac
 
 To see all groups or one at a time, switch between **Groups** and **One Group**. In **One Group**, hold M to see the kept shot, and let go to return.
 
-To keep one shot from the mouse, right-click it and choose **Keep Only This Shot**. In **One Group**, the filmstrip's right-click menu has the other commands too. To move between groups, choose **Go ▸ Previous Group** or **Go ▸ Next Group**.
+To keep one shot from the mouse, right-click it and choose **Keep Only This Shot**. In **One Group**, the filmstrip's right-click menu has **Open Photo** and **Keep Only This Shot**; the other commands are in **Image ▸ Similar Shots**. To move between groups, choose **Go ▸ Previous Group** or **Go ▸ Next Group**.
 
 ### What happens to the shots you do not keep
 
@@ -128,14 +128,14 @@ To see only unrated photos, turn on **Hide Rated Photos**. A rating waits in **C
 
 Suggested Rating is Protos's guess at the stars you would give. It is a number from 1.0 to 5.0, shown on the photo as a chip, for example "★ 3.7". A photo that Apple Photos has not analyzed gets no suggestion.
 
-The guess starts from where the photo's Overall Aesthetics score sits in your library. It then moves toward your own habits as you answer:
+The guess starts from where the photo's Overall Aesthetics score sits in your library. It then moves toward your own habits as you answer and click **Update Suggestions**:
 
-- What you like: with at least 20 favorites and high ratings, Protos learns on your Mac what you like to photograph, and blends that with Overall Aesthetics. It does this only if the blend predicts your favorites better than Overall Aesthetics alone.
+- What you like: with at least 20 favorites and high ratings, Protos learns on your Mac what you like to photograph, and blends that with Overall Aesthetics. It does this only if what it learned predicts your favorites better than Overall Aesthetics does.
 - How you rate: after 20 ratings across at least 3 different stars, the suggestions follow the way you hand out stars.
 - Rank in Pairs: a photo with at least 3 comparisons in a ranking about looks moves up or down by as much as one star.
 - Favorites: a favorite is never suggested below 4.0.
 
-Protos does not learn from stars you accepted from a suggestion. What it learns stays with this library, and Protos updates it after every 25 new answers.
+Protos does not learn from stars you accepted from a suggestion. What it learns stays with this library. **Update Suggestions** in the bar learns again once there are 25 new answers.
 
 **Rank By** lists **Suggested Rating** first, and photos with no suggestion sort last. While **Show Suggestions** is on, the **Suggested Rating** filter in the Filter Bar shows only the photos in the range you set, in steps of 0.1. Photos with no suggestion drop out when you narrow the range.
 
@@ -150,9 +150,9 @@ Use **Rank in Pairs** to build your own ranking of photos by choosing the better
 | 3 | **Both Equal** |
 | S | **Skip Pair** |
 
-A ring in the bar shows your progress, for example "62 % settled". To see the number of photos, hold the pointer over it. A photo is settled after about ten comparisons, and you can stop at any time. Under the pair, Protos says how often Apple's aesthetic score agrees with you.
+A ring in the bar shows your progress, for example "62 % settled". To see the number of photos, hold the pointer over it. A photo is settled after about ten comparisons, and you can stop at any time. Above the photos, in a ranking about how photos look, Protos says how often Apple's aesthetic score agrees with you, once you have made 20 comparisons.
 
-Your ranking works as a score. It appears under "Your Rankings" in **Rank By** in the Sort By menu, so the grid can sort by it, and Info shows its place, for example "Your Ranking #38 of 1 528".
+Your ranking works as a score. It appears under "Your Rankings" in **Rank By** in the Sort By menu, so the grid can sort by it, and Info shows its place in a row named after the ranking, for example **Best Photo** "#38 of 1 528", with its rating and number of comparisons.
 
 ### Make a ranking
 
@@ -167,13 +167,13 @@ Your ranking works as a score. It appears under "Your Rankings" in **Rank By** i
 
 3. Click **Create**.
 
-The same pop-up has **Edit Ranking…**, **Reset Ranking…** and **Delete Ranking…** for an existing ranking. **Edit Ranking…** opens the same sheet, ending with **Save**.
+The bar's **⋯** menu has **Edit Ranking…**, **Reset Ranking…** and **Delete Ranking…** for an existing ranking. **Edit Ranking…** opens the same sheet, ending with **Save**.
 
 ## Assign Tags
 
-Use **Assign Tags** to tag photos with words you choose. Its slots are tags you type, and a set of slots is a Tag Group. To switch between groups, use the **Tag Group** pop-up. **New Tag Group…** and **Edit Tag Group…** are in the **Go ▸ Curation** submenu.
+Use **Assign Tags** to tag photos with words you choose. Its slots are tags you type, and a set of slots is a Tag Group. To switch between groups, use the **Tag Group** pop-up. **New Tag Group…** and **Edit Tag Group…** are in the **Tool** menu and the bar's **⋯** menu.
 
-As you type a tag, Protos suggests tags already used and keywords already in your photos. A photo leaves the list once it has the tag, while **Hide Tagged Photos** is on. Every group also has a Not Applicable slot for photos that no tag fits.
+As you type a tag, Protos suggests tags already used and words from your keyword list. A photo leaves the list once it has the tag, while **Hide Tagged Photos** is on. Every group also has a Not Applicable slot for photos that no tag fits.
 
 You can filter and export by tags. Tags stay in Protos unless you have them written as keywords; see [Assign Tags as keywords](write-back-reference.md#assign-tags-as-keywords).
 

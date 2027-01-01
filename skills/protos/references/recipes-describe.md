@@ -30,7 +30,7 @@ You can also change a photo's activities in Info. Your choice replaces the model
 
 ## <a id="kids-art-and-keepsakes"></a>Kids' Art
 
-Kids' Art finds your children's drawings, paintings, crafts and school work, and writes out any writing on them. For each photo it says whether a child made it, and gives a kind, a caption and the child's writing as text. Only photos whose Embed Photos vectors look like children's art go to the model, and a photo a child did not make is Not Applicable, so the album shows only children's art.
+Kids' Art finds your children's drawings, paintings, crafts and school work, and writes out any writing on them. For each photo it says whether a child made it, and gives a kind, a caption and the child's writing as text. The model reads only photos whose Embed Photos vectors look like children's art, and photos Embed Photos has not read yet. A photo a child did not make is Not Applicable, so the album shows only children's art.
 
 It reads photos Apple labeled as art, a drawing or handwriting (the query **Drawings and Handwriting**).
 
@@ -50,13 +50,13 @@ Pets describes the pets in your photos: species, breed, color, what they are doi
 
 ## Read Text
 
-Read Text writes out all the text in a photo and keeps its structure: headings, lists and tables. Use it to copy a menu, a sign or a document. Apple Photos reads the text in only some photos (the query **Photos with Text**), and Read Text covers the rest. It also saves the same text without formatting marks.
+Read Text writes out all the text in a photo and keeps its structure: headings, lists and tables. Use it to copy a menu, a sign or a document. It reads photos Apple Photos found text in (the query **Photos with Text**). It also saves the same text without formatting marks.
 
 Titles become `#` headings, bullets and numbered lists stay lists, and tables become tables.
 
 ## Style
 
-Style describes the outfit of the main person in a photo: the outfit in a sentence, the style, garments, colors, patterns, materials, footwear, accessories, hair, brands, how dressed up the person is (0 to 9), the season, the era and what stands out. It asks nothing about the person's body or skin, or how good they look. Outfits does the same for each named person. See [Face Recipes and Rotation Check](recipes-embedding.md#outfits).
+Style describes the outfit of the main person in a photo: the outfit in a sentence, the style, garments, colors, patterns, materials, footwear, accessories, hair, brands, how dressed up the person is (0 to 9), the season, the era and what stands out. It asks nothing about the person's body or skin, or how good they look. Outfits reads the clothes of each named person. See [Face Recipes and Rotation Check](recipes-embedding.md#outfits).
 
 ### <a id="style-list"></a>Style list
 
@@ -66,21 +66,21 @@ It reads photos Apple found people in (the query **Photos with People**). It tak
 
 ### <a id="stereotype"></a>Stereotype
 
-Style also names the look the outfit reads as, a person's usual look rather than an occasion, from a fixed list of 67, such as Finance Bro (a button-down under a quilted vest with a logo patch), Gorpcore Hiker, Hippie, 1990s Grunge or Professor / Academic. It's a playful guess, shown only when Protos is confident: a small classifier reads the photo's embedding from Embed Photos, and a look shows only when it's clearly ahead of the next one, so most photos get **None**. In testing, 9 of 10 looks it showed were right. National dress, a uniform or black tie is in the style instead (Traditional / National, Uniform / Workwear, Formal / Black Tie). Because the list is fixed, Style's AI Album opens grouped by look, the most photos first; **Group By** also offers the style list. You can answer Stereotype in Review, one look a photo; your answers are kept.
+Style also names the look the outfit reads as, a person's usual look rather than an occasion, from a fixed list of 67, such as Finance Bro (a button-down under a quilted vest with a logo patch), Gorpcore Hiker, Hippie, 1990s Grunge or Professor / Academic. It's a playful guess, shown only when Protos is confident: a small classifier reads the photo's embedding from Embed Photos, and a look shows only when it's clearly ahead of the next one, so most photos get **None**. In testing, 9 of 10 looks it showed were right. National dress, a uniform or black tie is in the style instead (Traditional / National, Uniform / Workwear, Formal / Black Tie). The looks have an AI Album of their own, **Stereotype**, and Style's album opens grouped by style. You can answer Stereotype in Review, one look a photo; your answers are kept.
 
-The classifier learned from clothes, accessories and setting alone, and children always get None. It never infers ethnicity, religion, body, age, gender or disability. A name describes a look, not the person: anyone in a quilted vest over a button-down can read as Finance Bro.
+The photos the classifier learned from were labeled by clothes, accessories and setting alone, and children always get None. It never infers ethnicity, religion, body, age, gender or disability. A name describes a look, not the person: anyone in a quilted vest over a button-down can read as Finance Bro.
 
 ## Suggest Tags
 
-Suggest Tags proposes tags for the photos you select, and you approve or decline each one.
+Suggest Tags proposes tags for the photos you select, and you approve or decline them photo by photo.
 
 1. Select photos.
 2. Choose **Image ▸ Suggest Tags…**, or click the ⋯ button in the Library toolbar and choose it there. The Command Palette (⌘K) finds it too.
 3. In the run sheet, choose a model. The selected photos are the default scope.
 4. Start the run.
-5. Review the answers. To approve a tag, press Y. To decline it, press N.
+5. Review the answers. To approve a photo's tags, press Y. To decline them, press N.
 
-Protos keeps approved suggestions, and you can search and export them. They are not written to Apple Photos, which has no place for them.
+Protos keeps approved suggestions, and you can search and export them. Approving them does not write them to Apple Photos.
 
 ### Limit tag suggestions to your keywords
 
@@ -109,12 +109,12 @@ It reads screenshots that Screenshot Kind called a Ticket or Pass, so run Screen
 
 ## <a id="in-sql"></a>Where the answers are stored
 
-The answers can be read in [Data Studio](data-studio.md). Each recipe stores one `ai_label` row for each field, photo and run. `kind` is the field's key and `text` is its answer. A recipe about faces stores its rows in `ai_face_label`. `version_id` names the run in `ai_version`.
+The answers can be read in [Data Studio](data-studio.md). Each recipe stores `ai_label` rows for each photo and run: one for each field, or one for each item of a list such as `garments`, and none for an empty field. `kind` is the field's key and `text` is its answer. A recipe about faces stores its rows in `ai_face_label`. `version_id` names the run in `ai_version`.
 
-- **Kids' Art:** `made_by_child` (true or false), `kind` (drawing, painting, craft or school work), `transcription` (null when there is no writing) and `caption`.
-- **Style:** `outfit`, `style`, `garments`, `pieces`, `colors`, `palette`, `patterns`, `materials`, `footwear`, `accessories`, `extras`, `hair`, `brands`, `formality` (0 to 9), `season`, `era`, `impression`, `standout` and `stereotype`; `style` and `stereotype` are fixed lists.
+- **Kids' Art:** `made_by_child` (true or false), `kind` (drawing, painting, craft or school work), `transcription` (no row when there is no writing) and `caption`.
+- **Style:** `outfit`, `style`, `garments`, `pieces`, `colours`, `palette`, `patterns`, `materials`, `footwear`, `accessories`, `extras`, `hair`, `brands`, `formality` (0 to 9), `season`, `era`, `impression`, `standout` and `stereotype`; `style` and `stereotype` are fixed lists.
 - **Read Text:** the field is `markdown`. The plain text is saved beside it, with `kind` `ocr`. Apple's own text recognition (the query **Apple's Text**) is the answer key an eval compares against.
-- **Pets:** `species`, `breed`, `color`, `activity` and `count`.
+- **Pets:** `species`, `breed`, `colour`, `activity` and `count`.
 - **Tickets & Passes:** `kind`, `name`, `event_date` (YYYY-MM-DD), `from` and `to`.
 - **Suggested Title:** `title`.
 - **Activities:** `ai_label` with `kind` `activity`, the tags in order. Your own tags go to `ai_activity_user`.

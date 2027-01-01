@@ -20,20 +20,22 @@ Each library window has its own queue. The Background Tasks window shows the que
 
 ## Read the task list
 
-The list on the left has four parts:
+The list on the left has these parts:
 
 | Part | What it holds |
 |---|---|
 | Now Running | One row that always shows the task running now. When that task ends and another starts, the row and its detail show the new task. |
 | Running | The tasks running now. |
-| Queue | Tasks that are waiting, in the order they will start. While the queue is paused, this part is named **Paused**. |
+| Queue | Tasks that are waiting, in the order they will start. While the queue is paused, its first row says so. |
+| Paused | Tasks you paused one by one. Shown while there is one. |
+| Idle Tasks | What **Run When Idle** works on. A task that is running is under Running. |
 | Finished | Tasks that finished, were stopped or failed, newest first. They stay listed after you quit. |
 
 Each row shows the task's name and a line such as "312 of 1 204 faces · 2.1 faces/s · 9 min left". To see a task's detail, click its row: progress, speed, the time left, facts about the task and its log.
 
-A failed task shows its error. To start it again, click **Try Again** in its row. A failed recipe run offers **Retry** in its detail instead. A finished recipe run offers **Show Report**. Other tasks offer a next step, such as **Show in Library** or **Show in Settings**.
+A failed task shows its error. To start it again, select it and click **Try Again** at the bottom of its detail. The button is dimmed for a task that failed before you last quit Protos. A failed recipe run offers **Retry** in its detail instead. A finished recipe run offers **Show Report**. Other tasks offer a next step, such as **Show in Library** or **Show in Settings**.
 
-When a task finishes or fails while Protos is not in front, macOS shows one notification.
+When a task you started finishes or fails while Protos is not in front, macOS shows one notification, if you allow notifications.
 
 ## Pause, resume, stop and reorder tasks
 
@@ -46,7 +48,7 @@ Do one of these:
 
 A task you pause keeps its place in the order, and the next task starts. **Run ▸ Resume Paused Tasks** resumes all paused tasks.
 
-**Stop** ends that task only. Protos asks first when the task has already done some work, and always when you stop two or more tasks. What the task finished stays in its run, and you can resume a stopped task from Finished.
+**Stop** ends that task only. Protos asks first when a run of a recipe that asks a model has already done some work, when you stop a running update, **Compact Database** or a move of the models, and always when you stop two or more tasks. What a recipe run finished stays in its run, and you can resume a run of a recipe that asks a model from Finished. To carry on any other recipe, run it again with **Only New** (**Only Unchecked** for Rotation Check).
 
 ### Change the order
 
@@ -54,16 +56,16 @@ To move a task, drag its row, or choose **Move to Top** (⌥⇧⌘↑), **Move U
 
 ### Pause or stop the whole queue
 
-The toolbar has **Pause Queue** or **Resume Queue**, **Stop All** and **Clear Finished**. **Pause Queue** holds every task except exports. A run you start yourself still runs. The menu bar has **Run ▸ Pause Queue** and **Run ▸ Stop All Tasks…**. To clear one finished row, choose **Remove from List**.
+The toolbar has **Pause Queue** or **Resume Queue**, **Stop All** and **Clear Finished**. **Pause Queue** holds tasks except exports, **Run When Idle** turns and an update from Apple Photos that you asked for. A running task that cannot pause keeps running. A run you start yourself still runs. The menu bar has **Run ▸ Pause Queue** and **Run ▸ Stop All Tasks…**. To clear one finished row, choose **Remove from List**.
 
 ## How the queue decides what runs
 
-A run you start yourself goes to the top and starts at once. That includes **Run** in the Run dialog, **Retry** on a failed recipe run, **Run All Steps**, **Update from Apple Photos** and **File ▸ Prepare Library**. If as many tasks are running as **Run at once** allows, the running task lowest in the list gives way and goes back to waiting in the Queue. It is not paused: it starts again automatically at its place in the list when a task ends, and a recipe run carries on from the photos it already did. Only a task that can pause gives way. While Pause Queue is on, your run still starts, and a notice says the rest waits until you resume the queue. Tasks that the app starts on its own join the bottom of the Queue.
+A run you start yourself goes to the top and starts at once. That includes **Run** in the Run dialog, **Retry** on a failed recipe run and **Run All Steps**. If as many tasks are running as **Run at once** allows, the running task lowest in the list gives way and goes back to waiting in the Queue. It is not paused: it starts again automatically at its place in the list when a task ends, and a recipe run carries on from the photos it already did. Only a task that can pause gives way. While Pause Queue is on, your run still starts, and a notice says the rest waits until you resume the queue. Tasks that the app starts on its own join the bottom of the Queue.
 
-Other tasks run one after another from the top of the Queue. Two kinds of task differ:
+Other tasks start from the top of the Queue. Tasks of different kinds can run at the same time; tasks of the same kind follow each other, except that recipe runs go up to **Run at once**. Two kinds of task differ:
 
-- **Update from Apple Photos** waits until nothing else runs, and nothing behind it starts until it ends. You cannot pause it.
-- An export starts as soon as you ask for it, alongside recipe runs, even while they are paused. It waits only while Update from Apple Photos, an import or Compact Database is running, and its notice names that task.
+- **Update from Apple Photos** goes to the top of the Queue when you ask for it, but waits until nothing else runs, and nothing behind it starts until it ends. You cannot pause it.
+- An export starts as soon as you ask for it, alongside recipe runs, even while they are paused. It waits only while Update from Apple Photos, an import, Compact Database or a benchmark is running, and its notice names that task.
 
 How many tasks run at once, how often a failed answer is tried again and whether the Mac stays awake are set in [Settings ▸ Background Tasks](settings.md#background-tasks).
 
@@ -73,7 +75,7 @@ A recipe run keeps its place when a model is checked again or the app is updated
 
 When the model itself was updated, Protos goes on by itself with a new run on the model you have now. The answers so far stay with the first run, and the new run asks about the remaining photos. A notice gives the reason, for example "Continued as Run 4: the model was updated".
 
-A run on a model server stops when the server's model changed. It shows as failed, with the error "The model changed; start a new run". Its detail offers **Start New Run…** in place of **Retry**, because retrying would fail the same way. To start a new run:
+A run on a model server stops when the server's model changed. It shows as failed, with an error that reads "<model> changed in <server>. Start a new run to use the model as it is now.", with both names filled in. Its detail offers **Start New Run…** in place of **Retry**, because retrying would fail the same way. To start a new run:
 
 1. Select the failed run in the Finished list.
 2. Click **Start New Run…**. The old run ends and keeps the answers it already made, and the Run dialog opens for the same recipe or model.
@@ -90,7 +92,7 @@ The task indicator sits at the leading end of the toolbar, before the sidebar bu
 | A clock | Tasks wait their turn. Click it to open Background Tasks. |
 | An orange mark | A failure you have not seen yet. Click it to open Background Tasks. |
 
-While tasks run, click the ring to open a popover. Each task has a line with its name and percentage, a bar and a stop button. The stop button stops that task at once, without asking, and you can resume the task from Finished.
+While tasks run, click the ring to open a popover. Each task has a line with its name and percentage, a bar and a stop button. The stop button stops that task at once, without asking, and you can resume a run of a recipe that asks a model from Finished. Other tasks have to be started again.
 
 ## Read the status bar
 
@@ -108,7 +110,7 @@ The status bar at the bottom of the window names the running task, or a count su
 
 Data Quality results go out of date when your photos or library change. To refresh one, see [Refresh results that are out of date](data-quality.md#refresh-results-that-are-out-of-date).
 
-The status bar shows how many results are out of date, for example "12 out of date". Click it for a list grouped by Data Quality and Faces, each with its "As of" caption. To open a result, click its row. **Prepare Library** at the bottom of the list brings them all up to date.
+The status bar shows how many results are out of date, for example "12 results out of date". Click it for a list grouped by Data Quality and Faces, each with its "As of" caption. To open a result, click its row. **Prepare Library** at the bottom of the list brings them all up to date.
 
 ## Related pages
 

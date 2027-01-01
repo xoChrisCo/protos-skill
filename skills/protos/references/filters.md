@@ -4,11 +4,11 @@
 
 Applies to Protos 1.0.
 
-A filter keeps the photos that match a condition. Filters stack, and each one narrows the result further. The filters in use show in the Filter Bar, under the toolbar of the **Library** and **Analytics** tabs. The Library, Analytics and exports all use the same filters.
+A filter keeps the photos that match a condition. Filters stack, and each one narrows the result further. The filters in use show in the Filter Bar, under the toolbar of the **Library** and **Analytics** tabs. The Library, Analytics and exports use the same filters, except that Analytics leaves out a sidebar row, saved query or tool you clicked.
 
 ## Use the Filter Bar
 
-To show or hide the Filter Bar, choose **View ▸ Show Filter Bar** (⌥⌘P). With no filter applied, the bar shows only **+ Filter** and the Write Filters from a Description button (a wand). A filter shown in color is narrowing the result.
+To show or hide the Filter Bar, choose **View ▸ Show Filter Bar** (⌥⌘P). On All Photos with no filter applied, the bar shows only **+ Filter** and the Write Filters from a Description button (a wand). Every filter in the bar narrows the result, and the color of its symbol shows where it comes from.
 
 The bar has these parts:
 
@@ -68,7 +68,7 @@ The Filter Builder also has a Sort row. See [Sort by several levels](sorting.md#
 
 **Write Filters from a Description** turns a sentence into filters: you describe the photos you want, and a language model writes the filters.
 
-*Picture: The popover for writing filters from a description: a field to describe the photos you want, whether to replace or add to the filters, Examples, and a menu with Copy Instructions for AI and Paste Answer.*
+*Picture: The popover for writing filters from a description: a field to describe the photos you want, whether to replace or add to the filters, Examples, and a menu with Copy Context for AI and Paste Answer from AI.*
 
 1. Choose **Filter ▸ Write Filters from a Description…** (⇧⌘L), or click the wand button at the end of the Filter Bar. The Filter Builder has the same button.
 2. Type what you want, for example "favorites that are not screenshots".
@@ -82,7 +82,7 @@ Protos checks that the filters work before it applies them. If they do not, Prot
 
 **Write Filters** is dimmed when no model is available or you have typed nothing. The model and the Retry setting are under AI Helpers in **Settings ▸ Models**. To use a chatbot of your own instead, choose **⋯ ▸ Copy Context for AI**, which copies a prompt, and then **Paste Answer from AI**, which reads the chatbot's reply back as filters.
 
-Replace Filters does not remove locked filters. To replace them, turn off **Filter ▸ Lock Filters** first.
+While filters are locked, the Filter Bar's wand writes nothing, so turn off **Filter ▸ Lock Filters** first. In the Filter Builder, **Replace Filters** does replace locked filters when you click **Apply**.
 
 ## Filter by Apple's Search Terms
 
@@ -103,7 +103,7 @@ If your Photos library has a Shared Library, choose **Filter ▸ Both Libraries*
 
 An AI Album's score reads as `photo.` followed by the album's name in the sidebar, or by its recipe's name. In the SQL pane and in the Global Filter, `photo.sensitive` is the score of Sensitive Photos.
 
-- A recipe with steps, such as Sensitive Photos (steps 0 to 8), compares in steps. `photo.sensitive >= 7` keeps what the album shows at steps 7 and 8, because it uses the album's own edges.
+- A recipe with steps, such as Sensitive Photos (steps 0 to 8), compares in steps. `photo.sensitive_step >= 7` keeps what the album shows at steps 7 and 8, because it uses the album's own edges.
 - A plain score compares on 0 to 100: `photo.funny >= 80`.
 - Every score reads in SQL as the app shows it, 0 to 100: a range that reads 80–100 on Overall Aesthetics is `photo.aesthetics >= 80` in SQL. Don't multiply a score by 100.
 
@@ -111,22 +111,22 @@ An AI Album's score reads as `photo.` followed by the album's name in the sideba
 
 The **Global Filter** leaves photos out of the whole app: the grid, albums, counts, maps, Analytics, exports and Data Studio. Use it for a rule such as "only photos after 1994". An album, person or place whose photos are all left out says so, and **Show Global Filter in Settings** opens the filter.
 
-*Picture: The Global Filter in Settings, General: the condition that hides photos from the whole app, and how many photos it leaves out.*
+*Picture: The Global Filter in Settings, General: the condition that hides photos from the whole app, and how many photos it keeps.*
 
 In the free version the Global Filter is locked to a sample of 1 000 photos. **Settings ▸ General** reads "In the free version the Global Filter is locked to 1 000 photos; unlock Protos to use it." To use it, unlock Protos from **Settings ▸ General ▸ Purchase** or with **Unlock All Photos…** in the strip at the top of each tab. See [Buying Protos](license.md).
 
 1. Open **Settings ▸ General** and find **Global Filter**.
-2. Type a SQL condition after the grayed "SELECT * FROM photo WHERE", for example `year > 1994`, or `photo.sensitive < 7` for a score. To include every photo, leave the field empty.
-3. Click **Apply**. The readout says "N of M photos".
+2. Type a SQL condition after the grayed "SELECT * FROM photo WHERE", for example `year > 1994`, or `photo.sensitive_step < 7` for a score. To include every photo, leave the field empty.
+3. Click **Apply**. The readout says "Included: N of M photos".
 
 To have Protos write the condition, click the wand beside the **Condition** field (⇧⌘L), describe the photos to keep, click **Write SQL**, then click **Apply**. **Copy From** copies the filters in the Filter Bar, or a saved query, into the field. Later changes to those filters or that query do not change the Global Filter.
 
 Some conditions behave differently:
 
-- A condition on a score does not hide photos that have no value for that score.
-- Protos refuses a condition that has a semicolon or a comment. The last good condition stays in force, and a red line gives SQLite's error message.
+- A condition on an AI recipe's score does not hide photos that have no value for it. A condition on an Apple score, such as `photo.aesthetics`, does.
+- Protos refuses a condition that has a semicolon or a comment. The last good condition stays in force, and a red line says why.
 - If a condition matches no photo, Protos asks "Leave out every photo?" before it applies it, because the Library, Analytics and Data Studio would be empty. To apply the condition anyway, click **Apply Anyway**.
 
-While a Global Filter is on, a filter mark sits on All Photos in the sidebar and at the end of the Filter Bar. Its tooltip says how many photos are left out. To open the setting, click the mark.
+While a Global Filter is on, a filter mark sits on All Photos in the sidebar and on the first item of the Filter Bar, when the bar has one. Its tooltip says how many photos are left out. To open the setting, click the mark.
 
 **Context for an AI assistant**: [brief-filter.md](brief-filter.md)

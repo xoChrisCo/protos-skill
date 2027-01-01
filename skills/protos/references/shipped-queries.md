@@ -17,7 +17,7 @@ To open Data Studio, choose **Go ▸ Data Studio** (⌘4); for writing your own 
 
 ## Find a shipped query by what it finds
 
-The **Examples** group, and the queries the recipes read, by what they find:
+The **Examples** group, and the recipes' queries, by what they find:
 
 | Query | What it finds |
 |---|---|
@@ -32,8 +32,12 @@ The **Examples** group, and the queries the recipes read, by what they find:
 | **Photos with People**, **Photos with Named People**, **Animal Photos** | Photos where Apple Photos found a person, a named person or an animal. |
 | **Drawings and Handwriting** | Photos that look like a drawing or handwriting. |
 | **Photos Without a Place** | Photos with no location. The place recipes start from these. |
-| **Ticket and Pass Screenshots**, **Past Tickets and Passes** | The photos the Tickets & Passes recipe reads. |
-| **Known Age**, **Named People's Faces**, **Body in Frame**, **People Aged 3 and Over**, **Apple's Text** | The faces and text that the age, outfit and text recipes read. |
+| **Ticket and Pass Screenshots** | The screenshots the Tickets & Passes recipe reads. |
+| **Past Tickets and Passes** | The Tickets & Passes recipe's answers whose event date has passed. |
+| **File vs Photos**, **File vs Photos, Counts** | Where a photo's original file and Apple Photos disagree, listed or counted. |
+| **Named People's Faces**, **Body in Frame** | The faces that the age and outfit recipes read. |
+| **People Aged 3 and Over** | The faces the Odd Moments recipe reads. |
+| **Known Age**, **Apple's Text** | Answers to compare the age and text recipes with. |
 
 ### What Needs Fixing looks for
 
@@ -53,7 +57,7 @@ To make a copy that is yours to change, choose **File ▸ Duplicate Query**. The
 
 ## Change a shipped query
 
-To change a shipped query, edit it and save with ⌘S. A pencil marks an edited query, and your version is kept when Protos updates. An edit of a Library Sidebar row or an Analytics card changes that row or card.
+To change a shipped query, edit it and save with ⌘S. A reset arrow marks an edited query, and your version is kept when Protos updates. An edit of a Library Sidebar row or an Analytics card changes that row or card.
 
 An edited query has a strip above the editor with **Compare…**. **Compare…** opens a sheet that shows your edit beside the original, or beside the new default after an update changed it. Lines only in the default are green, and lines only in your edit are red. To close the sheet, click **Done**.
 
@@ -63,7 +67,7 @@ When an update to Protos changes the default of a query you edited, your edit st
 
 ## <a id="templates-and-placeholders"></a>Try a sidebar template with your own value
 
-The Library Sidebar group ends each section with a template, such as **Each Rating**, **Each Camera** or **Each Place**. A template is the one statement that many sidebar rows share. Each row puts its own value in place of a word that starts with a colon, such as `:position` or `:country`.
+The Library Sidebar group also holds templates, such as **Each Rating**, **Each Camera** or **Each Place**. A template is the one statement that many sidebar rows share. Each row puts its own value in place of a word that starts with a colon, such as `:position` or `:country`.
 
 You cannot edit a template, but you can try it:
 

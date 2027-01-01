@@ -8,19 +8,19 @@ This glossary defines Protos's terms and the quality scores Apple Photos compute
 
 ## Protos terms
 
-- **AI Album**: What a recipe finds when you run it. Each recipe has one AI Album. A recipe not run yet shows Not Run Yet and a Run button.
+- **AI Album**: What a recipe finds when you run it. Most recipes have one AI Album. A recipe not run yet shows Not Run Yet and a Run button.
 - **AI Helper**: The purple wand beside a field that writes a SQL query, a set of filters or a Global Filter condition for you from a description.
-- **Best Guess**: The suggestion a problem shows first when two or more of its fixes have an answer for a photo. It combines those fixes' answers, weighted by how reliable each fix is.
+- **Best Guess**: The suggestion a problem shows first when two or more of its fixes have answers. It combines those fixes' answers, weighted by how reliable each fix is.
 - **Confidence**: How sure a fix is about a suggestion, shown from 1 to 99 %, with 100 % only for an answer you gave yourself.
-- **Database**: The file, ending in `.protos`, that holds one Photos library's imported metadata, your settings and your saved queries. It is a package that holds library.db, the SQLite file that Data Studio reads.
+- **Database**: The file, ending in `.protos`, that holds one Photos library's imported metadata, most of your settings and your saved queries. It is a package that holds library.db, the SQLite file that Data Studio reads.
 - **Embedding**: A list of numbers that Protos works out for a photo, a face or a phrase. Similar things get similar numbers, so Protos can search and match by meaning.
-- **Enrichment**: A fixed step whose results other parts of the app read, such as fingerprints or video media info. You run an enrichment the way you run a recipe, but it has no question or settings to change.
+- **Enrichment**: A fixed step whose results other parts of the app read, such as fingerprints or video media info. You run an enrichment the way you run a recipe, but it asks no question.
 - **Filter Bar**: The strip under the toolbar in the Library and Analytics that shows the filters now narrowing the photos and lets you add, edit and clear them.
 - **Fix**: One way of finding the answer to a problem, such as Photos Before and After for No Location, shown indented under the problem.
 - **Global Filter**: A condition in Settings ▸ General that leaves the photos that do not match it out of the whole app.
 - **Imported metadata**: Protos's own copy of what Apple Photos knows about your pictures, without the pictures. It is imported when you first open a library and refreshed by File ▸ Update from Apple Photos.
 - **Library**: The tab of the main window, opened with ⌘1, where you browse, search and filter photos; it is not your Apple Photos library. Protos changes nothing in Apple Photos until you write changes; see [Write Changes](write-back.md).
-- **Measure**: The name scripts and SQL use for one of Apple's quality scores (an Apple Photos Quality in the sidebar), such as Overall Aesthetics or Subject Sharpness.
+- **Measure**: The name scripts and SQL use for one of Apple's quality scores (an Apple Photos Quality in the sidebar), such as `aesthetics` (Overall Aesthetics) or `sharpness` (Subject Sharpness).
 - **Not Applicable**: The answer for a photo that a question or a tool should not judge, such as a screenshot. In AI Albums it groups last.
 - **Problem**: A kind of gap or mistake that Data Quality looks for, such as No Location or Rotated, shown as a row in the Data Quality group.
 - **Protos's weights**: The trained part of a model that ships with Protos. Your answers train your own copy on your Mac and never change it. See [Fine-Tune](fine-tune.md).
@@ -28,8 +28,8 @@ This glossary defines Protos's terms and the quality scores Apple Photos compute
 - **Row**: A line in the Library sidebar that lists the photos matching one condition, such as a score range, a camera or a Data Quality problem.
 - **Run**: One pass of a recipe over a set of photos, with one model and one set of settings. AI Studio ▸ Runs lists them. See [Runs and Comparisons](runs.md).
 - **Step**: One of the named points on a Score recipe's scale, such as 0 Everyday snapshot or 9 A milestone. A score can be shown as steps, as 0 to 100 or as a percent.
-- **Suggested Keeper**: The fix under Duplicates that scores each copy in a group and suggests the one to keep.
-- **Tool**: A review screen in the Library where you answer photos by dropping them in the slots at the bottom, such as Cull or a Data Quality fix.
+- **Suggested Keeper**: The copy that Protos suggests you keep in a group of duplicates. It has a crown.
+- **Tool**: A review screen in the Library where you answer photos, often by dropping them in the slots at the bottom, such as Cull or a Data Quality fix.
 - **Trained AI Album**: An AI Album that learns from an album of yours whose photos share a look, and finds more photos like them. See [Trained AI Albums](ai-albums.md#trained-ai-albums).
 - **WAL**: Write-ahead log, the mode in which SQLite writes changes to a log file (library.db-wal) beside library.db before merging them into it. It lets the Library read while AI Studio writes. See [The two extra files beside library.db](database.md#the-two-extra-files-beside-librarydb).
 

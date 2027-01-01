@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-The score rows of the Library sidebar measure each photo: **Apple Photos Qualities** holds the scores Apple Photos computes, and **Colors** holds the measures Protos computes from the pixels. Both are sections of the sidebar in the **Library** tab. You narrow any of these rows to a range of values, and the grid shows only the photos inside it. For the rest of the sidebar, see [The Sidebar](sidebar.md).
+The score rows of the Library sidebar measure each photo: **Apple Photos Qualities** holds the scores Apple Photos computes, and **Colors** holds the measures Protos computes from the pixels. Both are sections of the sidebar in the **Library** tab. You narrow most of these rows to a range of values, and the grid shows only the photos inside it. For the rest of the sidebar, see [The Sidebar](sidebar.md).
 
 ## Use a score row
 
@@ -20,11 +20,11 @@ A score row, such as Overall Aesthetics or ISO, filters by a range of values. Wh
 
 To set a range, drag across the histogram, drag the handles, or click a bar to take its range. To go back to the full range, double-click, or click **Reset Range** (the arrow button).
 
-On a yes-or-no score, such as Closed Eyes, the **⋯** menu by the histogram offers **Flagged**, **Not Flagged** and **Full Range**. On Hue, the menu lists color bands, from Reds to Pinks.
+On a yes-or-no score from an AI run, the **⋯** menu by the histogram offers **Flagged**, **Not Flagged** and **Full Range**. On Hue, the menu lists color bands, from Reds to Pinks.
 
 To hide the histogram, click the selected row again. The range stays applied while the histogram is hidden, and a "Show Histogram" row under the score row brings it back.
 
-A plain click on a score row also sorts the grid by that score, lowest first, and scrolls to the end, so you land on the highest scores. To choose another order, use **View ▸ Sort By**. See [Sort the grid](sorting.md#sort-the-grid).
+A plain click on a score row also sorts the grid by that score, highest first, and starts at the top. To choose another order, use **View ▸ Sort By**. See [Sort the grid](sorting.md#sort-the-grid).
 
 ### Open the full histogram
 
@@ -53,7 +53,7 @@ The section also holds **Blurry**, **Badly Exposed**, **Closed Eyes** and **Timi
 
 Apple does not document what most of the scores mean, and the names are Apple's. To learn what a score means, look at its histogram, which shows how your library spreads over the score, and sort by the score to see its highest and lowest photos. Info shows the same scores for one photo, and where that photo stands in the library.
 
-When you point at the section header, a ⋯ button appears. Its **Sort By** orders the rows by Default Order, Name or Photo Count, and **Reset All Ranges** puts every range back to its full span.
+When you point at the section header, a ⋯ button appears. Its **Sort By** orders the rows by Name or Photo Count, and **Reset All Ranges** puts every range back to its full span.
 
 ## <a id="colors"></a>Colors
 

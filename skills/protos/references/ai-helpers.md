@@ -1,14 +1,14 @@
 # AI Helpers
 
-> Describe what you want in plain words, and a language model on your Mac writes the SQL or the filters; you apply, run or save the result yourself.
+> Describe what you want in plain words, and a language model on your Mac writes the SQL or the filters for you.
 
 Applies to Protos 1.0.
 
-An AI Helper writes something for you from a description. It is the purple wand beside the field it writes, in Data Studio's SQL editor, the Filter Builder and the Global Filter setting. Use it when you know what you want to find but not how to write the SQL or set the filters. It can write a SQL query, a set of filters or a Global Filter condition. A language model on your Mac does the writing.
+An AI Helper writes something for you from a description. It is the purple wand beside the field it writes, in Data Studio's SQL editor, the Filter Builder and the Global Filter setting, and at the end of the Filter Bar in the Library and Analytics. Use it when you know what you want to find but not how to write the SQL or set the filters. It can write a SQL query, a set of filters or a Global Filter condition. A language model on your Mac does the writing.
 
 *Picture: Data Studio's SQL editor with the purple wand beside it clicked: the popover asks for a description, here “Pepper at the beach, sharpest first”, and has a Write SQL button.*
 
-The helper only fills the field. It never applies a filter or runs a query by itself.
+In Data Studio, the Filter Builder and the Global Filter setting, the helper only fills the field. In the Filter Bar, it applies the filters at once, and Undo puts the old ones back.
 
 ## Where to find an AI Helper
 
@@ -16,6 +16,7 @@ The helper only fills the field. It never applies a filter or runs a query by it
 |---|---|---|---|
 | Data Studio's SQL editor | Write SQL from a question | Write SQL | Click **Run** to run the query. |
 | Filter Builder | Write Filters from a Description | Write Filters | Click **Apply**. |
+| Filter Bar | Write Filters | Write Filters | The filters apply at once. |
 | **Settings ▸ General ▸ Global Filter**, beside the Condition field | Write the Condition | Write SQL | Click **Apply**. |
 
 Two menu items open the wand without the mouse: **Filter ▸ Write Filters from a Description…** and **Query ▸ Write SQL from a Description…**. Both use ⇧⌘L.
@@ -26,7 +27,7 @@ Two menu items open the wand without the mouse: **Filter ▸ Write Filters from 
 2. In the popover, describe what you want in the **Question** field. For example "my dog at the beach in 2023, sharpest first" for a query, or "only photos taken after 2000" for a Global Filter.
 3. Check the **Model** pop-up. It starts as **Best Available**.
 4. Press Return, or click the write button.
-5. Watch the status line. It shows the phases while the model works, then a line such as "Written by Qwen3.8 27B in 41 s, after 1 retry". The retry part shows only when there was one.
+5. Watch the status line. It shows the phases while the model works, and the popover closes when the write is done. It stays open with a line such as "Written by Qwen3.8 27B in 41 s, after 1 retry" when there was a retry, another model took over or no photos match.
 
 To start a new line in the **Question** box, press Shift-Return.
 
@@ -36,11 +37,11 @@ If a model cannot answer, the write button is dimmed and says why. With no downl
 
 ## Keep the condition you have
 
-If you put SQL in your description, in backticks or a fenced block, the helper keeps it as your current condition and adds what you ask for with AND. It also keeps the condition already in the field, or SQL you pasted as plain text, and combines it with the answer by AND, unless your words replace it. For example, "`year > 1994` and funnier than 80" keeps `year > 1994` and adds a test on `photo.funny`.
+In the Global Filter's helper, if you put SQL in your description, in backticks or a fenced block, the helper keeps it as your current condition and adds what you ask for with AND. It also keeps the condition already in the field, or SQL you pasted as plain text, and combines it with the answer by AND, unless your words replace it. For example, "`year > 1994` and funnier than 80" keeps `year > 1994` and adds a test on `photo.funny`. In Data Studio, a write replaces the text of an unsaved query.
 
 ## When a recipe has not scored your library
 
-If your description names an AI score, and that recipe has not run on this library, the helper does not retry. It says "Sensitive Photos hasn't scored this library yet. Run it in AI Studio, then ask again." (with the recipe's own name). Run the recipe in AI Studio, then ask again.
+If your description names an AI score, and that recipe has not run on this library, the filter and Global Filter helpers do not retry. They say "Sensitive Photos hasn't scored this library yet. Run it in AI Studio, then ask again." (with the recipe's own name). Run the recipe in AI Studio, then ask again.
 
 ## What happens when an answer fails
 
@@ -64,8 +65,8 @@ Each helper's own **Model** pop-up changes the same choice, so a model you pick 
 The wand's **⋯** menu has two ways to use another tool:
 
 - **Copy Context for AI** copies a prompt with everything a chatbot such as ChatGPT needs to write the same thing. It sends nothing anywhere; the text stays on your clipboard until you paste it.
-- **Paste Answer from AI** takes the chatbot's reply from the clipboard, checks it and puts it in the field. Nothing applies by itself.
+- **Paste Answer from AI** takes the chatbot's reply from the clipboard, checks it and puts it in the field. In the Filter Bar, the pasted filters apply at once.
 
 If you use Claude, the Protos skill gives it the whole help, the database schema and the command-line reference. Claude can then answer how-to questions with the app's own labels and write SQL for Data Studio and conditions for the Filter Builder. The skill is free and works only with Claude; ChatGPT and other chatbots keep using **Copy Context for AI**. Get it at [protos.photos/ai](https://protos.photos/ai.md#skill).
 
-The same menu has **Undo**, with the button's word, such as **Undo Write SQL**, which puts back what the field held before the helper wrote. It is dimmed when there is nothing to undo. **AI Helper Settings…** in that menu opens **Settings ▸ Models**.
+The same menu has **Undo**, with the button's word, such as **Undo Write SQL**, which puts back what the field held before the helper wrote, in the filter and Global Filter wands. In Data Studio, use **Edit ▸ Undo** (⌘Z). **AI Helper Settings…** in that menu opens **Settings ▸ Models**.

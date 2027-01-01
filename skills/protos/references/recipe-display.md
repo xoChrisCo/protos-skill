@@ -8,7 +8,7 @@ A Score [recipe](recipes.md) rates each photo, for example how memorable it is. 
 
 ## Find a run's scores
 
-When a recipe run finishes, its photos appear as an AI Album in the **AI Albums** section of the Library sidebar, unless you removed the run from the sidebar. Each score has a row with a histogram; to filter photos by score, drag across the histogram to set a range.
+When a recipe run finishes, its photos appear in the recipe's AI Album, in the **AI Albums** section of the Library sidebar. A later run on only some photos leaves the album as it is, and a run on one photo makes none. Each score has a row with a histogram; to filter photos by score, drag across the histogram to set a range.
 
 A recipe has one AI Album, and the **AI Album** column in **AI Studio ▸ Runs** shows which run it uses. To use another run, click the check in that run's row, or right-click the run and choose **Use in AI Album**. See [AI Albums](ai-albums.md).
 
@@ -19,11 +19,11 @@ A recipe has one AI Album, and the **AI Album** column in **AI Studio ▸ Runs**
 
 The submenu offers these units:
 
-- **Score (0 to 100)**
+- **Score (0 to 100)**, listed while the recipe shows its scores that way
 - **Percent (0 % to 100 %)**
 - **Steps (0 to 9)**, where 9 is the recipe's top step
 - **Years (0 to N)**, for a recipe that scores in years, where N is its top
-- **Custom Unit…**, where you type a word such as "points"
+- **Custom Unit…**, listed once the recipe uses a unit of your own. To set one, such as "points", use **Edit View…**.
 
 A recipe offers only the units that make sense for it. When it offers just one, the menu has no **Show Scores As** item.
 
@@ -40,7 +40,7 @@ To open the view, choose **Edit View…** from the same menu, or right-click a r
 
 ### Split photos in two at one score
 
-Turn on **Cut-Off** and set a value, say 0.7. The histogram draws a line there. Menus then offer the high end's name with "(0.7 or More)" and the low end's with "(Under 0.7)", and **Group By** offers **Above and Below Cut-Off**. A cut-off changes only how the scores are shown.
+Turn on **Cut-Off** and set a value in the unit shown, say 70. The histogram draws a line there. Menus then offer the high end's name with "(70 or More)" and the low end's with "(Under 70)", and **Group By** offers **Above and Below Cut-Off**. A cut-off changes only how the scores are shown.
 
 ### Name score ranges
 

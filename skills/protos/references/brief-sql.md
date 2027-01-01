@@ -377,6 +377,25 @@ Who added each Shared Library photo: one row per photo per contributor; a photo 
 - contributor_id INTEGER: Who added it (contributor.id).
 - photo_uuid TEXT: The photo (photo.uuid).
 
+## photo_duplicate (view)
+Each photo Duplicates lists, one row each, with its group: how alike the copies look, how much of their metadata is the same, and what the whole group shares. Hidden and deleted copies are in no score or count. A temporary view, worked out as it is read; each pair’s bits and cosine are in ai_duplicate_pair.
+- group_id: The group’s number, ai_duplicate_group’s at the near tier; at 100 % each picture has its own. Made anew with the groups, so never save it.
+- photo_uuid TEXT: The photo this row is about (photo.uuid).
+- copies: How many copies the group shows, this one included.
+- image_likeness: How alike it and its nearest copy look, 0 to 100. 100 means that every pixel is the same, 99 equal fingerprints; 90 and up the same picture saved again, 70 and up the same picture edited, below that the same scene.
+- group_image_likeness: image_likeness of the two least alike copies of the group; 69 also stands for 69 or less.
+- metadata_likeness: Of the 15 facts named here that it or its nearest copy has, the share that are exactly the same, 0 to 100, rounded down, so 100 means every one; NULL when neither has any. The facts: date, camera, lens, ISO, aperture, shutter speed, focal length, place, altitude, title, caption, keywords, rating, favorite and albums.
+- group_metadata_likeness: metadata_likeness of the two copies of the group that share the least.
+- metadata_missing: How many of those 15 facts only one of it and its nearest copy has.
+- metadata_conflicts: How many of those 15 facts both have, but not the same.
+- same_date: 1 when every copy was taken at the same second, 0 when they differ or some have no date, NULL when none has.
+- same_camera: The same for the camera model.
+- same_place: The same for the place, to about 11 m.
+- same_size: The same for the width and height in pixels.
+- same_format: The same for the file format.
+- same_live: 1 when all of the copies are Live Photos or none is, 0 when they are mixed.
+- status: Where Duplicates has the group: remaining, skipped or done.
+
 ## photo_fts (table)
 A full-text index over each photo’s search words (from term), Apple’s caption and spoken words. Search it with MATCH fts_cjk('…'), which finds Chinese and Japanese words inside longer ones.
 - terms: Apple’s search words for the photo, then its caption and spoken words.
@@ -393,6 +412,20 @@ Who is in each photo: one row per photo per person, every visible human face cou
 - person_uuid: The person (person.uuid, or one you made in Name Faces); NULL for a face in no one.
 - name: The person’s name as shown; NULL when unnamed.
 - is_me: 1 for the person who is you, else 0. Set in Settings ▸ People ▸ Me, else the one Apple Photos marks.
+
+## photo_pixels (view)
+Whether each photo’s original has been read for the pixel comparison of Duplicates, and its digests while they hold. A temporary view.
+- photo_uuid TEXT: The photo this row is about (photo.uuid).
+- state: ok while the digests hold, unchecked when none was made yet or the photo changed since, else why it can’t be compared.
+- medium: still, live or video. A Live Photo is compared with its video, and a video by its file alone.
+- bytes: The original’s size, in bytes.
+- reason TEXT: With ok and no pixel digest, why.
+- decoder TEXT: The macOS build that decoded the picture.
+- file: SHA-256 of the whole file.
+- pixels: SHA-256 of the picture; NULL when only the whole file can be compared.
+- video: SHA-256 of a Live Photo’s whole video file.
+- picture: Equal for two photos that are the same picture, pixel for pixel, and the same video, byte for byte; NULL while that isn’t known.
+- number: The same as a number, from which a group’s own is made where only equal pictures are asked for.
 
 ## photo_score (view)
 Each AI Studio sidebar run’s score by the name the Filter Builder gives it, 0 to 100, with its step, years or unit beside it: a column or a few per run, so its columns differ from library to library. A temporary view.
@@ -676,8 +709,8 @@ Photos you marked Not Duplicates: the photos of one mark are not copies of each 
 Columns: set_id, photo_uuid, tier, at
 
 ## ai_dedup_merge (table)
-What Approve in the Duplicates Tool carried to the photo you kept from another copy: one row per field taken, and a kept row for each copy marked in its place.
-Columns: keeper_uuid, field, from_uuid, at
+What Approve in the Duplicates Tool carried to the photo you kept from another copy: one row per field taken, a shared row for one already in the same album of Photos, and a kept row for each copy marked in its place.
+Columns: keeper_uuid, field, from_uuid, at, mark_id, mark_tool
 
 ## ai_dq_bar (table)
 Per Data Quality problem, the confidence above which Best Guess was right 9 times in 10.
@@ -979,6 +1012,10 @@ Columns: id, run_id, photo_uuid, album_id, kind, key, before, after, via, result
 Each time Write Changes ran: when, and how many changes it wrote, skipped or failed.
 Columns: id, state, staged, done, failed, skipped, started_at, finished_at
 
+## ai_pixel_digest (table)
+What Compare Duplicate Pixels found in each copy’s original: a digest of the file and one of its pixels, or why there is none.
+Columns: photo_uuid, reader_version, decoder, status, reason, file_name, file_bytes, file_number, file_modified_ns, file_changed_ns, file_sha256, pixel_sha256, video_bytes, video_number, video_modified_ns, video_changed_ns, video_sha256, at
+
 ## ai_place (table)
 My Places: the places you named, each with its pin; their spots are in ai_place_spot.
 Columns: id, name, symbol, latitude, longitude, detail, updated_at, origin, address, looked_up_at
@@ -1017,7 +1054,7 @@ Columns: id, mode, name, text, created_at, updated_at
 
 ## ai_rating (table)
 Your own ratings: 1 to 5 stars, or marked for deletion.
-Columns: photo_uuid, rating, updated_at
+Columns: photo_uuid, rating, updated_at, mark_id
 
 ## ai_rating_guess (table)
 Assign Ratings’ suggested rating for each analyzed photo: from where its Overall Aesthetics, blended with what your favorites and ratings teach, falls among the library’s.

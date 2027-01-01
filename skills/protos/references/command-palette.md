@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-The Command Palette runs any command by name. It lists the same commands as the menus, with the same names, and dims the same ones. It also finds albums, people, places and saved queries.
+The Command Palette runs any command by name. It lists the same commands as the menus, and dims the same ones. It also finds albums, people, places and saved queries.
 
 *Picture: The Command Palette open over the Library, with sort typed in its field and the commands that match listed under it.*
 
@@ -14,13 +14,13 @@ The Command Palette runs any command by name. It lists the same commands as the 
 2. Type a few letters of the command, such as "zoom" or "sort".
 3. Press ↑ or ↓ to choose a row, then press Return. Protos runs the command.
 
-The palette opens in the main window, in Background Tasks and in the Console. To close it, press Esc or ⌘K again. With an empty field, the palette lists the last commands you ran under **Recent**.
+The palette opens in the main window, in Background Tasks and in the Console. To close it, press Esc. With an empty field, the palette lists the last commands you ran under **Recent**.
 
 Each row shows the command's menu and its shortcut. A command you cannot use now is dimmed, and its row gives the reason in place of the menu name, for example "Select a photo first". Pressing Return on a dimmed row does nothing.
 
 ## Choose a value for a command
 
-A command that takes a value, such as Sort, Add to Album or Dashboard, has a chevron. To see its values, press Return or →, then choose one. To step back, press Esc. After you type two letters, the values also appear in the main list, as "Sort › Newest First".
+A command that takes a value, such as Sort, Add to Album or Analytics Page, has a chevron. To see its values, press Return or →, then choose one. To step back, press Esc. After you type two letters, the values also appear in the main list, as "Sort › Newest First".
 
 ## Search with a prefix
 

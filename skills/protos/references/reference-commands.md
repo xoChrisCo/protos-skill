@@ -27,7 +27,7 @@ These are the commands in the File menu of the Protos menu bar.
 | Command | What it does | Shortcut | Action id |
 |---|---|---|---|
 | New Album… | Makes a new album; with photos selected, it makes the album from them. | ⌘N | `file.new-album` |
-| New Smart Album… | Opens the sheet where you save the current filters, sort and search as a Smart Album. | ⌥⌘N | `file.new-smart-album` |
+| New Smart Album… | Opens the sheet where you choose the filters of a new Smart Album. | ⌥⌘N | `file.new-smart-album` |
 | Edit Smart Album… | Opens the open Smart Album's filters so you can change what it holds. | – | `file.edit-smart-album` |
 | New AI Album… | Opens the sheet where you make a trained AI Album from one of your albums. | ⌥⌘N | `file.new-ai-album` |
 | New Folder | Makes a new folder for albums in the sidebar, with its name ready to type. | ⇧⌘N | `file.new-folder` |
@@ -63,18 +63,18 @@ These are the commands in the File menu of the Protos menu bar.
 | Import Location History… | Imports your Google location history, to suggest places for photos that have none. | – | `file.import-location-history` |
 | Import Table… | Imports a .csv, .tsv or .txt table into the database, for use in Data Studio. | – | `file.import-table` |
 | Import from Clipboard… | Makes a table in the database from table data on the clipboard. | – | `file.new-table-from-clipboard` |
-| Show in All Photos | Shows the selected or open photo among all your photos, with the filters cleared. | – | `file.show-in-all-photos` |
+| Show in All Photos | Shows the selected or open photo among all your photos, with the filters cleared except locked ones. | – | `file.show-in-all-photos` |
 | Show All Photos in Burst | Opens a page of every frame in the selected photo's burst, including the frames Apple Photos did not pick. | – | `file.show-burst` |
 | Show in Apple Photos | Shows the selected photo in Apple Photos. | – | `file.show-in-apple-photos` |
 | Show in Album | Lists the albums that hold the selected photo, and opens the one you choose with the photo shown. | – | `file.show-in-album` |
 | Share | Shares the selected photos through a service you choose, such as Mail or Messages. | – | `file.share` |
-| Export Page Data… | Exports the data behind the Analytics page's cards to a file. | – | `file.export-page` |
+| Export Page Data… | Exports the data behind the Analytics page's cards to a JSON file or a folder of CSV files. | – | `file.export-page` |
 | Export Page Cards… | Exports the Analytics page's cards and their queries, not their numbers, to a file. | – | `file.export-page-cards` |
 | Export All Analytics Cards… | Exports every Analytics page's cards and their queries to one file. | – | `file.export-all-cards` |
 | Create Report… | Opens the sheet where you make a PDF report of Analytics pages. | – | `file.create-report` |
 | Export Photos… | Opens the sheet where you choose folders and file names, then exports the selected photos, or those in view, as files. | ⇧⌘E | `file.export-photos` |
-| Export Unmodified Originals… | Exports the selected photos' unmodified originals, without edits made in Apple Photos. | ⌥⇧⌘E | `file.export-originals` |
-| Update Export… | Opens the sheet that brings a folder you exported with its record up to date. | – | `file.update-export` |
+| Export Unmodified Originals… | Exports the unmodified originals of the selected photos, or those in view, without edits made in Apple Photos. | ⌥⇧⌘E | `file.export-originals` |
+| Update Export… | Opens the sheet that brings a folder you exported with its record up to date; not in the App Store version. | – | `file.update-export` |
 | Export Protos Data… | Opens the sheet where you choose which of your Protos data to save to a file. | – | `file.export-data` |
 | Export… | Exports data about the selected or shown photos as JSON, CSV or text. | – | `file.export` |
 | Phone | Marks the camera of the open Camera page as a phone; Protos keeps the correction, not Apple Photos. | – | `view.set-camera-kind-phone` |
@@ -112,10 +112,10 @@ These are the commands in the Edit menu of the Protos menu bar.
 | Copy Photo ID | Copies the Photo ID of the selected photos, or of the open photo, one a line: the id Apple Photos gives each photo, which the command-line tool's ids prints and ascii takes. | – | `edit.copy-photo-id` |
 | Copy Metadata as JSON | Copies the metadata of the selected photos as JSON. | – | `edit.copy-metadata` |
 | Copy Metadata with Options… | Opens the sheet where you choose which data to copy about the selected photos, and in what format. | – | `edit.copy-metadata-options` |
-| Copy with Headers | Copies the selected result rows, or every row shown, with the column names first. | – | `edit.copy-with-headers` |
-| CSV | Copies the selected result rows, or every row shown, as CSV. | – | `edit.copy-as-csv` |
-| JSON | Copies the selected result rows, or every row shown, as JSON. | – | `edit.copy-as-json` |
-| SQL | Copies the selected result rows, or every row shown, as SQL. | – | `edit.copy-as-sql` |
+| Copy with Headers | Copies the selected result cells, or every row shown, with the column names first. | – | `edit.copy-with-headers` |
+| CSV | Copies the selected result cells, or every row shown, as CSV. | – | `edit.copy-as-csv` |
+| JSON | Copies the selected result cells, or every row shown, as JSON. | – | `edit.copy-as-json` |
+| SQL | Copies the selected result cells, or every row shown, as SQL. | – | `edit.copy-as-sql` |
 | Set to Empty Text | Sets the selected text cells to empty text, while you edit a table in Data Studio. | – | `edit.set-empty-text` |
 | Fill Down | Copies the top selected cell's value into the cells below it, while you edit a table. | ⌘D | `edit.fill-down` |
 | Fill Right | Copies the leftmost selected cell's value into the cells to its right, while you edit a table. | ⌘R | `edit.fill-right` |
@@ -126,7 +126,7 @@ These are the commands in the Edit menu of the Protos menu bar.
 | Find Next | Finds the next match in Data Studio's editor. | ⌘G | `edit.find-next` |
 | Find Previous | Finds the previous match in Data Studio's editor. | ⇧⌘G | `edit.find-previous` |
 | Use Selection for Find | Uses the selected text as the text to find in Data Studio's editor. | ⌘E | `edit.use-selection-for-find` |
-| Clear Search History… | Clears every search kept on this Mac, after asking. | – | `edit.clear-search-history` |
+| Clear Search History… | Clears every search kept on this Mac and the temporary albums made by Advanced Search, after asking. | – | `edit.clear-search-history` |
 | Clear Console | Empties the Console window; the lines stay in the saved log. | – | `edit.clear-console` |
 | Copy Text | Copies the text Apple Photos read in the open photo. | – | `image.copy-text` |
 | Delete Table… | Deletes the selected table you imported; Undo brings it back. | – | `query.delete-table` |
@@ -158,7 +158,7 @@ These are the commands in the View menu of the Protos menu bar.
 | Compare Photos | Shows the selected photos side by side to compare them. | – | `view.compare-photos` |
 | Swap Photos | Swaps the places of the photos you are comparing. | – | `view.swap-photos` |
 | Show Photo Below | Hides the top photo of an overlay comparison to show the one below, or shows it again. | – | `view.compare-top-photo` |
-| Compare | Opens the two compared runs side by side in the Library, so you can answer them. | – | `view.compare-mode` |
+| Compare | Shows the compared photos as a grid, a row, a column or an overlay. | – | `view.compare-mode` |
 | Compare Details | Shows a table with one column per selected photo and one row per value from Info. | – | `view.compare-details` |
 | Remove from Comparison | In Compare Details, takes the photo you choose out of the table; at least two photos stay. | – | `view.remove-from-comparison` |
 | Show Measure Histograms | Shows or hides the histogram of every Apple measure in Info at once. | – | `view.measure-histograms` |
@@ -175,7 +175,7 @@ These are the commands in the View menu of the Protos menu bar.
 | Manage Saved Sorts… | Opens the sheet where you rename, reorder or delete your saved sorts. | – | `view.manage-saved-sorts` |
 | Reset Sort | Puts the view back in the sort set in Settings. | – | `view.reset-sort` |
 | Show Full Histogram | Shows the selected score's histogram at full size. | – | `view.full-histogram` |
-| Refresh Suggestions | Works out a place fix's suggestions again from the library as it is now. | – | `view.refresh` |
+| Refresh Suggestions | Works out the open fix's suggestions again; on Analytics, refreshes every card. | – | `view.refresh` |
 | Pin or Unpin Row | Pins the selected sidebar row at the top of the sidebar, or unpins it. | – | `view.pin-quality` |
 | Move Row Up | Moves the selected Library sidebar row one place up among the rows of its section. | – | `view.move-row-up` |
 | Move Row Down | Moves the selected Library sidebar row one place down among the rows of its section. | – | `view.move-row-down` |
@@ -197,7 +197,7 @@ These are the commands in the View menu of the Protos menu bar.
 | Saved Sorts | Applies one of your saved sorts. | – | `view.saved-sort` |
 | Delete Saved Sort | Deletes the saved sort you choose from the list. | – | `view.delete-saved-sort` |
 | Rank By | Chooses what Best and Worst sort by: a measure, a ranking, or face quality or size. | – | `view.rank-by` |
-| Group By | Groups the photos under headings by a field, such as year, camera or an AI Album's answer. | – | `view.group-by` |
+| Group By | Groups the photos under headings, such as an AI Album's answer or similar faces, in a review, a Data Quality row or an AI Studio row. | – | `view.group-by` |
 | Columns | Shows or hides a column of AI Studio's Recipes table; Recipe always shows. | – | `view.recipe-columns` |
 | Exclude Colors… | Opens the list of colors to leave out of the cards on the Color page, in the Filter Bar. | – | `view.exclude-colors` |
 | Hide Sidebar | Hides or shows the sidebar. | ⌃⌘S | `view.sidebar` |
@@ -221,8 +221,8 @@ These are the commands in the Image menu of the Protos menu bar.
 | Remove from Set | Removes the selected photos from the open album. | ⌫ | `image.remove-from-set` |
 | Make Album Cover | Makes the selected photo the open album's cover. | ⇧⌘K | `image.make-album-cover` |
 | Suggest Tags… | Opens the run sheet to have a model suggest tags for the selected photos. | – | `image.suggest-tags` |
-| Approve All… | Approves every photo left in the review, after asking. | – | `image.approve-all` |
-| Decline All… | Declines every photo left in the review, after asking. | – | `image.decline-all` |
+| Approve All… | Approves every photo left in the review, or only those shown when you set a confidence filter or close a group, after asking. | – | `image.approve-all` |
+| Decline All… | Declines every photo left in the review, or only those shown when you set a confidence filter or close a group, after asking. | – | `image.decline-all` |
 | Hide Photo | Hides the selected photos, or shows them again; the change waits in Changes to Write. | ⌘L | `image.hide` |
 | Keep | Keeps the selected photos on Clutter, or in a Clutter or Received Photos fix; they leave the problem. | – | `image.keep` |
 | Mark for Deletion | Marks the selected photos for deletion in Protos, or unmarks them; Apple Photos keeps them. | ⌘⌫ | `image.mark-for-deletion` |
@@ -259,7 +259,7 @@ These are the commands in the Filter menu of the Protos menu bar.
 
 | Command | What it does | Shortcut | Action id |
 |---|---|---|---|
-| Filter by Person… | Opens the Filter Builder with a People line, to show the photos of the person you choose. | ⌃⌘P | `view.choose-person` |
+| Filter by Person… | Opens the Filter Builder with a People line, to show the photos of the person you choose. On an Analytics subject page, changes its subject. | ⌃⌘P | `view.choose-person` |
 | Remove Subject | Removes the Analytics page's chosen person, camera, lens, place, period, label or search. | – | `view.remove-subject` |
 | Compare With… | Adds a subject to compare side by side on the Analytics page, up to four. | – | `view.compare-with-person` |
 | Compare With Same Period Last Year | Compares the Analytics page's period with the same period a year earlier. | – | `view.compare-same-period` |
@@ -303,19 +303,19 @@ These are the commands in the Go menu of the Protos menu bar.
 | Go Back To | Lists the pages behind you in this window's history; choosing one jumps back to it. | – | `view.go-back-to` |
 | Go Forward To | Lists the pages ahead of you in this window's history; choosing one jumps forward to it. | – | `view.go-forward-to` |
 | Library | Switches to the Library tab, where you browse, search and filter photos. | ⌘1 | `view.tab.library` |
-| Analytics | Switches to the Analytics tab, with charts and counts for the photos the Library shows. | ⌘2 | `view.tab.analytics` |
+| Analytics | Switches to the Analytics tab, with charts and counts for the photos your filters show. | ⌘2 | `view.tab.analytics` |
 | AI Studio | Switches to AI Studio, where you run recipes and manage models. | ⌘3 | `view.tab.ai-studio` |
 | Data Studio | Switches to Data Studio, where you run SQL queries on the library's database. | ⌘4 | `view.tab.data-studio` |
 | Previous Person | Shows the previous person, camera, lens or place on its Analytics page. | ⌥⌘← | `view.previous-person` |
 | Next Person | Shows the next person, camera, lens or place on its Analytics page. | ⌥⌘→ | `view.next-person` |
-| Show in Analytics | Opens Analytics with the open album as its filter, so every card counts only its photos. | – | `view.show-album-in-analytics` |
+| Show in Analytics | Opens Analytics with the open album as its filter, so most cards count only its photos. | – | `view.show-album-in-analytics` |
 | Analytics Page | Chooses the Analytics page to show, such as Overview, Time or Places. | – | `view.dashboard` |
 | Data Quality | Opens one of the Data Quality Tools, or closes it when it is already open. | – | `view.mode` |
-| Curation | Opens one of the Curation Tools, such as Cull or Forgotten Gems, or closes it when it is open. | – | `view.curation` |
-| Previous Group | Moves to the previous group of similar shots. | – | `tool.previous-group` |
-| Next Group | Moves to the next group of similar shots. | – | `tool.next-group` |
-| Previous Photo | Shows the previous photo in the viewer or the Tool. | ← | `image.previous-photo` |
-| Next Photo | Shows the next photo in the viewer or the Tool. | → | `image.next-photo` |
+| Curation | Opens one of the Curation Tools, such as Cull or Forgotten Gems, or closes the Tool when you choose it again. | – | `view.curation` |
+| Previous Group | Moves to the previous group in Duplicates, Similar Shots or Match Imported Photos. | – | `tool.previous-group` |
+| Next Group | Moves to the next group in Duplicates, Similar Shots or Match Imported Photos. | – | `tool.next-group` |
+| Previous Photo | Shows the previous photo in the viewer or in Review Photos. | ← | `image.previous-photo` |
+| Next Photo | Shows the next photo in the viewer or in Review Photos. | → | `image.next-photo` |
 
 ## Query menu commands
 
@@ -336,7 +336,7 @@ These are the commands in the Query menu of the Protos menu bar.
 | Show Columns | Shows the selected table's columns in the Schema list. | – | `query.show-columns` |
 | Show Rows | Shows the first 100 rows of the selected table. | – | `query.show-rows` |
 | Open as Query | Opens the rows on view as a query you can change and run. | – | `query.open-rows-as-query` |
-| Edit Results | Lets you change the values of your own tables in the result grid until you save or discard. | – | `query.edit-results` |
+| Edit Results | Lets you change the values of your own tables in the result grid until you turn it off. | – | `query.edit-results` |
 | Include Hidden Photos | Reads the photos hidden in Apple Photos or in Protos too, until you quit or they lock again. | – | `query.include-hidden` |
 | Reset to Default | Puts back the shipped version of a query you edited. | – | `query.reset-to-default` |
 | Keep My Edit | Keeps your edit of a shipped query after an update changed its default. | – | `query.keep-my-edit` |
@@ -353,7 +353,7 @@ These are the commands in the Run menu of the Protos menu bar.
 | Run… | Opens the Run dialog for the selected recipe, where you choose the photos, the model and the settings. | – | `run.run` |
 | Run Selected Recipe | Runs the selected recipe at once, with the settings the Run dialog would start with. | – | `run.run-now` |
 | Open Recipe | Opens the selected recipe's page in AI Studio. | – | `run.open-recipe` |
-| Run AI Recipe | Runs the recipe of the selected AI Album. | – | `run.run-ai-recipe` |
+| Run AI Recipe | Runs a recipe you choose on the selected photos, after its dialog. | – | `run.run-ai-recipe` |
 | Show Latest Report | Opens the report of the selected recipe's latest run in AI Studio. | – | `run.show-latest-report` |
 | Show AI Album | Opens the recipe's AI Album in the Library. | – | `run.show-ai-album` |
 | Show Recipe in AI Studio | Opens the page in AI Studio of the selected AI Album's recipe. | – | `run.show-recipe` |
@@ -365,7 +365,7 @@ These are the commands in the Run menu of the Protos menu bar.
 | Train Camera Look | Trains Camera Look on the cameras you have named, so it can suggest a camera for other photos. | – | `run.train-camera-look` |
 | Read Text Direction | Reads which way the text in each photo runs, to find rotated photos. | – | `run.read-text-direction` |
 | Check Face Direction | Checks which way the faces in each photo point, to find rotated photos. | – | `run.check-face-direction` |
-| Pause Queue | Pauses every task in the queue except exports, or resumes them. | – | `run.pause-all` |
+| Pause Queue | Pauses every task in the queue except exports and Run When Idle runs, or resumes them. | – | `run.pause-all` |
 | Pause Task | Pauses the selected task; it keeps its place in the queue. | – | `run.pause-task` |
 | Resume Paused Tasks | Resumes every paused task. | – | `run.resume-paused` |
 | Stop All Tasks… | Stops every task in the queue, after you confirm. | – | `run.stop-all` |
@@ -374,7 +374,7 @@ These are the commands in the Run menu of the Protos menu bar.
 | Move Down | Moves the selected task one place down the queue. | ⌥⌘↓ | `run.move-down` |
 | Move to Bottom | Moves the selected task to the bottom of the queue. | ⌥⇧⌘↓ | `run.move-bottom` |
 | Show Runs | Shows both runs of a comparison, or only the left or the right one. | – | `view.run-compare-show` |
-| Agreement | Compares the two runs photo by photo. | – | `view.run-compare-agreement` |
+| Agreement | Shows only the photos on which the two runs agree to the level you choose. | – | `view.run-compare-agreement` |
 | Most Disagreement First | Puts the photos where the two runs disagree most at the top, or returns to the usual order. | – | `view.most-disagreement-first` |
 | Swap | Swaps the left and right runs in a comparison. | – | `view.swap-runs` |
 
@@ -387,7 +387,7 @@ These are the commands in the Window menu of the Protos menu bar.
 | Background Tasks | Opens the Background Tasks window, which lists the tasks that are running, waiting or done. | ⌘9 | `window.background-tasks` |
 | Console | Opens the Console, which shows what the app is doing and its errors. | ⌥⌘9 | `window.console` |
 | Photos Sync | Opens the Photos Sync window, which shows the changes waiting to be written to Apple Photos and the writes already made. | – | `window.photos-sync` |
-| Show Running Tasks | Opens Background Tasks with the tasks that are running selected. | – | `window.show-running-tasks` |
+| Show Running Tasks | Opens Background Tasks with the running tasks selected, or a failed one you have not seen. | – | `window.show-running-tasks` |
 
 ## Help menu commands
 
@@ -419,17 +419,17 @@ These are the commands in the Tool menu of the Protos menu bar.
 | Show Suggested Photos | Shows the photos with a suggested place, in No Location. | – | `tool.show-suggested` |
 | Show Skipped Photos | Shows the photos you skipped in the tool. | – | `tool.show-skipped` |
 | Unskip All Photos | Brings every skipped photo back into the tool's list. | – | `tool.restore-all-skipped` |
-| Restore Declined Suggestions | Brings back the suggestions you declined in the open fix. | – | `tool.restore-rejected-suggestions` |
+| Restore Declined Suggestions | Brings back the places you declined in No Location, or the selected declined faces in Suggested Names. | – | `tool.restore-rejected-suggestions` |
 | Rename Person… | Renames the person whose page is open, or the person suggested for the selected face. | – | `tool.rename-person` |
 | Show All People | Goes back from one person to all people, in Unnamed Faces. | – | `tool.show-all-people` |
 | Show Person Page | Opens the page of the person you chose, in Unnamed Faces. | – | `tool.show-person-page` |
 | Reset Kept Boxes | Puts the chosen person's pinned face slots back to the default. | – | `tool.reset-slots` |
 | Ranking | Chooses which of your rankings Rank in Pairs works on. | – | `tool.ranking` |
 | New Place… | Adds a new slot to the tool's answer bar, such as a new place in No Location. | – | `tool.new-slot` |
-| New Map | Opens the sheet where you add a map slot, in No Location. | – | `tool.new-map` |
+| New Map | Adds a map slot in No Location. | – | `tool.new-map` |
 | Open Box | Shows the photos in the slot you choose. | – | `tool.open-box` |
 | Restart Progress | Starts the tool's progress count over; photos you set aside with Maybe come back. | – | `tool.restart-progress` |
-| Reset Tool | Puts the tool's filters and its Check control back to their starting values. | – | `tool.reset` |
+| Reset Tool | Resets the tool's filters and Check control, brings back skipped photos and restarts the count. | – | `tool.reset` |
 | Tag Group | Chooses which tag group Assign Tags uses. | – | `tool.tag-group` |
 | New Tag Group… | Opens the sheet where you make a new tag group. | – | `tool.new-tag-group` |
 | Edit Tag Group… | Opens the sheet where you change the current tag group. | – | `tool.edit-tag-group` |
@@ -442,17 +442,22 @@ These are the commands in the Tool menu of the Protos menu bar.
 | Decline Suggestion | Declines the suggestion for the selected photos. | – | `tool.reject-suggestion` |
 | Skip Photo | Skips the selected photos and moves on. | – | `tool.skip` |
 | Unskip Photo | Brings the selected skipped photos back into the list. | – | `tool.restore-skipped` |
-| Make Keeper | Makes the selected copy the one to keep in a Duplicates group. | – | `tool.make-keeper` |
-| Approve Group | Keeps the group's keeper and marks the other copies for deletion. | – | `tool.approve-group` |
-| Not Duplicates | Answers that the photos in the group are not copies of each other. | – | `tool.not-duplicates` |
+| Make Keeper | Keeps only the selected copy of a Duplicates group: the others are marked to delete. | – | `tool.make-keeper` |
+| Approve Group | Keeps the group's keeper and marks the other copies for deletion, except locked ones, ones you said are not duplicates and an edited copy you have not decided on. | – | `tool.approve-group` |
+| Not Duplicates | Answers that the photos in the group, or the pair you are comparing, are not copies of each other. | – | `tool.not-duplicates` |
+| Keep | Marks the selected copy in a Duplicates group to keep, or clears that. | – | `tool.mark-keep` |
+| Delete | Marks the selected copy in a Duplicates group to delete, or clears that. | – | `tool.mark-delete` |
+| Not a Duplicate | Marks the selected photo in a Duplicates group as no copy of the others, or clears that. | – | `tool.mark-not-duplicate` |
+| Auto Mark | Marks every copy you have not decided in the Duplicates groups shown, by your keeper rules, except groups with an edited copy or a larger still beside a Live Photo. | – | `tool.auto-mark` |
+| Clear Marks | Takes every mark in the Duplicates groups shown off again. | – | `tool.clear-marks` |
+| Delete Marked | Marks the copies you chose in Duplicates for deletion and keeps the rest; Write Changes moves them to Recently Deleted. | – | `tool.delete-marked` |
 | Keep Left | Keeps the left copy of the pair being compared in Duplicates; the right one is marked for deletion when the group is done. | – | `tool.keep-left` |
 | Keep Right | Keeps the right copy of the pair being compared in Duplicates; the left one is marked for deletion when the group is done. | – | `tool.keep-right` |
+| Overlay Copies | Lays the copies of a group on top of each other, in Groups and in Compare in Pairs, then switches between them. | – | `tool.overlay-copies` |
 | Keep Suggested Copy | Keeps the copy Protos suggests in the pair being compared in Duplicates. | – | `tool.keep-suggested-copy` |
 | Keep Both | Keeps every copy in a Duplicates group or pair that has an edited copy; the title says Keep All past two. | – | `tool.keep-both` |
 | Skip Group | Skips the group, to come back to it later. | – | `tool.skip-group` |
-| Decline Suggested Keeper | Declines the suggested keeper for the open group. | – | `tool.decline-keeper` |
-| Approve All Suggested Keepers… | Approves every suggested keeper, after asking. | – | `tool.approve-all-keepers` |
-| Apply Rules… | Opens the sheet where you choose keepers in many Duplicates groups at once, by a list of rules. | – | `tool.apply-rules` |
+| Keeper Rules… | Opens the sheet where you choose keepers in many Duplicates groups at once, by a list of rules. | – | `tool.apply-rules` |
 | Match | Matches the imported photo to the candidate you chose. | – | `tool.match` |
 | Copy to All | Gives the imported data to every candidate, when they are all exact copies. | – | `tool.copy-match-to-all` |
 | None of These | Answers that none of the candidates is the imported photo. | – | `tool.no-match` |

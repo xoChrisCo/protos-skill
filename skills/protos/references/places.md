@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Places shows where your photos were taken. It is the **Places** section of the sidebar, with the map at **View ▸ as Map** and place names at **Settings ▸ Places**. The place names come from Apple Photos. Protos adds a map of the Library, a nearest landmark for each located photo and a way to place photos from your Google location history.
+Places shows where your photos were taken. It is the **Places** section of the sidebar, with the map at **View ▸ as Map** and place names at **Settings ▸ Places**. The place names come from Apple Photos. Protos adds a map of the Library, the nearest landmark for each photo that is within 500 m of one and a way to place photos from your Google location history.
 
 *Picture: The Places page of Analytics: how many countries, cities and trips the library holds, then the Forgotten Gems taken away from home, with the map further down.*
 
@@ -14,7 +14,7 @@ Protos keeps any place you give a photo, and you can write it to Apple Photos. S
 
 The **Places** section of the sidebar lists countries. Select a country and its cities open under it. Select a city and its areas of interest open under that. An area of interest is a landmark, school, park or venue that Apple Photos names.
 
-A place row filters the grid like any other row, and ⌘-click adds a second place. The 10 places with the most photos show first, followed by a "Show N More" row.
+A place row filters the grid like any other row, and ⌘-click adds a second place. The 10 countries with the most photos show first, followed by a "Show N More" row.
 
 A place of your own is listed under the city where most of its photos are. Its row shows the photos within its radius. See [Places of your own](#places-of-your-own).
 
@@ -33,7 +33,7 @@ Nearby photos share one tile. The tile shows its first photo, and a count when i
 - To zoom, click the − and + buttons, or choose **View ▸ Zoom Out** (⌘−) and **Zoom In** (⌘+).
 - To switch between **Standard** and **Satellite**, use **View ▸ Map Style**.
 
-The map needs an internet connection, because it loads its tiles over the internet.
+With **Use Apple Maps** on, the map loads its tiles over the internet. Until you turn it on, Protos draws a plain land map on your Mac.
 
 ## See a photo's place in Info
 
@@ -64,7 +64,7 @@ You can also start from the **No Location** bar in Data Quality: click an empty 
 | **Name** | The place's name. Protos refuses a name another place already has. |
 | **Icon** | One of the 24 icons in the grid. |
 | Search field and map | Search for a place or address and click a result to put the pin there, or click the map. |
-| **Radius** | Set it with the pop-up or the slider, from 25 m to 5 km. A new place starts at the **New Place Radius** from **Settings ▸ Places**, 250 m unless you change it. A count beside it shows how many photos fall inside. |
+| **Radius** | Set it with the pop-up or the slider, from 25 m to 5 km. A new place starts at the **New Place Radius** from **Settings ▸ Places**, 250 m unless you change it. A count beside it shows how many photos fall inside. The sheet you open from the **No Location** bar has no **Radius**. |
 | **Add to the No Location bar** | Shows when you started from the bar. Select it to add the place to the bar. |
 
 ### Edit a place of your own
@@ -98,7 +98,7 @@ If your phone kept a Google Maps Timeline, Protos can match a photo's time to wh
 1. Export your Timeline from the Google Maps app on your phone, and move the file to your Mac.
 2. Choose **File ▸ Import ▸ Google Location History…**.
 3. Pick the file, folder or `.zip` you exported. Protos reads both the newer phone export (Timeline.json) and the older Google Takeout export (Records.json and Semantic Location History).
-4. Wait for the task "Import Location History" in Background Tasks. A big file can take a while. When the import ends, Protos says how many photos it placed.
+4. Wait for the task "Import Location History" in Background Tasks. A big file can take a while. When the import ends, Protos says how many photos without a location now have a suggested place.
 5. To review the suggestions, open **Data Quality ▸ No Location ▸ Location History**. See [Locations](locations.md#location-history).
 
 A newer export merges with the one you imported, and importing the same file again adds nothing. **Edit ▸ Undo** takes back the import in one step. **Settings ▸ Integrations** shows what is imported and has **Remove Location History…**.
@@ -121,7 +121,7 @@ In the pane:
 
 ### Your own places in the outline
 
-Your own places show **yours** and their radius in the **Radius** column. To change the radius, choose another size there, or double-click the place to edit it on the map. You cannot drag or merge your own places, because each one is tied to its point on the map. A place of your own sits under the city where most of its photos are. If its photos fall in two cities, the inspector names the other city. A place with no photos yet sits at the end of its country. A place named Home is listed first among the places in its city.
+Your own places show **yours** and their radius in the **Radius** column. To change the radius, choose another size there, or double-click the place to edit it on the map. You cannot drag or merge your own places, because each one is tied to its point on the map. A place of your own sits under the city where most of its photos are. If its photos fall in two cities, the inspector names the other city. A place with no photos yet sits in the country of the nearest photo within about 100 km, and with none it sits at the end of the outline. A place named Home is listed first among the places in its city.
 
 ### Make a region
 
@@ -131,7 +131,7 @@ Your own places show **yours** and their radius in the **Radius** column. To cha
 
 ### Move a city or an area
 
-1. Drag the city or area onto a region or onto another city, or choose **Move To** and pick a region. The moved name shows **Moved**.
+1. Drag a city or area onto a region, or an area onto a city, or choose **Move To** and pick a region. The moved name shows **Moved**.
 2. To undo the move, drag the name back onto its country, or choose **Restore Photos' Place**.
 
 ### Merge place names
@@ -143,11 +143,11 @@ Your own places show **yours** and their radius in the **Radius** column. To cha
 
 To separate them again, select the merged name and choose **Split Again**.
 
-If you rename a place to a name that already exists, Protos asks "There's already a place called X. Merge them?" To merge the two, click **Merge**. To keep both, click **Cancel**.
+If you rename a city or area to the name of another of the same kind in the same country, Protos asks "There's already a place called X. Merge them?" To merge the two, click **Merge**. To keep both, click **Cancel**. For a region or one of your own places, Protos only says that the name is taken.
 
 ### Rename or delete a place name
 
-- To rename a name, double-click it, or choose **Rename…**.
+- To rename a name, double-click it, or choose **Rename…**. On one of your own places a double-click opens **Edit Place**, so choose **Rename…** or press Return.
 - To see the photos under a name, choose **Show Photos**.
 - To remove a region, choose **Delete Region**. The names you moved into it go back to where Apple Photos puts them.
 - To remove a place of your own, choose **Delete Place**. Its photos keep their location.
