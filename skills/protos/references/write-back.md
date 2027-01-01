@@ -45,7 +45,7 @@ To discard the changes, select the photos and choose **Image ▸ Discard Changes
 
 ## Review the changes and write them
 
-**File ▸ Write Changes to Apple Photos…** shows the number of changes waiting, such as **Write 12 Changes to Apple Photos…**. The command is dimmed, with a reason, when no change waits, when the window shows a library other than the System Photo Library, and while a write is running. The System Photo Library is the one chosen in **Photos ▸ Settings ▸ General**. If you use iCloud Photos, the changes you write also reach your other devices, deletions included.
+**File ▸ Write Changes to Apple Photos…** shows the number of changes waiting, such as **Write 12 Changes to Apple Photos…**. The command is dimmed, with a reason, when no change waits, when the window shows a library other than the System Photo Library, and while a write is running. The System Photo Library is the one chosen in **Photos ▸ Settings ▸ General**. If you use iCloud Photos, the changes you write also reach your iPhone and other devices, deletions included.
 
 *Picture: The review sheet of Write Changes to Apple Photos: each change waiting to be written, grouped by kind, with its photo, the value now and after, and the Write button.*
 

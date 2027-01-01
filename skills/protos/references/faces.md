@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Unnamed Faces shows a grid of face crops for people no one has named yet, so you can put names to them. It is the **Data Quality ▸ Unnamed Faces** row in the Library sidebar. Named faces let you search and filter by person. Faces and their groupings come from Apple Photos.
+Unnamed Faces shows unknown faces, those no one has named yet, as a grid of face crops, so you can put names to them. It is the **Data Quality ▸ Unnamed Faces** row in the Library sidebar. Named faces let you search and filter by person. Faces and their groupings come from Apple Photos.
 
 **Names you give faces stay in Protos; they don't sync to Apple Photos.** Apple Photos lets no other app write its People. Instead, when you write changes, Protos fills an album for each named person in the **People** folder inside the **Protos** folder in Apple Photos; see [What Protos cannot write](write-back-reference.md#what-protos-cannot-write).
 

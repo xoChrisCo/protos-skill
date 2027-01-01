@@ -85,7 +85,7 @@ A downloaded model's card has a **⋯** menu with these items:
 
 **Delete…** is dimmed for the search model size your library uses now. To delete it, switch search to another size first.
 
-**Settings ▸ Models** has the same housekeeping for every model in one place: a **Weights** block (the model files) with the Models folder, **Verify All**, **Delete All Models…**, and a **Load** setting for each model that decides when it loads automatically. It also holds the AI Helpers model. See [AI Helpers](ai-helpers.md).
+**Settings ▸ Models** has the same housekeeping for every model in one place: a **Weights** block (the model files) with the Models folder, and a **Downloaded Models** list with a **Load** setting for each model that decides when it loads automatically. **Verify All** and **Delete All Models…** are in the **⋯** menu under the list. It also holds the AI Helpers model. See [AI Helpers](ai-helpers.md).
 
 ## Read a model's facts
 

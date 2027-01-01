@@ -30,7 +30,7 @@ A plain click on a score row in the sidebar also sorts the grid by that score, h
 **Advanced Sort** orders photos by up to four levels. Photos that tie on one level are sorted by the next level, and then newest first.
 
 1. Choose **View ▸ Sort By ▸ Advanced Sort…**, or the same item in the Sort pull-down menu in the toolbar. The Filter Builder opens on its Sort row.
-2. Choose what the first level sorts by, and which way it runs.
+2. Choose what the first level sorts by, and which way it runs. For the biggest files first, choose **File Size** and **Highest First**.
 3. To add a level below a level, click its +. To remove a level, click its −. To move a level, drag it.
 4. Click **Apply**. The grid is sorted by your levels.
 

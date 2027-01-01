@@ -51,7 +51,7 @@ The tool starts Protos if it is not running, and waits up to two minutes for its
 3. Run `protos filter --measure aesthetics --at-least 80 --from-year 2020`. The window shows only those photos.
 4. Run `protos ids | head -20 | protos select -`. The first 20 of those photos are selected.
 
-The tool can count, filter, read and select photos, run SQL that only reads, export, list and start recipe runs, and read and change settings. `protos help` lists every command. For output formats, exit codes and every command and option, see [Command-Line Tool](cli.md).
+The tool can count, filter, read and select photos, run SQL that only reads, export, list and start recipe runs, and read and change settings. A script in Python or another language can run it too, and read its answers as JSON with `-o json`. `protos help` lists every command. For output formats, exit codes and every command and option, see [Command-Line Tool](cli.md).
 
 ## Let an AI assistant write the script
 

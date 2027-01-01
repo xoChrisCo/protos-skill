@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-Received Photos lists still pictures that people sent you, at any size. It is the **Data Quality ▸ Received Photos** row in the Library sidebar. A photo counts as received when Apple Photos records that it came from a chat app such as WhatsApp, Messenger, Signal, Telegram or Messages, from AirDrop, or through Shared with You. A photo with no camera also counts when its file name or size is one a chat app gives.
+Received Photos lists still pictures that people sent you, at any size. It is the **Data Quality ▸ Received Photos** row in the Library sidebar. A photo counts as received when Apple Photos records that it came from a chat app such as WhatsApp, Instagram, Messenger, Signal, Telegram or Messages, from AirDrop, or through Shared with You. A photo with no camera also counts when its file name or size is one a chat app gives.
 
 *Picture: The Data Quality problem for received photos: pictures that came from chat apps, with the fixes that sort them into keep and delete.*
 

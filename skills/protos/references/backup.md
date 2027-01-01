@@ -4,7 +4,7 @@
 
 Applies to Protos 1.0.
 
-This page shows how to keep the work you do in Protos safe, and how to take it to another library or database. Much of that work has no place in Apple Photos: people's names and birth dates, answers, your places and scores. Protos keeps a copy of it in a file, and you can export the file yourself and import it elsewhere. Some changes, such as ratings, captions and keywords, can also be written to Apple Photos; see [Write Changes to Apple Photos](write-back.md).
+This page shows how to keep the work you do in Protos safe, and how to take it to another library, another database or a new Mac. Much of that work has no place in Apple Photos: people's names and birth dates, answers, your places and scores. Protos keeps a copy of it in a file, and you can export the file yourself and import it elsewhere. Some changes, such as ratings, captions and keywords, can also be written to Apple Photos; see [Write Changes to Apple Photos](write-back.md).
 
 The commands are **File ▸ Export ▸ Export Protos Data…**, **Settings ▸ General ▸ Copy of Data** and **File ▸ Import ▸ Protos Data or Database…**. An import changes only Protos's own data, not your Apple Photos library. For how Protos keeps each library in a database, see [Libraries and Databases](sessions.md).
 
@@ -15,11 +15,11 @@ The commands are **File ▸ Export ▸ Export Protos Data…**, **Settings ▸ G
 3. Click **Export…**.
 4. Choose where to save the file, and click **Export**. Protos writes the file there.
 
-To bring the file into another library, see [Import Protos data into this library](#import-protos-data-into-this-library).
+To bring the file into another library, or into Protos on a second Mac, see [Import Protos data into this library](#import-protos-data-into-this-library).
 
 ## Back up your Protos data
 
-Protos keeps a copy of your Protos data outside your Photos library, so you can restore it if you start a new database for the library. It leaves out Training Sets, Evals and their results, past searches, imported location history, Fine-Tune's weights and the list in **Changes Written to Apple Photos**. So after a restore you can't undo an earlier write. The copy is set in **Settings ▸ General ▸ Copy of Data**.
+Protos makes a backup by itself: a copy of your Protos data outside your Photos library, so you can restore it if you start a new database for the library. It leaves out Training Sets, Evals and their results, past searches, imported location history, Fine-Tune's weights and the list in **Changes Written to Apple Photos**. So after a restore you can't undo an earlier write. The copy is set in **Settings ▸ General ▸ Copy of Data**.
 
 **Keep a copy of Protos data in** is on at first. The copies stay on your Mac, in a Protos folder in Documents. In the Mac App Store version, that is the Documents folder inside Protos's own container, not the one you see in Finder; the **Copy of Data** row shows the path. To keep new copies somewhere else instead, such as iCloud Drive or an external drive:
 
@@ -42,7 +42,7 @@ When you open a library that has none of your data yet and a copy of it is in th
 
 ## <a id="import-data"></a>Import Protos data into this library
 
-**File ▸ Import ▸ Protos Data or Database…** brings your own Protos data into the open database. Use it when you set up a new Photos library or database and want to keep your ratings, tags and albums. It reads a file made with **Export Protos Data…**, or another Protos database, from this library or another one. You can also choose **File ▸ Import ▸ From File…** (⇧⌘I) and pick the same file: that command sends every file to the right place by its type, a table or a Google location history included (see [Places and the Map](places.md)).
+**File ▸ Import ▸ Protos Data or Database…** brings your own Protos data into the open database. Use it when you set up a new Mac, Photos library or database and want to keep your ratings, tags and albums. It reads a file made with **Export Protos Data…**, or another Protos database, from this library or another one. You can also choose **File ▸ Import ▸ From File…** (⇧⌘I) and pick the same file: that command sends every file to the right place by its type, a table or a Google location history included (see [Places and the Map](places.md)).
 
 The same photo can have another ID in another library. The import therefore finds each photo again, by its identity or by its file, date, size and name. You review what it found before anything is imported.
 

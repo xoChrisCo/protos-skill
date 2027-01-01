@@ -47,4 +47,4 @@ If you are new, start with [Getting Started](getting-started.md). It takes you f
 
 ## Get more help
 
-If something is not covered here, write to [support@protos.photos](mailto:support@protos.photos). To send support a report of what went wrong, see [Diagnostic Report](diagnostic-report.md).
+If something is not covered here, or to report a bug, contact support at [support@protos.photos](mailto:support@protos.photos). To send support a report of what went wrong, see [Diagnostic Report](diagnostic-report.md).

@@ -13,7 +13,7 @@ Protos is a Mac app for macOS 27 on Macs with Apple silicon.
 1. Install Protos from the Mac App Store.
 2. Open Protos.
 
-Protos asks for access to your Photos library the first time it needs to read it. Allow access to the whole library. If you don't, give Protos full access in **System Settings ▸ Privacy & Security ▸ Photos**, then choose the library again. If your library is outside your Pictures folder, Protos asks in a panel instead: click **Allow** there.
+Protos asks for permission to read your Photos library the first time it needs it. Allow access to the whole library. If access was denied, or covers only the photos you selected, give Protos full access in **System Settings ▸ Privacy & Security ▸ Photos**, then choose the library again. If your library is outside your Pictures folder, Protos asks in a panel instead: click **Allow** there.
 
 ## Choose a Photos library
 

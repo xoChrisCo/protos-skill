@@ -33,6 +33,8 @@ The list on the left has these parts:
 
 Each row shows the task's name and a line such as "312 of 1 204 faces · 2.1 faces/s · 9 min left". To see a task's detail, click its row: progress, speed, the time left, facts about the task and its log.
 
+If a task seems stuck, read its line. "Waits for Resume Queue" means that the queue is paused. "Paused at" on a recipe run means that the queue or that run is paused. "Waiting for the other tasks to finish" means that it starts by itself after them. When a model has spent 30 seconds on a photo, the run's detail says "still working" or "No response for" and the time. Protos restarts a silent model by itself, unless **Stop waiting** is **Never** in [Settings ▸ Background Tasks](settings.md#background-tasks).
+
 If a recipe run says "Waiting for free disk space", less than 1 GB is free on the disk that holds your library's database. The run goes on by itself once 2 GB is free.
 
 A failed task shows its error. To start it again, select it and click **Try Again** at the bottom of its detail. The button is dimmed for a task that failed before you last quit Protos. A failed recipe run offers **Retry** in its detail instead. A finished recipe run offers **Show Report**. Other tasks offer a next step, such as **Show in Library** or **Show in Settings**.

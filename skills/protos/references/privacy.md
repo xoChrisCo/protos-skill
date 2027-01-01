@@ -42,7 +42,7 @@ Protos never sends a report by itself. **Help ▸ Create Diagnostic Report…** 
 
 ## What uses the network
 
-Protos uses the network only for the things in the table. **Settings ▸ Integrations** lists Apple Maps, Hugging Face and the model server, with what each one receives.
+Protos uses the network only for the things in the table. Everything else works offline, without an internet connection. **Settings ▸ Integrations** lists Apple Maps, Hugging Face and the model server, with what each one receives.
 
 A model server is the one case where photos leave Protos. Model servers run on your Mac by default, so the photos stay on your Mac. A server on another computer is possible only after you turn on **Allow a server on another computer** in **Settings ▸ Integrations** and confirm. That server then receives the photos you run recipes on, over your network. Settings imported from another Mac never turn it on. If you never connect a server, no service receives a photo.
 
@@ -57,6 +57,16 @@ A model server is the one case where photos leave Protos. Model servers run on y
 | Addresses for suggested places | Apple Maps | Only after you turn on **Use Apple Maps** in **Settings ▸ General** and **Look Up Addresses with Apple Maps** in **Settings ▸ Places** | Each place's coordinates, never photos |
 | Recipes on a model server | Ollama, LM Studio or another server you connect | When you run a recipe on its models | The photos and metadata of the recipes you run |
 | Buying Protos | App Store | To show the price, buy Protos or restore a purchase | Nothing about your photos |
+
+## Remove Protos from your Mac
+
+To uninstall Protos, delete the app, its databases, and the folder macOS keeps for it. This changes nothing in Apple Photos: what you wrote there stays, with the albums in its **Protos** folder. What is only in Protos, such as people's names and your answers, is lost unless you export it. The export leaves out changes that still wait to be written, so write those first.
+
+1. Optional: to keep your Protos data, [export it to a file](backup.md#export-your-protos-data-to-a-file). To take back changes you wrote to Apple Photos, [undo them](write-back.md#undo-a-write) first, because the list of writes is in the database.
+2. If you chose your own folder for the models, open **Settings ▸ Models**, click **⋯** under the list of models and choose **Delete All Models…**. If you added a model server key, click **Remove Key…** in **Settings ▸ Integrations**, or it stays in your keychain.
+3. Choose **File ▸ Show Database in Finder** to see where the open database is. Protos makes its databases in the **Protos** folder in your Pictures folder.
+4. Quit Protos, and move the app and your databases to the Trash. If you installed the command-line tool, run `brew uninstall xochrisco/protos/protos` in Terminal.
+5. In Finder, choose **Go ▸ Go to Folder…**, enter `~/Library/Containers`, and move the folder **Protos** to the Trash. Its full name is `cloud.conradi.protos`. It holds the downloaded models, the thumbnails, the log and the automatic copies of your Protos data, unless you chose another folder for the models or the copies. Copies in a folder you chose stay there until you delete them.
 
 ## Related pages
 

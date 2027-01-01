@@ -49,7 +49,7 @@ Overall Aesthetics, Curation, Iconic, Composition, Lighting, Interesting Subject
 
 You can narrow each of these rows to a range. See [Narrow a score to a range](#narrow-a-score-to-a-range).
 
-The section also holds **Blurry**, **Badly Exposed**, **Closed Eyes** and **Timing**. When you click Blurry or Badly Exposed, the grid shows every photo, worst first.
+The section also holds **Blurry**, **Badly Exposed**, **Closed Eyes** and **Timing**. To find photos that are blurry or out of focus, click **Blurry**. When you click Blurry or Badly Exposed, the grid shows every photo, worst first.
 
 Apple does not document what most of the scores mean, and the names are Apple's. To learn what a score means, look at its histogram, which shows how your library spreads over the score, and sort by the score to see its highest and lowest photos. Info shows the same scores for one photo, and where that photo stands in the library.
 

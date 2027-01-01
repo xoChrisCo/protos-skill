@@ -6,7 +6,7 @@ Applies to Protos 1.0.
 
 Updating from Apple Photos reads your Photos library again and refreshes the metadata Protos imported from it. The command is **File ▸ Update from Apple Photos**. Run it after you add, delete or edit photos in Apple Photos.
 
-Protos does not follow Apple Photos as you work. Until you update, Protos shows the library as it was at the last import.
+Protos does not follow Apple Photos as you work. Until you update, new photos are missing in Protos, which shows the library as it was at the last import. If photos are still missing after an update, choose **File ▸ Library Info**. Its line **Shown in Protos** says how many photos show when the Global Filter or your choice of Personal or Shared Library leaves some out.
 
 ## Update when Protos tells you to
 
